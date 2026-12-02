@@ -167,5 +167,13 @@
     "zengo": {
         "name": "ZenGo",
         "url": "https://zengo.com/"
+    },
+    "cake": {
+        "name": "Cake",
+        "url": "https://cakewallet.com/"
+    },
+    "kraken-wallet": {
+        "name": "Kraken Wallet",
+        "url": "https://www.kraken.com/wallet"
     }
 }
