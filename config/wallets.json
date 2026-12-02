@@ -171,5 +171,9 @@
     "cake": {
         "name": "Cake Wallet",
         "url": "https://cakewallet.com/"
+    },
+    "kraken": {
+        "name": "Kraken",
+        "url": "https://www.kraken.com/wallet"
     }
 }
