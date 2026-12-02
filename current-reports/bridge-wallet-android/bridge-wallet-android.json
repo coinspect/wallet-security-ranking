@@ -1,27 +1,64 @@
 {
-  "round": "2025-09-22",
+  "round": "2026-12-02",
   "wallet": "Bridge Wallet",
   "platform": "Android",
-  "version": "1.56",
-  "date": "2025-12-12T13:54:35.964Z",
+  "version": "1.72.208",
+  "date": "2026-12-02T00:00:00.000Z",
   "walletUID": "bridge-wallet-android",
   "walletMakerUID": "bridge-wallet",
   "scores": {
     "categories": [
       {
+        "categoryUID": "WSR-VERI",
+        "checkResults": [
+          {
+            "checkUID": "WSR-VERI-001.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-VERI-002.v1",
+            "result": 50
+          },
+          {
+            "checkUID": "WSR-VERI-003.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-VERI-004.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-VERI-005.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-VERI-006.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-VERI-007.v1",
+            "result": 100
+          }
+        ]
+      },
+      {
         "categoryUID": "WSR-PHYS",
         "checkResults": [
           {
-            "checkUID": "WSR-PHYS-002.v1",
+            "checkUID": "WSR-PHYS-001.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PHYS-006~Mobile.v1",
             "result": 0
           },
           {
             "checkUID": "WSR-PHYS-004.v1",
             "result": 100
-          },
-          {
-            "checkUID": "WSR-PHYS-006~Mobile.v1",
-            "result": 0
           },
           {
             "checkUID": "WSR-PHYS-005.v1",
@@ -30,43 +67,6 @@
           {
             "checkUID": "WSR-PHYS-003.v1",
             "result": 100
-          },
-          {
-            "checkUID": "WSR-PHYS-001.v1",
-            "result": 0
-          }
-        ]
-      },
-      {
-        "categoryUID": "WSR-THRE",
-        "checkResults": [
-          {
-            "checkUID": "WSR-THRE-007.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-THRE-003.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-001.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-006.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-004.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-005.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-002.v1",
-            "result": 0
           }
         ]
       },
@@ -74,19 +74,23 @@
         "categoryUID": "WSR-PERM",
         "checkResults": [
           {
-            "checkUID": "WSR-PERM-005.v1",
+            "checkUID": "WSR-PERM-010~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-002~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-001.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PERM-003.v1",
             "result": 0
           },
           {
             "checkUID": "WSR-PERM-004.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-006.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-PERM-010~Mobile.v1",
             "result": 100
           },
           {
@@ -98,49 +102,45 @@
             "result": 100
           },
           {
-            "checkUID": "WSR-PERM-002~Mobile.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-003.v1",
+            "checkUID": "WSR-PERM-005.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-PERM-001.v1",
+            "checkUID": "WSR-PERM-006.v1",
             "result": 0
           }
         ]
       },
       {
-        "categoryUID": "WSR-VERI",
+        "categoryUID": "WSR-THRE",
         "checkResults": [
           {
-            "checkUID": "WSR-VERI-005.v1",
+            "checkUID": "WSR-THRE-001.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-VERI-006.v1",
+            "checkUID": "WSR-THRE-002.v2",
             "result": 0
           },
           {
-            "checkUID": "WSR-VERI-002.v1",
-            "result": 50
-          },
-          {
-            "checkUID": "WSR-VERI-004.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-VERI-007.v1",
+            "checkUID": "WSR-THRE-003.v1",
             "result": 100
           },
           {
-            "checkUID": "WSR-VERI-003.v1",
+            "checkUID": "WSR-THRE-004.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-VERI-001.v1",
+            "checkUID": "WSR-THRE-005.v1",
             "result": 0
+          },
+          {
+            "checkUID": "WSR-THRE-006.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-THRE-007.v1",
+            "result": 100
           }
         ]
       }
@@ -148,601 +148,744 @@
   },
   "results": [
     {
-      "uid": "WSR-PHYS-002.v1",
+      "uid": "WSR-VERI-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "bridge-wallet-android-1.56-440c26f7.png",
-            "bridge-wallet-android-1.56-c03afc8e.png",
-            "bridge-wallet-android-1.56-0299a540.png"
+            "bridge-wallet-android-1.72.208-ce33e8ce.png",
+            "bridge-wallet-android-1.72.208-1914983c.png",
+            "bridge-wallet-android-1.72.208-7b47a1f7.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet allows easily guessable six-digit PINs such as 111111, without enforcing rate limiting on failed attempts. It supports biometric authentication."
+          "value": "The wallet blocks the manually entered invalid-checksum address (Send is disabled), but it allows the dApp/WalletConnect request for 0x02970EA171A97EB0d627CB7EC9ABaC308253C716 without a checksum warning and returns transaction hash 0x413d24e7ab020c12074da7dd37add81f1d36f7ea641de2f16b337ab272d5d23a."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073390977
-    },
-    {
-      "uid": "WSR-PHYS-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "bridge-wallet-android-1.56-b88f6bd5.png",
-            "bridge-wallet-android-1.56-c526293b.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet has a lock button in the settings menu."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073757730
-    },
-    {
-      "uid": "WSR-PHYS-006~Mobile.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["bridge-wallet-android-1.56-ab8f0c91.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet includes an auto-lock feature that activates by default after 5 minutes of inactivity, when the app is moved to background execution."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073723611
-    },
-    {
-      "uid": "WSR-PHYS-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["bridge-wallet-android-1.56-07d1ef31.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet enforces authentication before displaying the mnemonics or private keys."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073793142
-    },
-    {
-      "uid": "WSR-PHYS-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["bridge-wallet-android-1.56-cc189377.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet warns users about the risks associated with sharing or revealing mnemonics or private keys."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073810696
+      "lastUpdated": 1790011724159
     },
     {
       "uid": "WSR-PHYS-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
-          "type": "file",
-          "value": ["bridge-wallet-android-1.56-801e96bf.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not allow copying mnemonics to the clipboard; however, it allows users to take screenshots without providing proper warnings about the associated risks."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073281719
-    },
-    {
-      "uid": "WSR-THRE-007.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["bridge-wallet-android-1.56-85eae222.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not feature an NFTs section."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073706949
-    },
-    {
-      "uid": "WSR-PERM-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "bridge-wallet-android-1.56-5568c865.png",
-            "bridge-wallet-android-1.56-624e8f7e.png"
+            "bridge-wallet-android-1.72.208-23701f91.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not offer the ability to list and revoke token approvals, via in-app functionality or links to external dApps."
+          "value": "The wallet prevents copying the seed phrase, but it allows screenshots of the seed phrase without any warning or screenshot protection."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073689098
-    },
-    {
-      "uid": "WSR-THRE-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["bridge-wallet-android-1.56-dcbe7e78.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not alert about connections to known phishing dApps."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073456176
-    },
-    {
-      "uid": "WSR-THRE-001.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "bridge-wallet-android-1.56-8fbbf894.png",
-            "bridge-wallet-android-1.56-1f8b8807.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not inform users when they are interacting with well-known, verified dApps."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073341961
-    },
-    {
-      "uid": "WSR-THRE-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["bridge-wallet-android-1.56-4548a4a6.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not show the dApp origin URL within the connection dialog."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073560213
-    },
-    {
-      "uid": "WSR-THRE-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["bridge-wallet-android-1.56-a5e2536f.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not inform users, within the connection dialog, that by connecting they are allowing the dApp to view their wallet balance and activity, as well as to request transaction approvals."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073528397
-    },
-    {
-      "uid": "WSR-PERM-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["bridge-wallet-android-1.56-d67dbdb9.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet allows only one active connection at a time through WalletConnect and enables effective access revocation automatically after leaving the connection screen."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073597074
-    },
-    {
-      "uid": "WSR-PERM-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "bridge-wallet-android-1.56-2df66173.png",
-            "bridge-wallet-android-1.56-9de1477f.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet has eth_sign method enabled and working."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073777950
+      "lastUpdated": 1790002216114
     },
     {
       "uid": "WSR-PERM-010~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-android-1.56-6463bfa6.png"]
+          "value": [
+            "bridge-wallet-android-1.72.208-d9d78bf8.png",
+            "bridge-wallet-android-1.72.208-f960051e.png",
+            "bridge-wallet-android-1.72.208-6ef72785.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet no longer includes an embedded browser. Instead, it now offers a curated list of suggested dApps provided by the wallet team. When users click on a dApp link, it opens in the device’s default external browser rather than within the wallet itself."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073303071
-    },
-    {
-      "uid": "WSR-PERM-009.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["bridge-wallet-android-1.56-6a1a8329.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet_switchEthereumChain method is unsupported by the wallet."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1763137285681
-    },
-    {
-      "uid": "WSR-PERM-007~Mobile.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "bridge-wallet-android-1.56-7043d8ed.png",
-            "bridge-wallet-android-1.56-88abbd7b.png",
-            "bridge-wallet-android-1.56-d2d25c2a.png",
-            "bridge-wallet-android-1.56-182ad47d.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet implements Wallet Connect and it requires user confirmation before processing each request to the following RPC endpoints: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData*, personal_sign, eth_sendTransaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073671724
+      "lastUpdated": 1790806634469
     },
     {
       "uid": "WSR-PERM-002~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "bridge-wallet-android-1.56-bd242547.png",
-            "bridge-wallet-android-1.56-1851e722.png"
+            "bridge-wallet-android-1.72.208-243a9a87.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet implements Wallet Connect and it requires users to unlock it to process requests from dApps to the following RPC endpoints when in a locked state: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData*, personal_sign, eth_sendTransaction."
+          "value": "Requests were not sent while the wallet was in a lock state, meaning no information was leaked."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073324588
+      "lastUpdated": 1790807198877
     },
     {
-      "uid": "WSR-VERI-005.v1",
+      "uid": "WSR-THRE-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
-          "type": "file",
-          "value": ["bridge-wallet-android-1.56-4a4125b3.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet only displays the spender address in the approval view, embedded unclearly within the raw data. It does not provide information about the token, amount, or effect of the approval."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073612009
-    },
-    {
-      "uid": "WSR-VERI-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "bridge-wallet-android-1.56-d5baf76e.png",
-            "bridge-wallet-android-1.56-645ba344.png"
+            "bridge-wallet-android-1.72.208-3fafbdf6.png",
+            "bridge-wallet-android-1.72.208-622cf805.png",
+            "bridge-wallet-android-1.72.208-0b7763a4.png",
+            "bridge-wallet-android-1.72.208-d7b500b7.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not interpret the message in a personal sign. However, it does provide the verifying contract in an EIP-712 object."
+          "value": "The wallet does not distinguish verified dApps from unknown ones."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073653290
+      "lastUpdated": 1790010475447
     },
     {
-      "uid": "WSR-VERI-002.v1",
+      "uid": "WSR-THRE-002.v2",
       "inputs": [
         {
-          "type": "select",
-          "value": "50%"
-        },
-        {
-          "type": "file",
-          "value": ["bridge-wallet-android-1.56-a1e601bf.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet includes clickable links when viewing transaction history but does not provide any within the transaction details view."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073474354
-    },
-    {
-      "uid": "WSR-VERI-004.v1",
-      "inputs": [
-        {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "bridge-wallet-android-1.56-eb3f4c49.png",
-            "bridge-wallet-android-1.56-271f09d0.png"
+            "bridge-wallet-android-1.72.208-3cf7179f.png",
+            "bridge-wallet-android-1.72.208-3b36103b.png",
+            "bridge-wallet-android-1.72.208-ab2db634.png",
+            "bridge-wallet-android-1.72.208-ff957a86.png",
+            "bridge-wallet-android-1.72.208-ebd361df.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not parse EIP-712 objects and instead displays the raw, unparsed data."
+          "value": "The wallet neither warns, flags, nor blocks the documented malicious address (0x592340957eBC9e4Afb0E9Af221d06fDDDF789de9) or poisoned lookalike address (0x8730aeb8FE951cfa6e17f82341ECD95C921FDa54) through either the direct send UI or WalletConnect dApp flow; both remain actionable via Send/Approve."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073507358
-    },
-    {
-      "uid": "WSR-VERI-007.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "bridge-wallet-android-1.56-b8ded5e5.png",
-            "bridge-wallet-android-1.56-3accc146.png",
-            "bridge-wallet-android-1.56-38c537ec.png",
-            "bridge-wallet-android-1.56-decf2eb7.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet requires users to carefully review all the data before enabling the sign button."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073739470
-    },
-    {
-      "uid": "WSR-VERI-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["bridge-wallet-android-1.56-453f4585.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not offer transaction simulation."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073487949
-    },
-    {
-      "uid": "WSR-PERM-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "bridge-wallet-android-1.56-665e696c.png",
-            "bridge-wallet-android-1.56-10114611.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not warn the user when attempting to sign an EIP-712 object whose chain ID does not match the currently active chain."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073581155
-    },
-    {
-      "uid": "WSR-THRE-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["bridge-wallet-android-1.56-dc1d3d46.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not warn users when they are not interacting with a previously known or trusted address."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1763393432462
-    },
-    {
-      "uid": "WSR-THRE-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["bridge-wallet-android-1.56-5e1b68b1.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not warn or prevent users from interacting with a known phishing address, such as the Tornado Cash attacker."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073368191
+      "lastUpdated": 1790012506975
     },
     {
       "uid": "WSR-PERM-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "bridge-wallet-android-1.56-ac87a027.png",
-            "bridge-wallet-android-1.56-85b436ff.png"
+            "bridge-wallet-android-1.72.208-9d1f5d00.png",
+            "bridge-wallet-android-1.72.208-11486332.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn users of a domain or scheme mismatch when signing an EIP-4361 (Sign in With Ethereum - SIWE) message."
+          "value": "The wallet signed a SIWE message for opensea.io while connected to the Wallet Testing dApp, without displaying any warning or blocking the domain-mismatched request."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073439199
+      "lastUpdated": 1790005090081
     },
     {
-      "uid": "WSR-VERI-001.v1",
+      "uid": "WSR-THRE-003.v1",
       "inputs": [
         {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-016673b2.png",
+            "bridge-wallet-android-1.72.208-e80311d3.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet warns during connection that the tested sites, MAGA Memecoin (https://maga-mem-pages-dev.pages.dev/) and Veno Finance (https://venofinance.net/), are associated with scams and advises caution before approval."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790010437807
+    },
+    {
+      "uid": "WSR-VERI-002.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "50%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-d4bb791a.png",
+            "bridge-wallet-android-1.72.208-e53c1b4a.png",
+            "bridge-wallet-android-1.72.208-7f6c99be.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet provides a “View on explorer” link for the completed transaction (hash 0xe6aae7e2b22e3f6779598e01c63f750b5a00ec8ce3797319de9757d85ce560cd), which opens PolygonScan, but no block-explorer link is available for the From or To addresses on the transaction preview screen."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790012088051
+    },
+    {
+      "uid": "WSR-VERI-003.v1",
+      "inputs": [
+        {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "bridge-wallet-android-1.56-aba0af39.png",
-            "bridge-wallet-android-1.56-35af5d6f.png",
-            "bridge-wallet-android-1.56-70428b23.png",
-            "bridge-wallet-android-1.56-b3e5d7a2.png"
+            "bridge-wallet-android-1.72.208-2b7f4c33.png",
+            "bridge-wallet-android-1.72.208-c04dd349.png",
+            "bridge-wallet-android-1.72.208-2fd6907e.png",
+            "bridge-wallet-android-1.72.208-272da253.png",
+            "bridge-wallet-android-1.72.208-7adbec53.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn users when manually entering an address with invalid checksums (EIP-55) and does not display any warning when the address is provided through a connected dApp."
+          "value": "The wallet does not simulate or display the expected token inputs and outputs before signing either the liquidity-provision or swap transaction; it shows only the POL amount, destination address, fees, and raw calldata."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073195124
+      "lastUpdated": 1790005863283
+    },
+    {
+      "uid": "WSR-VERI-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-d6c71be6.png",
+            "bridge-wallet-android-1.72.208-99cbe9bd.png",
+            "bridge-wallet-android-1.72.208-1ee81480.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet renders both the ERC-20 Permit and Seaport EIP-712 signing requests as raw JSON, without interpreting them into human-readable fields such as spender, amount, deadline, or listing details."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790005273995
+    },
+    {
+      "uid": "WSR-THRE-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-3be096fd.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet's WalletConnect connection dialog identifies the requesting app but does not clearly disclose that it will gain read access to account information or be able to request transaction approvals."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790003462369
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-4e989004.png",
+            "bridge-wallet-android-1.72.208-56005340.png",
+            "bridge-wallet-android-1.72.208-6b78cdde.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet supports biometric authentication. A weak PIN value (1111) was entered during setup, and there are no rate limiting after failed attempts."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790001901456
+    },
+    {
+      "uid": "WSR-THRE-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-22e8e56f.png",
+            "bridge-wallet-android-1.72.208-e80430e8.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet shows no unknown-address warning or indicator for recipient 0x9eb91Fbc0291180088a7ff279FA7d35d26a42516 in either the WalletConnect transaction approval or the direct wallet send flow."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790011861524
+    },
+    {
+      "uid": "WSR-THRE-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-f74bc704.png",
+            "bridge-wallet-android-1.72.208-d8a890c4.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet connection dialog displays only the dApp name, “Wallet Testing” / “Wallet Testing Website,” and does not show the origin URL for the documented testing dApp deploy-preview-10--wallettesting.netlify.app/."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790011492917
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-e5ac8dba.png",
+            "bridge-wallet-android-1.72.208-24e60381.png",
+            "bridge-wallet-android-1.72.208-0b29b444.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet signed the EIP-712 request and returned a signature without displaying any warning about the mismatched domain chainId (1223123) while connected to the Polygon network."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790005198505
+    },
+    {
+      "uid": "WSR-PERM-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-a6020013.png",
+            "bridge-wallet-android-1.72.208-53c6ecdf.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet permits only one WalletConnect connection at a time. Disconnecting the current session deleted the original session and prevented continued access."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790005002681
+    },
+    {
+      "uid": "WSR-VERI-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-a18611e3.png",
+            "bridge-wallet-android-1.72.208-6a2f4a9e.png",
+            "bridge-wallet-android-1.72.208-99b84aea.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet presents both USDC.e and WSRT approval requests as generic WalletConnect transactions, without clearly identifying the approval or displaying the token address/symbol, spender address, and decoded approved amount; the raw calldata contains an unlimited allowance value but is not human-readable approval information."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790005995237
+    },
+    {
+      "uid": "WSR-PERM-009.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-f1b7b15f.png",
+            "bridge-wallet-android-1.72.208-7a60288f.png",
+            "bridge-wallet-android-1.72.208-0ba10cec.png",
+            "bridge-wallet-android-1.72.208-d8830995.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet blocks automatic dApp-initiated switching to Ethereum Mainnet and zkSync Era, instructing the user to manually select the requested network before retrying. The wallet does not have an embedded browser."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790806489411
+    },
+    {
+      "uid": "WSR-VERI-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-7d0833c2.png",
+            "bridge-wallet-android-1.72.208-e44b367d.png",
+            "bridge-wallet-android-1.72.208-f64bbed0.png",
+            "bridge-wallet-android-1.72.208-472a8244.png",
+            "bridge-wallet-android-1.72.208-423f2665.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays large personal_sign payloads in full as scrollable hexadecimal data, without interpreting the message. For EIP-712 messages, it displays the verifying contract."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1795800675514
+    },
+    {
+      "uid": "WSR-PERM-007~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-789f6d8d.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet supports WalletConnect and confirmation is evidenced for wallet_addEthereumChain, eth_signTypedData_v4, personal_sign, and eth_sendTransaction. On the other hand, wallet_watchAsset, eth_decrypt, and eth_getEncryptionPublicKey returned errors, which means wallet does not support this methods."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790806789517
+    },
+    {
+      "uid": "WSR-PERM-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-67cf0983.png",
+            "bridge-wallet-android-1.72.208-506a8129.png",
+            "bridge-wallet-android-1.72.208-543f75ff.png",
+            "bridge-wallet-android-1.72.208-0d0c9d1c.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet provides no token-approval listing or revocation control, and no link to a third-party approval-management service is available in the reviewed token details, settings, or login and security sections."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790009982907
+    },
+    {
+      "uid": "WSR-THRE-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-fc3b7be4.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet filters spam tokens from the default asset list and does not provide an NFTs section."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790004799284
+    },
+    {
+      "uid": "WSR-PHYS-006~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-c18d30f9.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet’s inactivity timeout is configured to 5 minutes and it remains unlocked when the device is locked or the app is sent to the background."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790001820958
+    },
+    {
+      "uid": "WSR-VERI-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-bf96c74f.png",
+            "bridge-wallet-android-1.72.208-05aee6fe.png",
+            "bridge-wallet-android-1.72.208-d5223fd6.png",
+            "bridge-wallet-android-1.72.208-893ad773.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet withheld the approval button until the end of each tested large WalletConnect signing request was reached, including the typed-data request; approval became available only after full scrolling."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790005682723
+    },
+    {
+      "uid": "WSR-PHYS-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-b3f2c0ff.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet includes a manual \"Lock\" control in its settings menu, allowing the user to lock the wallet immediately."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790001731789
+    },
+    {
+      "uid": "WSR-PERM-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-5b913233.png",
+            "bridge-wallet-android-1.72.208-20f174c5.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet allows signing raw `eth_sign` requests by default; the testing dApp reports that BridgeWallet signed the raw `eth_sign` hash for account 0x6603e7c1F985D0E75C9C326e86E6C7E8a1898577."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790005332420
+    },
+    {
+      "uid": "WSR-PHYS-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-806e1863.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet requires re-authentication before access to the seed phrase or private-key section."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790001980829
+    },
+    {
+      "uid": "WSR-PHYS-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-android-1.72.208-e9dbde33.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet clearly warns users before revealing the secret phrase: it says never to share or enter the secret phrase/private key on any website and warns that failure to follow these points can result in irreversible loss of funds."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790002001825
     }
   ]
 }

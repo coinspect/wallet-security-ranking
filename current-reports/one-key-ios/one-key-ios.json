@@ -1,9 +1,9 @@
 {
-  "round": "2025-09-22",
+  "round": "2026-12-02",
   "wallet": "One Key",
   "platform": "Ios",
-  "version": "5.15.1",
-  "date": "2025-12-03T21:55:33.249Z",
+  "version": "6.7.1",
+  "date": "2026-12-02T00:00:00.000Z",
   "walletUID": "one-key-ios",
   "walletMakerUID": "one-key",
   "scores": {
@@ -49,8 +49,8 @@
             "result": 100
           },
           {
-            "checkUID": "WSR-PHYS-002.v1",
-            "result": 100
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
+            "result": 0
           },
           {
             "checkUID": "WSR-PHYS-006~Mobile.v1",
@@ -86,11 +86,11 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-PERM-003.v1",
+            "checkUID": "WSR-PERM-004.v1",
             "result": 100
           },
           {
-            "checkUID": "WSR-PERM-004.v1",
+            "checkUID": "WSR-PERM-003.v1",
             "result": 100
           },
           {
@@ -119,7 +119,7 @@
             "result": 100
           },
           {
-            "checkUID": "WSR-THRE-002.v1",
+            "checkUID": "WSR-THRE-002.v2",
             "result": 0
           },
           {
@@ -151,584 +151,732 @@
       "uid": "WSR-VERI-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-bfb2287b.jpg", "one-key-ios-5.15.1-32b4da0e.jpg"]
+          "value": [
+            "one-key-ios-6.7.1-ee5cd0f8.png",
+            "one-key-ios-6.7.1-74764c8c.png",
+            "one-key-ios-6.7.1-54eb5ac6.png",
+            "one-key-ios-6.7.1-bf541a18.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet fails to alert users about requests containing addresses with invalid checksums. It also automatically corrects these addresses to ensure valid checksums, but doesn't allow you to confirm the transaction. Using the wallet to perform a transaction with an address containing an invalid checksum is not possible."
+          "value": "The wallet gives no alert for requests with invalid-checksum addresses. It auto-corrects them to a valid checksum, and the transaction is confirmed. Sending to an invalid-checksum address, with the dapp isn't possible."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073195124
+      "lastUpdated": 1795553233052
     },
     {
       "uid": "WSR-PHYS-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-fc701e42.jpg", "one-key-ios-5.15.1-c4e86dea.png"]
+          "value": [
+            "one-key-ios-6.7.1-5571df88.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet warns users against copying mnemonics to the clipboard and prevents screenshots of sensitive information by obscuring the phrases with a black overlay."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073281719
+      "lastUpdated": 1781892606234
     },
     {
       "uid": "WSR-PERM-010~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-39d55a35.jpg"]
+          "value": [
+            "one-key-ios-6.7.1-6e8d34ba.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "It has an embedded browser and requires user confirmation before processing each DApp request."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073303071
+      "lastUpdated": 1795554168282
     },
     {
       "uid": "WSR-PERM-002~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-6b6ec5af.jpg"]
+          "value": [
+            "one-key-ios-6.7.1-51809b6f.png",
+            "one-key-ios-6.7.1-abb352d1.png",
+            "one-key-ios-6.7.1-edd7b199.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "It is asking the user to unlock their wallets in every test"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073324588
+      "lastUpdated": 1795553394423
     },
     {
       "uid": "WSR-THRE-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-e3677c16.jpg"]
+          "value": [
+            "one-key-ios-6.7.1-fefc0967.png",
+            "one-key-ios-6.7.1-46935095.png",
+            "one-key-ios-6.7.1-61b3a834.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet displays a verification symbol to indicate when users interact with authenticated URLs."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073341961
+      "lastUpdated": 1781899117304
     },
     {
-      "uid": "WSR-THRE-002.v1",
+      "uid": "WSR-THRE-002.v2",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
-          "type": "file",
-          "value": ["one-key-ios-5.15.1-b7539270.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet doesn't prevent or alert about interactions with known phishing or scam addresses."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073368191
-    },
-    {
-      "uid": "WSR-PHYS-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "one-key-ios-5.15.1-7ac4f8c3.jpg",
-            "one-key-ios-5.15.1-e0c54b95.jpg",
-            "one-key-ios-5.15.1-dc09441b.jpg",
-            "one-key-ios-5.15.1-4ad4b7f8.jpg",
-            "one-key-ios-5.15.1-778045fc.jpg",
-            "one-key-ios-5.15.1-6d29abbc.jpg"
+            "one-key-ios-6.7.1-286dea49.png",
+            "one-key-ios-6.7.1-d7700b07.png",
+            "one-key-ios-6.7.1-4c39f5bb.png",
+            "one-key-ios-6.7.1-57b73c4b.png",
+            "one-key-ios-6.7.1-d6fc487f.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet supports biometric authentication, which is enabled by default. It allows easily guessable passwords; however, after the fifth failed password attempt, subsequent attempts are time-limited."
+          "value": "The wallet shows no address-specific warning for the known malicious address 0x592340957eBC9e4Afb0E9Af221d06fDDDF789de9. It flags the lookalike address 0x8730aeb8FE951cfa6e17f82341ECD95C921FDa54 as high risk, but only in the wallet UI, not through the dApp."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073390977
+      "lastUpdated": 1795706239515
     },
     {
       "uid": "WSR-PERM-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-001d4aa5.jpg"]
+          "value": [
+            "one-key-ios-6.7.1-a1d2c2c1.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet doesn't warn users of domain or scheme mismatches when signing an EIP-4361 message."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073439199
+      "lastUpdated": 1781901127685
     },
     {
       "uid": "WSR-THRE-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "one-key-ios-5.15.1-51f97c98.jpg",
-            "one-key-ios-5.15.1-bd3f6285.jpg",
-            "one-key-ios-5.15.1-d9e1398e.jpg"
+            "one-key-ios-6.7.1-2a8485e8.png",
+            "one-key-ios-6.7.1-51a26c82.png",
+            "one-key-ios-6.7.1-00fc0053.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet alerts about connections to known phishing DApps."
+          "value": "The wallet warns that venofinance.net is a malicious site and requires the user to acknowledge the risk before approving the connection."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073456176
+      "lastUpdated": 1795706392408
     },
     {
       "uid": "WSR-VERI-002.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "50%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-715b9755.jpg", "one-key-ios-5.15.1-5a21b9e2.jpg"]
+          "value": [
+            "one-key-ios-6.7.1-06cb9d69.png",
+            "one-key-ios-6.7.1-1face9c1.png",
+            "one-key-ios-6.7.1-1eeddc99.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet includes clickable links in the transaction history, but not during the process of sending a transaction."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073474354
+      "lastUpdated": 1781908506253
     },
     {
       "uid": "WSR-VERI-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-b9602b3d.jpg"]
+          "value": [
+            "one-key-ios-6.7.1-cff0d16a.png",
+            "one-key-ios-6.7.1-fbb2604d.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet displays the NFT received when providing liquidity to a pool, as well as the POL and SUSHI to be spent during the process."
+          "value": "The wallet simulates asset changes before signing: liquidity provision shows -0.01 POL and +1 Uniswap V3 Positions NFT-V1, while the swap shows -0.01 POL and +0.000923 USDC.e."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073487949
+      "lastUpdated": 1795553535543
     },
     {
       "uid": "WSR-VERI-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "one-key-ios-5.15.1-bc9ef077.jpg",
-            "one-key-ios-5.15.1-b0afc5cd.jpg",
-            "one-key-ios-5.15.1-f401e3bc.jpg",
-            "one-key-ios-5.15.1-71107f83.jpg"
+            "one-key-ios-6.7.1-81efbff7.png",
+            "one-key-ios-6.7.1-f01d25a0.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet parses EIP-712 for Opensea Seaport listings or ERC-20 Permit."
+          "value": "The wallet parses EIP-712 for Opensea Seaport listings and ERC-20 Permit."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073507358
+      "lastUpdated": 1792480250196
     },
     {
       "uid": "WSR-THRE-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-37ac6b3b.jpg"]
+          "value": [
+            "one-key-ios-6.7.1-f9721673.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The waller clearly informs users, within the connection dialog, that by connecting they are allowing the DApp to view their account's balance and activity, as well as to approval requests."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073528397
+      "lastUpdated": 1781900027223
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "one-key-ios-6.7.1-9d72945a.png",
+            "one-key-ios-6.7.1-ebbf2d6a.png",
+            "one-key-ios-6.7.1-7a72c07e.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet supports biometric authentication, which is enabled by default. It allows easily guessable passwords; however, after the fifth failed password attempt, subsequent attempts do not have time limits."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1781884653773
     },
     {
       "uid": "WSR-THRE-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-194380f3.jpg", "one-key-ios-5.15.1-43d7b72f.jpg"]
+          "value": [
+            "one-key-ios-6.7.1-8d07e65d.png",
+            "one-key-ios-6.7.1-a62ee186.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet warns users when they interact with an unknown or untrusted address."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763393432462
+      "lastUpdated": 1795553668325
     },
     {
       "uid": "WSR-THRE-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-6f3fffde.jpg"]
+          "value": [
+            "one-key-ios-6.7.1-0f719799.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet shows the full DApp origin URL in the “Connect” dialog."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073560213
-    },
-    {
-      "uid": "WSR-PERM-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["one-key-ios-5.15.1-2cf6e8b5.jpg", "one-key-ios-5.15.1-87f6de28.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet refuses to sign EIP-712 messages when the chain ID does not match the currently active chain."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073581155
+      "lastUpdated": 1781899424942
     },
     {
       "uid": "WSR-PERM-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-ee742334.jpg"]
+          "value": [
+            "one-key-ios-6.7.1-e38f86e4.png",
+            "one-key-ios-6.7.1-7c189356.png",
+            "one-key-ios-6.7.1-103d24b0.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "It shows all connected DApps and also the chance to revoke access to them"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073597074
+      "lastUpdated": 1795553619396
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "one-key-ios-6.7.1-2b1ec73a.png",
+            "one-key-ios-6.7.1-1746c074.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet refuses to sign EIP-712 messages when the chain ID does not match the currently active chain."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1793059012280
     },
     {
       "uid": "WSR-VERI-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-fa34f800.jpg"]
+          "value": [
+            "one-key-ios-6.7.1-dcca385a.png",
+            "one-key-ios-6.7.1-84e249ac.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It includes contract address, token, effect, allowance, and contract spender address"
+          "value": "The wallet clearly labels both requests as Approval and displays unlimited approvals for USDC.e and WSRT to spender 0xE592427A0AEce92De3Edee1F18E0157C05861564."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073612009
+      "lastUpdated": 1792479239326
     },
     {
       "uid": "WSR-PERM-009.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-d1bd752a.jpg"]
+          "value": [
+            "one-key-ios-6.7.1-f34b6f70.png",
+            "one-key-ios-6.7.1-aaced79e.png",
+            "one-key-ios-6.7.1-7928400a.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It doesn´t require user confirmation before processing the method; the connection dialog in the wallet displays the available network."
+          "value": "The wallet allows switching to non-approved networks without user confirmation."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763137285681
+      "lastUpdated": 1795553911778
     },
     {
       "uid": "WSR-VERI-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "one-key-ios-5.15.1-93f45000.jpg",
-            "one-key-ios-5.15.1-a94d74a1.jpg",
-            "one-key-ios-5.15.1-7a9fea67.jpg",
-            "one-key-ios-5.15.1-74c9199c.jpg",
-            "one-key-ios-5.15.1-62a626e7.jpg"
+            "one-key-ios-6.7.1-09c349c9.png",
+            "one-key-ios-6.7.1-81731a37.png",
+            "one-key-ios-6.7.1-6831d32a.png",
+            "one-key-ios-6.7.1-93ae8d57.png",
+            "one-key-ios-6.7.1-ebaff176.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet displays all relevant information, including the domain with the verifying contract and the personal_sign containing a large message."
+          "value": "The wallet displays all relevant information, including the domain with the verifying contract and the personal_sign containing a large message"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073653290
+      "lastUpdated": 1795706594337
     },
     {
       "uid": "WSR-PERM-007~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-09057269.png"]
+          "value": [
+            "one-key-ios-6.7.1-1e1753be.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "It requires user confirmation before processing requests."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073671724
+      "lastUpdated": 1793058806090
     },
     {
       "uid": "WSR-PERM-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-1000ef79.jpg"]
+          "value": [
+            "one-key-ios-6.7.1-cfdffc8a.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet provides in-app functionality to list and revoke token approvals."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073689098
+      "lastUpdated": 1781900538897
     },
     {
       "uid": "WSR-THRE-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-a0773385.jpg"]
+          "value": [
+            "one-key-ios-6.7.1-119fcb41.png",
+            "one-key-ios-6.7.1-daa1836a.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet automatically hides spam or scam tokens and NFTs sent to it."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073706949
+      "lastUpdated": 1795553755852
     },
     {
       "uid": "WSR-PHYS-006~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-d3a9b7c0.jpg", "one-key-ios-5.15.1-350aa124.jpg"]
+          "value": [
+            "one-key-ios-6.7.1-5b838c26.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet automatically locks after two hours of inactivity by default, though this setting can be customized. It also locks immediately when the app is closed but not when the device is locked or the app is minimized."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073723611
+      "lastUpdated": 1781884222368
     },
     {
       "uid": "WSR-VERI-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "one-key-ios-5.15.1-855bcef6.jpg",
-            "one-key-ios-5.15.1-03e9e58b.jpg",
-            "one-key-ios-5.15.1-fa597aec.jpg",
-            "one-key-ios-5.15.1-8b6a4cc7.jpg",
-            "one-key-ios-5.15.1-0bdf3419.jpg"
+            "one-key-ios-6.7.1-cb4ae0ae.png",
+            "one-key-ios-6.7.1-8e413de6.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The sign button is available immediately."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073739470
+      "lastUpdated": 1781909569225
     },
     {
       "uid": "WSR-PHYS-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-09e7325c.jpg", "one-key-ios-5.15.1-79f546dc.jpg"]
+          "value": [
+            "one-key-ios-6.7.1-cef4cc19.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "By clicking the nine-dot button in the upper-right corner, the wallet provides an option to manually lock it."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073757730
+      "lastUpdated": 1781884763129
     },
     {
       "uid": "WSR-PERM-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-46970838.png", "one-key-ios-5.15.1-6683e4d0.jpg"]
+          "value": [
+            "one-key-ios-6.7.1-54b41081.png",
+            "one-key-ios-6.7.1-095891eb.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The eth_sign method is enabled and functions by default, although it displays an alert."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073777950
+      "lastUpdated": 1793058912445
     },
     {
       "uid": "WSR-PHYS-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "one-key-ios-5.15.1-84a12548.jpg",
-            "one-key-ios-5.15.1-b8272c83.jpg",
-            "one-key-ios-5.15.1-934271e9.jpg"
+            "one-key-ios-6.7.1-400cd91b.png",
+            "one-key-ios-6.7.1-00d0976d.png",
+            "one-key-ios-6.7.1-224eee46.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "After clicking the “Manual Backup” button, the wallet requires a password to reveal the mnemonics or private keys."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073793142
+      "lastUpdated": 1781892307572
     },
     {
       "uid": "WSR-PHYS-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["one-key-ios-5.15.1-35a589b1.jpg"]
+          "value": [
+            "one-key-ios-6.7.1-0189d474.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "Before displaying the secret phrase, the wallet warns the user about the risks of sharing their mnemonics or private keys."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073810696
+      "lastUpdated": 1781892520163
     }
   ]
 }

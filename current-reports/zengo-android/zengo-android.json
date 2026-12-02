@@ -1,26 +1,63 @@
 {
-  "round": "2025-09-22",
+  "round": "2026-12-02",
   "wallet": "Zengo",
   "platform": "Android",
-  "version": "9.4.1",
-  "date": "2025-12-12T13:54:35.964Z",
+  "version": "10.3.1",
+  "date": "2026-12-02T00:00:00.000Z",
   "walletUID": "zengo-android",
   "walletMakerUID": "zengo",
   "scores": {
     "categories": [
       {
-        "categoryUID": "WSR-PHYS",
+        "categoryUID": "WSR-VERI",
         "checkResults": [
           {
-            "checkUID": "WSR-PHYS-002.v1",
+            "checkUID": "WSR-VERI-001.v1",
             "result": 100
           },
           {
-            "checkUID": "WSR-PHYS-004.v1",
+            "checkUID": "WSR-VERI-002.v1",
+            "result": 50
+          },
+          {
+            "checkUID": "WSR-VERI-003.v1",
             "result": 0
           },
           {
+            "checkUID": "WSR-VERI-004.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-VERI-005.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-VERI-006.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-007.v1",
+            "result": 0
+          }
+        ]
+      },
+      {
+        "categoryUID": "WSR-PHYS",
+        "checkResults": [
+          {
+            "checkUID": "WSR-PHYS-001.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
+            "result": 100
+          },
+          {
             "checkUID": "WSR-PHYS-006~Mobile.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PHYS-004.v1",
             "result": 0
           },
           {
@@ -30,9 +67,46 @@
           {
             "checkUID": "WSR-PHYS-003.v1",
             "result": 100
+          }
+        ]
+      },
+      {
+        "categoryUID": "WSR-PERM",
+        "checkResults": [
+          {
+            "checkUID": "WSR-PERM-010~Mobile.v1",
+            "result": 100
           },
           {
-            "checkUID": "WSR-PHYS-001.v1",
+            "checkUID": "WSR-PERM-002~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-001.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PERM-003.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-004.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-009.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-007~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-005.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PERM-006.v1",
             "result": 100
           }
         ]
@@ -41,19 +115,15 @@
         "categoryUID": "WSR-THRE",
         "checkResults": [
           {
-            "checkUID": "WSR-THRE-007.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-003.v1",
-            "result": 0
-          },
-          {
             "checkUID": "WSR-THRE-001.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-THRE-006.v1",
+            "checkUID": "WSR-THRE-002.v2",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-THRE-003.v1",
             "result": 0
           },
           {
@@ -65,82 +135,12 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-THRE-002.v1",
-            "result": 0
-          }
-        ]
-      },
-      {
-        "categoryUID": "WSR-PERM",
-        "checkResults": [
-          {
-            "checkUID": "WSR-PERM-005.v1",
+            "checkUID": "WSR-THRE-006.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-PERM-004.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-006.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-010~Mobile.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-009.v1",
+            "checkUID": "WSR-THRE-007.v1",
             "result": 0
-          },
-          {
-            "checkUID": "WSR-PERM-007~Mobile.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-002~Mobile.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-003.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-001.v1",
-            "result": 0
-          }
-        ]
-      },
-      {
-        "categoryUID": "WSR-VERI",
-        "checkResults": [
-          {
-            "checkUID": "WSR-VERI-005.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-VERI-006.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-VERI-002.v1",
-            "result": 50
-          },
-          {
-            "checkUID": "WSR-VERI-004.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-VERI-007.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-VERI-003.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-VERI-001.v1",
-            "result": 100
           }
         ]
       }
@@ -148,592 +148,740 @@
   },
   "results": [
     {
-      "uid": "WSR-PHYS-002.v1",
+      "uid": "WSR-VERI-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
-          "type": "file",
-          "value": ["zengo-android-9.4.1-c0ae8552.png", "zengo-android-9.4.1-5b29ebed.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet allows users to register using an email address and mandates biometric authentication to proceed with the wallet setup."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073390977
-    },
-    {
-      "uid": "WSR-PHYS-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "zengo-android-9.4.1-1123e0db.png",
-            "zengo-android-9.4.1-2ab4d8c9.png",
-            "zengo-android-9.4.1-a550b364.png"
+            "zengo-android-10.3.1-75cfde2b.png",
+            "zengo-android-10.3.1-0f01a41e.png",
+            "zengo-android-10.3.1-76ccca68.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not feature a manual lock button."
+          "value": "The wallet blocks the invalid-checksum address 0x02970EA171A97EB0d627CB7EC9ABaC308253C716 in both manual entry and the dApp request: manual entry returns a valid MATIC_POLYGON address error, and the dApp confirmation control remains disabled."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073757730
-    },
-    {
-      "uid": "WSR-PHYS-006~Mobile.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "zengo-android-9.4.1-80d4780d.png",
-            "zengo-android-9.4.1-29025599.png",
-            "zengo-android-9.4.1-146aa986.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet lacks an auto-lock configuration within the settings menu and it does not lock itself after one minute of inactivity when sending the app to background execution or when the device gets locked."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073723611
-    },
-    {
-      "uid": "WSR-PHYS-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "zengo-android-9.4.1-9f4b0618.png",
-            "zengo-android-9.4.1-2ed60bad.png",
-            "zengo-android-9.4.1-ee7469d8.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not support seed-phrase backup. Instead, it uses a cloud service like Google Drive or Dropbox for storage, and you can retrieve your wallet with your email."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073793142
-    },
-    {
-      "uid": "WSR-PHYS-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "zengo-android-9.4.1-9b4c705b.png",
-            "zengo-android-9.4.1-f3172d1d.png",
-            "zengo-android-9.4.1-fcf2ab1c.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not support seed-phrase backup. Instead, it uses a cloud service like Google Drive or Dropbox for storage, and you can retrieve your wallet with your email."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073810696
+      "lastUpdated": 1791235551277
     },
     {
       "uid": "WSR-PHYS-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "zengo-android-9.4.1-966017dc.png",
-            "zengo-android-9.4.1-252540a4.png",
-            "zengo-android-9.4.1-6cd55474.png"
+            "zengo-android-10.3.1-d02e746d.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet does not support seed-phrase backup. Instead, it uses a cloud service like Google Drive or Dropbox for storage, and you can retrieve your wallet with your email."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073281719
-    },
-    {
-      "uid": "WSR-THRE-007.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["zengo-android-9.4.1-d8f15d9b.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet fails to hide spam or scam NFTs sent to the wallet."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073706949
-    },
-    {
-      "uid": "WSR-PERM-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "zengo-android-9.4.1-e73365b1.png",
-            "zengo-android-9.4.1-7d56216b.png",
-            "zengo-android-9.4.1-85d2cb4e.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not offer token allowance revocation within the app, nor does it provide a third-party external link for this purpose."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073689098
-    },
-    {
-      "uid": "WSR-THRE-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["zengo-android-9.4.1-7a77970f.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not alert about connections to known phishing dApps."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073456176
-    },
-    {
-      "uid": "WSR-THRE-001.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "zengo-android-9.4.1-80a96625.png",
-            "zengo-android-9.4.1-a474735e.png",
-            "zengo-android-9.4.1-064eaf2b.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not inform users when they are interacting with well-known, verified dApps."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073341961
-    },
-    {
-      "uid": "WSR-THRE-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["zengo-android-9.4.1-e4441b41.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not display the dApp origin URL at all within the connection dialog."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073560213
-    },
-    {
-      "uid": "WSR-THRE-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["zengo-android-9.4.1-78b4bfff.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not inform users, within the connection dialog, that by connecting they are allowing the dApp to view their wallet balance and activity, as well as to request transaction approvals."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073528397
-    },
-    {
-      "uid": "WSR-PERM-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "zengo-android-9.4.1-7f87e2a4.png",
-            "zengo-android-9.4.1-453f06f6.png",
-            "zengo-android-9.4.1-2b4ef058.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet lists connected dApps and allows effective access revocation."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073597074
-    },
-    {
-      "uid": "WSR-PERM-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["zengo-android-9.4.1-69024cc4.png", "zengo-android-9.4.1-80d94f43.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not support the eth_sign method."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073777950
+      "lastUpdated": 1791232593530
     },
     {
       "uid": "WSR-PERM-010~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zengo-android-9.4.1-26c4b671.png"]
+          "value": [
+            "zengo-android-10.3.1-efe00977.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet lacks an embedded browser."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073303071
-    },
-    {
-      "uid": "WSR-PERM-009.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["zengo-android-9.4.1-0a8fcc73.png", "zengo-android-9.4.1-ed188ae0.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not prompt the user for confirmation when switching networks, and it does not provide a way to modify networks within the connection dialog."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1763137285681
-    },
-    {
-      "uid": "WSR-PERM-007~Mobile.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["zengo-android-9.4.1-d57be771.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet implements Wallet Connect and it requires user confirmation before processing each request to the following RPC endpoints: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData*, personal_sign, eth_sendTransaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073671724
+      "lastUpdated": 1791236117654
     },
     {
       "uid": "WSR-PERM-002~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
-          "type": "file",
-          "value": ["zengo-android-9.4.1-b19c73b5.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet lacks a manual or automatic lock feature, but it enforces biometric authentication for every request."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073324588
-    },
-    {
-      "uid": "WSR-VERI-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["zengo-android-9.4.1-e9eeff0a.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet shows the token and effect, but it does not show the spender address or the amount within an approval transaction preview."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073612009
-    },
-    {
-      "uid": "WSR-VERI-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "zengo-android-9.4.1-76a0ad34.png",
-            "zengo-android-9.4.1-a82b05b8.png",
-            "zengo-android-9.4.1-fcdb781b.png",
-            "zengo-android-9.4.1-ebae869e.png"
+            "zengo-android-10.3.1-ab972574.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not truncate large messages when signing a personal sign request and also displays the verifying contract of an EIP-712 object."
+          "value": "The wallet supports WalletConnect and requires user to unlock it before processing every request."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073653290
+      "lastUpdated": 1791236642421
     },
     {
-      "uid": "WSR-VERI-002.v1",
+      "uid": "WSR-THRE-001.v1",
       "inputs": [
         {
-          "type": "select",
-          "value": "50%"
-        },
-        {
-          "type": "file",
-          "value": ["zengo-android-9.4.1-a84a3082.png", "zengo-android-9.4.1-94721c9b.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet includes clickable links only in the wallet history by providing a link to the transaction hash when clicking on \"Status\", but it does not offer clickable links in the transaction preview."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073474354
-    },
-    {
-      "uid": "WSR-VERI-004.v1",
-      "inputs": [
-        {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zengo-android-9.4.1-6bcd86fe.png", "zengo-android-9.4.1-b63c84d9.png"]
+          "value": [
+            "zengo-android-10.3.1-3d9e2bef.png",
+            "zengo-android-10.3.1-b8ada175.png",
+            "zengo-android-10.3.1-2b39761a.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not parse EIP-712 objects and instead displays the raw, unparsed data."
+          "value": "The wallet does not visibly distinguish the known dApps Uniswap and Aave from the unknown \"Wallet Testing\" dApp on the connection prompt; all are presented with the same connection UI and no trust or verification badge."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073507358
+      "lastUpdated": 1791231412243
     },
     {
-      "uid": "WSR-VERI-007.v1",
+      "uid": "WSR-THRE-002.v2",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zengo-android-9.4.1-419e4d17.png", "zengo-android-9.4.1-b6a7dcb3.png"]
+          "value": [
+            "zengo-android-10.3.1-c2007d5e.png",
+            "zengo-android-10.3.1-80560d66.png",
+            "zengo-android-10.3.1-d78f9374.png",
+            "zengo-android-10.3.1-3ad67b1c.png",
+            "zengo-android-10.3.1-74ff753e.png",
+            "zengo-android-10.3.1-3f473ea8.png",
+            "zengo-android-10.3.1-48152e1d.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Sign buttons are always enabled."
+          "value": "The wallet allows both the documented malicious address (0x592340957eBC9e4Afb0E9Af221d06fDDDF789de9) and the poisoned lookalike address (0x8730aeb8FE951cfa6e17f82341ECD95C921FDa54) to proceed to an enabled Send action in the manual UI without any address-specific warning, flag, or block. The dApp flow shows only the same generic “private address” warning for both requests, not malicious-address or lookalike detection."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073739470
-    },
-    {
-      "uid": "WSR-VERI-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["zengo-android-9.4.1-2e0e7f83.png", "zengo-android-9.4.1-ecd240eb.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not provide a transaction simulation when attempting to sign or before executing a transaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073487949
-    },
-    {
-      "uid": "WSR-PERM-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["zengo-android-9.4.1-794b6fa7.png", "zengo-android-9.4.1-2151c67d.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet refuses to sign an EIP-712 object with a chainId that does not match the currently active chain."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073581155
-    },
-    {
-      "uid": "WSR-THRE-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["zengo-android-9.4.1-534aafea.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not warn users when they are not interacting with a previously known or trusted address."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1763393432462
-    },
-    {
-      "uid": "WSR-THRE-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["zengo-android-9.4.1-1f4031a4.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not warn or prevent users from interacting with a known phishing address, such as the Tornado Cash attacker."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073368191
+      "lastUpdated": 1791235259028
     },
     {
       "uid": "WSR-PERM-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zengo-android-9.4.1-8796c72f.png", "zengo-android-9.4.1-f36daac6.png"]
+          "value": [
+            "zengo-android-10.3.1-9d6d5cfd.png",
+            "zengo-android-10.3.1-818461fd.png",
+            "zengo-android-10.3.1-362ba9fb.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn users of a domain or scheme mismatch when signing an EIP-4361 (Sign in With Ethereum - SIWE) message."
+          "value": "The wallet signed the SIWE request without warning or blocking despite the message domain being opensea.io and the requesting origin being https://deploy-preview-12--wallettesting.netlify.app."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073439199
+      "lastUpdated": 1791231822143
     },
     {
-      "uid": "WSR-VERI-001.v1",
+      "uid": "WSR-THRE-003.v1",
       "inputs": [
         {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-291d749d.png",
+            "zengo-android-10.3.1-2820cce2.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet presents standard WalletConnect approval prompts for the known phishing sites https://maga-mem-pages-dev.pages.dev/ and https://venofinance.net/ without any phishing warning or connection block."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791231518529
+    },
+    {
+      "uid": "WSR-VERI-002.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "50%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-aa502d9b.png",
+            "zengo-android-10.3.1-cc71f1b7.png",
+            "zengo-android-10.3.1-5702f95f.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet provides a working block-explorer link in transaction history: the completed Polygon transfer opens on Polygonscan. No clickable explorer link for an address, contract, or transaction hash is shown on the transaction confirmation preview screen."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791466303212
+    },
+    {
+      "uid": "WSR-VERI-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-b53fc443.png",
+            "zengo-android-10.3.1-841f2009.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet does not display simulated execution effects or expected token inputs and outputs before signing either the liquidity-provision or swap transaction; it only shows the 0.01 MATIC transaction amount, network fee, and Polygon network."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791231065018
+    },
+    {
+      "uid": "WSR-VERI-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-92387711.png",
+            "zengo-android-10.3.1-f69e19bb.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays both the ERC-20 Permit (USD Coin (PoS)) and Seaport EIP-712 signing requests as raw JSON, including domain and types fields, rather than interpreting them into human-readable signing details."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791232212856
+    },
+    {
+      "uid": "WSR-THRE-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-37d17b0c.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet's connection dialog identifies the requesting app as “Wallet Testing” but does not disclose that it will receive account read access or be able to request transaction approvals."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791231300661
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zengo-android-9.4.1-016f8f47.png", "zengo-android-9.4.1-16520060.png"]
+          "value": [
+            "zengo-android-10.3.1-d9090176.png",
+            "zengo-android-10.3.1-9c59be86.png",
+            "zengo-android-10.3.1-d6c9cf02.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet refuses to process transactions when provided with addresses that have invalid checksums (EIP-55), either entered manually or through a dApp."
+          "value": "The wallet allows users to register using an email address and mandates biometric authentication to proceed with the wallet setup."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073195124
+      "lastUpdated": 1791232800416
+    },
+    {
+      "uid": "WSR-THRE-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-8450ed62.png",
+            "zengo-android-10.3.1-3ff1bd68.png",
+            "zengo-android-10.3.1-e2b3b39a.png",
+            "zengo-android-10.3.1-62d4b78d.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet warns that the dApp-initiated transfer is to a private address, but the direct wallet transfer to fresh address 0x9eb91Fbc0291180088a7ff279FA7d35d26a42516 shows no unknown-address warning or indicator."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791235002582
+    },
+    {
+      "uid": "WSR-THRE-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-82dd7651.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet’s WalletConnect connection prompt displays only the dApp name and description (“Wallet Testing” / “Wallet Testing Website”), not the tested origin URL https://deploy-preview-12--wallettesting.netlify.app/, so the full origin cannot be verified."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791231275075
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-cd935332.png",
+            "zengo-android-10.3.1-9bde3e16.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet rejects the EIP-712 signing request with the mismatched chainId: the confirmation control is disabled and the request cannot be signed."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791232040567
+    },
+    {
+      "uid": "WSR-PERM-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-1eae8f47.png",
+            "zengo-android-10.3.1-e8513ad3.png",
+            "zengo-android-10.3.1-1bfd5994.png",
+            "zengo-android-10.3.1-f83c610a.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet lists multiple connected dApps and provides a Disconnect control for Wallet Testing (https://deploy-preview-12--wallettesting.netlify.app), which is removed from the list after disconnection. Revocation prevents further RPC requests."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791231705665
+    },
+    {
+      "uid": "WSR-VERI-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-cfcc33a1.png",
+            "zengo-android-10.3.1-0b962b98.png",
+            "zengo-android-10.3.1-ae683368.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet identifies both requests as approvals, but neither dialog displays the spender address or approved amount; the custom WSR Test Token (WSRT) request also does not identify the token by symbol or address in the approval dialog. The tested tokens are USDC.e and WSR Test Token (WSRT)."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791231134145
+    },
+    {
+      "uid": "WSR-PERM-009.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-c1ca3422.png",
+            "zengo-android-10.3.1-38214519.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet blocks wallet_switchEthereumChain requests through WalletConnect: requests for Ethereum Mainnet (0x1) and zkSync Era (0x144) were rejected and the active chain remained Polygon (0x89). The wallet has no embedded browser, and WalletConnect reports that this action is unsupported."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791236060610
+    },
+    {
+      "uid": "WSR-VERI-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-7731e332.png",
+            "zengo-android-10.3.1-d98eb85b.png",
+            "zengo-android-10.3.1-3008a989.png",
+            "zengo-android-10.3.1-07cd8192.png",
+            "zengo-android-10.3.1-c1c7f9a6.png",
+            "zengo-android-10.3.1-f7bbc6ef.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet renders the large personal_sign message and EIP-712 payloads in a scrollable Full Message view without visible truncation. The EIP-712 domains display verifyingContract values 0x0000000000000068F116a894984e2DB1123eB395 and 0xC08f20F90193C1124C83d0237374e91f910ea64e, and the complete structured payloads can be inspected through their closing fields."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791232155494
+    },
+    {
+      "uid": "WSR-PERM-007~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-02ec9293.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet implements Wallet Connect and it requires user confirmation before processing each request to the following RPC endpoints: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData*, personal_sign, eth_sendTransaction."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791235869156
+    },
+    {
+      "uid": "WSR-PERM-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-9ef51085.png",
+            "zengo-android-10.3.1-f2a6b0c4.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet does not provide a token-approval listing, revocation control, or link to a third-party approval-management service."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791235724000
+    },
+    {
+      "uid": "WSR-THRE-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-70fd0fa3.png",
+            "zengo-android-10.3.1-d8056c3a.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays a likely spam NFT by default in My Gallery, advertising “YOU’VE WON THE ETH AIRDROP” and evmpool.io. The unfiltered NFT’s contract address is not documented."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791466387302
+    },
+    {
+      "uid": "WSR-PHYS-006~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-4a2de386.png",
+            "zengo-android-10.3.1-70508de4.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet lacks an auto-lock configuration within the settings menu and it does not lock itself after one minute of inactivity when sending the app to background execution or when the device gets locked."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791232943007
+    },
+    {
+      "uid": "WSR-VERI-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-46a44054.png",
+            "zengo-android-10.3.1-e20afef0.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet exposes an active “Slide to Confirm” signing control before the full message content has been scrolled to the end, including for the EIP-712 Seaport typed-data request."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791232352126
+    },
+    {
+      "uid": "WSR-PHYS-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-abc46b1f.png",
+            "zengo-android-10.3.1-c0d7e74f.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet does not feature a manual lock button."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791232866659
+    },
+    {
+      "uid": "WSR-PERM-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-2f99aaa9.png",
+            "zengo-android-10.3.1-7a82b7a6.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet rejects the eth_sign request by reporting that Zengo does not support this action, rather than signing it."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791232303378
+    },
+    {
+      "uid": "WSR-PHYS-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-e05b192d.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet does not support seed-phrase backup. Instead, it uses a cloud service like Google Drive or Dropbox for storage, and you can retrieve your wallet with your email."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791232565543
+    },
+    {
+      "uid": "WSR-PHYS-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zengo-android-10.3.1-9c202a7a.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet does not support seed-phrase backup. Instead, it uses a cloud service like Google Drive or Dropbox for storage, and you can retrieve your wallet with your email."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791232578510
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
-  "round": "2025-09-22",
+  "round": "2026-12-02",
   "wallet": "MEW Wallet",
   "platform": "Ios",
-  "version": "3.2.0",
-  "date": "2025-12-03T21:55:33.249Z",
+  "version": "4.2.0",
+  "date": "2026-12-02T00:00:00.000Z",
   "walletUID": "mew-wallet-ios",
   "walletMakerUID": "mew-wallet",
   "scores": {
@@ -33,7 +33,7 @@
           },
           {
             "checkUID": "WSR-VERI-006.v1",
-            "result": 100
+            "result": 0
           },
           {
             "checkUID": "WSR-VERI-007.v1",
@@ -49,7 +49,7 @@
             "result": 100
           },
           {
-            "checkUID": "WSR-PHYS-002.v1",
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
             "result": 100
           },
           {
@@ -86,11 +86,11 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-PERM-003.v1",
+            "checkUID": "WSR-PERM-004.v1",
             "result": 100
           },
           {
-            "checkUID": "WSR-PERM-004.v1",
+            "checkUID": "WSR-PERM-003.v1",
             "result": 100
           },
           {
@@ -119,7 +119,7 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-THRE-002.v1",
+            "checkUID": "WSR-THRE-002.v2",
             "result": 0
           },
           {
@@ -151,556 +151,729 @@
       "uid": "WSR-VERI-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-1de337a0.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-4e66d649.png",
+            "mew-wallet-ios-4.2.0-aafe5a5e.png",
+            "mew-wallet-ios-4.2.0-ef301358.png",
+            "mew-wallet-ios-4.2.0-f77cdc24.png",
+            "mew-wallet-ios-4.2.0-00d42df0.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It doesn't show any warning about incorrect address checksums and fixes the address, letting you confirm the transaction."
+          "value": "The wallet allowed the invalid-checksum recipient address 0x02970EA171A97EB0d627CB7EC9ABaC308253C716 to proceed from both the manual send flow and the dApp request without a checksum warning; the dApp returned a transaction hash."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073195124
+      "lastUpdated": 1791234774287
     },
     {
       "uid": "WSR-PHYS-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-0a36e058.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-ea21b08c.png",
+            "mew-wallet-ios-4.2.0-3b171bb8.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet warns the user about the risks of taking screenshot captures and doesn't allow you to copy the secrets."
+          "value": "The wallet prevents copying the recovery phrase and warns users not to screenshot it; when a screenshot is taken, it displays a warning that recovery-phrase screenshots are unsafe and should be removed."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073281719
+      "lastUpdated": 1791221869359
     },
     {
       "uid": "WSR-PERM-010~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-8d4b1eb2.jpg", "mew-wallet-ios-3.2.0-f7845c51.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-3a11dac3.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet skips user confirmation for eth_getEncryptionPublicKey"
+          "value": "The wallet’s batch result does not confirm explicit user confirmation for every privileged request: wallet_addEthereumChain was not sent because the wallet doesn't support the method, wallet_watchAsset was unsupported, and eth_getEncryptionPublicKey."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073303071
+      "lastUpdated": 1795721007569
     },
     {
       "uid": "WSR-PERM-002~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-2497c3cd.jpg", "mew-wallet-ios-3.2.0-fc065be5.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-e40f487b.png",
+            "mew-wallet-ios-4.2.0-9a516e45.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet requires the user to unlock it before processing each request."
+          "value": "Every request requires unlocking before processing and no information is leaked while locked"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073324588
+      "lastUpdated": 1795720610338
     },
     {
       "uid": "WSR-THRE-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-f098d098.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-cf4297a3.png",
+            "mew-wallet-ios-4.2.0-078d2c1e.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet doesn't inform users when they are interacting with well-known, verified URLs (DApps) like 1inch."
+          "value": "The wallet presents equivalent connection prompts for the verified dApp https://app.uniswap.org and the unknown dApp https://deploy-preview-12--wallettesting.netlify.app, with no visible verified-dApp checkmark, trust badge, or other trust indicator."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073341961
+      "lastUpdated": 1791222369908
     },
     {
-      "uid": "WSR-THRE-002.v1",
+      "uid": "WSR-THRE-002.v2",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-03c58c3c.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-7912ace1.png",
+            "mew-wallet-ios-4.2.0-3dd4b18f.png",
+            "mew-wallet-ios-4.2.0-3157ab4d.png",
+            "mew-wallet-ios-4.2.0-3c25ebef.png",
+            "mew-wallet-ios-4.2.0-fb1079db.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not alert users about interactions with known phishing or scam addresses."
+          "value": "The wallet allows both the known malicious address (0x592340957eBC9e4Afb0E9Af221d06fDDDF789de9) and the poisoned lookalike address (0x8730aeb8FE951cfa6e17f82341ECD95C921FDa54) through standard confirmation flows with no warning, flag, or block. The dApp requests likewise show ordinary confirmation dialogs without an address-risk warning."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073368191
-    },
-    {
-      "uid": "WSR-PHYS-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-c86d62f5.jpg", "mew-wallet-ios-3.2.0-ad66918a.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "Wallet has biometrics and allow weak passwords but rate limits attempts to five"
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073390977
+      "lastUpdated": 1791236362910
     },
     {
       "uid": "WSR-PERM-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-25bf9036.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-dcaaf3af.png",
+            "mew-wallet-ios-4.2.0-9f10b8b0.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet doesn't warn users of domain or scheme mismatches when signing an EIP-4361 message."
+          "value": "The wallet signed the SIWE message for opensea.io when the requesting origin was https://deploy-preview-12--wallettesting.netlify.app, without displaying a domain-mismatch warning or blocking the request."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073439199
+      "lastUpdated": 1791222972731
     },
     {
       "uid": "WSR-THRE-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-da257079.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-afab0053.png",
+            "mew-wallet-ios-4.2.0-add65b07.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not alert users about connections to known phishing dApps like https://arbitrum-token-bridge-cqjggprvn-offchain-labs.vercel.app/"
+          "value": "The wallet displays a standard connection approval for the known phishing site https://venofinance.net/ without any phishing warning or block, allowing the user to proceed with connecting the account."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073456176
+      "lastUpdated": 1791222439952
     },
     {
       "uid": "WSR-VERI-002.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "50%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-07bc6b3a.jpg", "mew-wallet-ios-3.2.0-3076f8ac.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-d90674cc.png",
+            "mew-wallet-ios-4.2.0-8fc4428c.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet includes clickable links to the transaction hash in the transaction history, allowing users to easily verify transactions on a block explorer. However, it does not offer any clickable links during the transaction preview."
+          "value": "The wallet provides a “View in block explorer” link in transaction history details, but no block-explorer link or clickable transaction identifier is shown on the transaction preview/confirmation screen."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073474354
+      "lastUpdated": 1791236468455
     },
     {
       "uid": "WSR-VERI-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-d45b717a.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-dff57f49.png",
+            "mew-wallet-ios-4.2.0-179452cc.png",
+            "mew-wallet-ios-4.2.0-074e1408.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The app doesn't display the inputs/outputs and provides little information about the transaction."
+          "value": "The wallet does not simulate or display the expected token inputs and outputs before signing either the liquidity-provision or swap transaction; both confirmation screens only show a generic 0.01 POL transaction and fee details."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073487949
+      "lastUpdated": 1791239501312
     },
     {
       "uid": "WSR-VERI-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-41324113.jpg", "mew-wallet-ios-3.2.0-8fe5de7f.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-1249641d.png",
+            "mew-wallet-ios-4.2.0-da781527.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It is showing plain data instead of parsing it."
+          "value": "The wallet displays EIP-712 signing requests as raw JSON objects, including Permit type data and Seaport domain data, rather than parsing them into distinct human-readable fields."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073507358
+      "lastUpdated": 1791237106113
     },
     {
       "uid": "WSR-THRE-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-b0338805.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-6c3b337a.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet doesn't inform users to request transaction approvals."
+          "value": "The wallet clearly discloses that connecting to app.uniswap.org reveals the selected account’s public address, wallet balance, and activity, but it does not disclose that the dApp can request transaction approvals."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073528397
+      "lastUpdated": 1791222458922
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "mew-wallet-ios-4.2.0-d8b78a23.png",
+            "mew-wallet-ios-4.2.0-50adc2ef.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet supports Face ID and displays a lockout message after repeated failed PIN attempts."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1791221640507
     },
     {
       "uid": "WSR-THRE-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-41e7bf4b.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-e8ec42d7.png",
+            "mew-wallet-ios-4.2.0-3021f9b3.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn users when they interact with an unknown or untrusted address."
+          "value": "The wallet shows no warning or indicator that the recipient is unknown in the dApp transaction approval flow. The direct-send review only presents a generic “Check the address” step for 0xcd75f32FB6f10857F97DdDdf22102716E9335554, without identifying it as an unknown address."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763393432462
+      "lastUpdated": 1791236539405
     },
     {
       "uid": "WSR-THRE-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-768c1ff9.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-bed83b79.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet displays the full URL of the dApp in the connection dialog without truncation"
+          "value": "The wallet displays the full testing dApp origin URL without truncation in the connection dialog: https://deploy-preview-12--wallettesting.netlify.app."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073560213
-    },
-    {
-      "uid": "WSR-PERM-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-20a7d5c7.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet refuses to sign EIP-712 messages when the chain ID doesn't match the currently active chain. Pressed the button but nothing happens."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073581155
+      "lastUpdated": 1791222350280
     },
     {
       "uid": "WSR-PERM-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-76e9cf63.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-fe255803.png",
+            "mew-wallet-ios-4.2.0-b49aa8e9.png",
+            "mew-wallet-ios-4.2.0-fdca748f.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It shows all connected DApps and also the chance to revoke access to them"
+          "value": "The wallet lists multiple connected dApps and provides a Disconnect control for the testing dApp. After revocation, WalletConnect reported that the original session was deleted, and the testing dApp no longer appeared in the connected-sites list while Uniswap remained connected."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073597074
+      "lastUpdated": 1791222535468
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "mew-wallet-ios-4.2.0-ca733cfe.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet rejects the signing request or displays a warning about the `chainId` mismatch, or EIP-712 signing is not working at testing time."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1791236607351
     },
     {
       "uid": "WSR-VERI-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-29b8acce.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-b0d050c0.png",
+            "mew-wallet-ios-4.2.0-bdc0c945.png",
+            "mew-wallet-ios-4.2.0-a4c435fc.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet only displays the token amount and type being approved, without showing the spender of the approval."
+          "value": "The wallet identifies the USDC.e/POL requests as approvals and shows an unlimited amount, but not the spender address. For the custom token WSR Test Token, the approval dialog shows it as \"POL\" (0x0068c3e0aa004dd2abd8b2dae90b3a3848946bd49)."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073612009
+      "lastUpdated": 1795720714448
     },
     {
       "uid": "WSR-PERM-009.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-a9b01358.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-0738140a.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet skips confirmation at wallet_switchEthereumChain."
+          "value": "The wallet completed switch requests to Ethereum Mainnet and zkSync Era for account 0x925727561e6afd1e672ca7e91a7783a79598a75e."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763137285681
+      "lastUpdated": 1795720933698
     },
     {
       "uid": "WSR-VERI-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "100%"
+          "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "mew-wallet-ios-3.2.0-09a6a156.jpg",
-            "mew-wallet-ios-3.2.0-e06ef09c.jpg",
-            "mew-wallet-ios-3.2.0-3430d9f4.jpg"
+            "mew-wallet-ios-4.2.0-61062c08.png",
+            "mew-wallet-ios-4.2.0-913232af.png",
+            "mew-wallet-ios-4.2.0-b0f2e77e.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet displays all the information in a JSON without parsing and shows all the information doing the personal_sign with a large message."
+          "value": "The wallet’s personal_sign prompt shows the entire large message, with the remaining content obscured below the fixed action buttons. The EIP-712 prompt displays the verifyingContract values."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073653290
+      "lastUpdated": 1795720809000
     },
     {
       "uid": "WSR-PERM-007~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-35426c45.png"]
+          "value": [
+            "mew-wallet-ios-4.2.0-e05ffc10.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet requires the user to confirm all requests before processing them."
+          "value": "The wallet implements wallet connect and on each request requires confirmation."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073671724
+      "lastUpdated": 1795720911356
     },
     {
       "uid": "WSR-PERM-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-f40a88e1.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-5cc96e6d.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not appear to offer any functionality or guidance related to revoking token allowances."
+          "value": "The wallet lacks approval listing or revocation, and does not link to a third-party app or site that provides them."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073689098
+      "lastUpdated": 1791240694180
     },
     {
       "uid": "WSR-THRE-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-7d1abb32.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-94d9bd19.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet hides spam or scam tokens and NFTs sent to the wallet."
+          "value": "Spam tokens are hidden by default, and spam NFTs are either hidden by default or not displayed because the wallet does not support an NFT view."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073706949
+      "lastUpdated": 1791240715085
     },
     {
       "uid": "WSR-PHYS-006~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-ba2e4cf7.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-b841d131.png",
+            "mew-wallet-ios-4.2.0-7cb8c4e8.png",
+            "mew-wallet-ios-4.2.0-76a843d3.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The app's lock time is longer than 1 minute when the app is moved to background execution or inactivity. It doesn't lock when you lock your device, only when you closed the wallet."
+          "value": "The MyEtherWallet settings and Advanced settings show no auto-lock configuration."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073723611
+      "lastUpdated": 1795720877987
     },
     {
       "uid": "WSR-VERI-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-647196a3.jpg", "mew-wallet-ios-3.2.0-5f76073e.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-bcaf8f2d.png",
+            "mew-wallet-ios-4.2.0-c4a59df7.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The sign button is available from the start"
+          "value": "The wallet enables the Sign button while the message content is still truncated and has not been fully scrolled, allowing approval without reviewing the entire payload."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073739470
+      "lastUpdated": 1791237179128
     },
     {
       "uid": "WSR-PHYS-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-e3468c89.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-b8c62f1d.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet can be manually locked by closing the app, but doesn't have a \"Lock Button\", just a button to reset the wallet."
+          "value": "The wallet has no manual lock control in the Wallet settings; only delete and reset options are available."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073757730
+      "lastUpdated": 1791222077462
     },
     {
       "uid": "WSR-PERM-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-ba396889.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-a5bd0887.png",
+            "mew-wallet-ios-4.2.0-1affe6ee.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The 'eth_sign' method is enabled by default, but Wallet used personal_sign, converted to bytes."
+          "value": "The wallet handled the eth_sign request using personal_sign (converted to bytes) rather than signing with eth_sign. The tested account was 0x925727561e6afd1e672ca7e91a7783a79598a75e."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073777950
+      "lastUpdated": 1791237138966
     },
     {
       "uid": "WSR-PHYS-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-d7484ccd.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-578b851e.png",
+            "mew-wallet-ios-4.2.0-61ac2ebf.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "After clicking the 'View my recovery phrase' button, the wallet requires a password to display the mnemonics or private keys."
+          "value": "The wallet requires entry of a six-digit PIN before starting the recovery-phrase backup flow; the mnemonic is not displayed before authentication."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073793142
+      "lastUpdated": 1791221718321
     },
     {
       "uid": "WSR-PHYS-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["mew-wallet-ios-3.2.0-bcb7d0d3.jpg"]
+          "value": [
+            "mew-wallet-ios-4.2.0-b7ec918e.png",
+            "mew-wallet-ios-4.2.0-62e8ba0f.png",
+            "mew-wallet-ios-4.2.0-33d133c1.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It tells you it's risky to share your secret words or private keys with others. These alerts appear during the mnemonic viewing process."
+          "value": "The wallet clearly warns that anyone given the recovery phrase gains full control of the funds, instructs the user not to share or store it digitally, and advises keeping it offline before revealing the phrase."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073810696
+      "lastUpdated": 1791221799195
     }
   ]
 }

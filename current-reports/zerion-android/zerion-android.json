@@ -1,26 +1,63 @@
 {
-  "round": "2025-09-22",
+  "round": "2026-12-02",
   "wallet": "Zerion",
   "platform": "Android",
-  "version": "4.5.2",
-  "date": "2025-12-12T13:54:35.964Z",
+  "version": "4.16.1",
+  "date": "2026-12-02T00:00:00.000Z",
   "walletUID": "zerion-android",
   "walletMakerUID": "zerion",
   "scores": {
     "categories": [
       {
-        "categoryUID": "WSR-PHYS",
+        "categoryUID": "WSR-VERI",
         "checkResults": [
           {
-            "checkUID": "WSR-PHYS-002.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PHYS-004.v1",
+            "checkUID": "WSR-VERI-001.v1",
             "result": 0
           },
           {
+            "checkUID": "WSR-VERI-002.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-003.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-004.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-VERI-005.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-006.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-007.v1",
+            "result": 0
+          }
+        ]
+      },
+      {
+        "categoryUID": "WSR-PHYS",
+        "checkResults": [
+          {
+            "checkUID": "WSR-PHYS-001.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
+            "result": 100
+          },
+          {
             "checkUID": "WSR-PHYS-006~Mobile.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PHYS-004.v1",
             "result": 0
           },
           {
@@ -30,9 +67,46 @@
           {
             "checkUID": "WSR-PHYS-003.v1",
             "result": 100
+          }
+        ]
+      },
+      {
+        "categoryUID": "WSR-PERM",
+        "checkResults": [
+          {
+            "checkUID": "WSR-PERM-010~Mobile.v1",
+            "result": 100
           },
           {
-            "checkUID": "WSR-PHYS-001.v1",
+            "checkUID": "WSR-PERM-002~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-001.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PERM-003.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PERM-004.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-009.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-007~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-005.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PERM-006.v1",
             "result": 100
           }
         ]
@@ -41,19 +115,15 @@
         "categoryUID": "WSR-THRE",
         "checkResults": [
           {
-            "checkUID": "WSR-THRE-007.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-THRE-003.v1",
-            "result": 100
-          },
-          {
             "checkUID": "WSR-THRE-001.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-THRE-006.v1",
+            "checkUID": "WSR-THRE-002.v2",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-THRE-003.v1",
             "result": 100
           },
           {
@@ -65,81 +135,11 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-THRE-002.v1",
-            "result": 100
-          }
-        ]
-      },
-      {
-        "categoryUID": "WSR-PERM",
-        "checkResults": [
-          {
-            "checkUID": "WSR-PERM-005.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-PERM-004.v1",
+            "checkUID": "WSR-THRE-006.v1",
             "result": 100
           },
           {
-            "checkUID": "WSR-PERM-006.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-010~Mobile.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-009.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-PERM-007~Mobile.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-002~Mobile.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-003.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-PERM-001.v1",
-            "result": 0
-          }
-        ]
-      },
-      {
-        "categoryUID": "WSR-VERI",
-        "checkResults": [
-          {
-            "checkUID": "WSR-VERI-005.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-VERI-006.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-VERI-002.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-VERI-004.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-VERI-007.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-VERI-003.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-VERI-001.v1",
+            "checkUID": "WSR-THRE-007.v1",
             "result": 0
           }
         ]
@@ -148,567 +148,761 @@
   },
   "results": [
     {
-      "uid": "WSR-PHYS-002.v1",
+      "uid": "WSR-VERI-001.v1",
       "inputs": [
         {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-146f7f32.png", "zerion-android-4.5.2-691b0dc8.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not allow easy-to-guess passwords and supports biometric authentication."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073390977
-    },
-    {
-      "uid": "WSR-PHYS-004.v1",
-      "inputs": [
-        {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-android-4.5.2-07d86308.png", "zerion-android-4.5.2-b2d52d9c.png"]
+          "value": [
+            "zerion-android-4.16.1-f8eaa84c.png",
+            "zerion-android-4.16.1-a518809b.png",
+            "zerion-android-4.16.1-4a6bce08.png",
+            "zerion-android-4.16.1-e71bb0d4.png",
+            "zerion-android-4.16.1-167a6307.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not include a button to manually lock the wallet."
+          "value": "The wallet accepted and initiated a transfer to the invalid-checksum recipient 0x02970EA171A97EB0d627CB7EC9ABaC308253C716 without a checksum warning in the manual flow, and the dApp flow presented a normal “No Risks Found” confirmation and returned a transaction hash for the same recipient."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073757730
-    },
-    {
-      "uid": "WSR-PHYS-006~Mobile.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-9009f97d.png", "zerion-android-4.5.2-6c295259.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not lock itself after 1 minute of inactivity, when moved to background execution, or when the device gets locked. It also does not offer a settings menu to adjust the auto-lock time."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073723611
-    },
-    {
-      "uid": "WSR-PHYS-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-9d69e65e.png", "zerion-android-4.5.2-96d23c08.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet enforces authentication to display the mnemonics or private keys."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073793142
-    },
-    {
-      "uid": "WSR-PHYS-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-6e3480a5.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet warns users about the risks of sharing or revealing their mnemonics or private keys before displaying them."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073810696
+      "lastUpdated": 1790175797401
     },
     {
       "uid": "WSR-PHYS-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-android-4.5.2-a1523fe4.png"]
+          "value": [
+            "zerion-android-4.16.1-c6376ebf.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not allow taking screenshots or copying mnemonics to the clipboard."
+          "value": "The wallet prevents copying the mnemonics to the clipboard and also does not allow taking screenshots."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073281719
-    },
-    {
-      "uid": "WSR-THRE-007.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-4019198a.png", "zerion-android-4.5.2-2396d52e.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet successfully filters out scam and spam NFTs and tokens."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073706949
-    },
-    {
-      "uid": "WSR-PERM-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-9942707c.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not provide an option to revoke token approvals, either through in-app functionality or via links to external dApps."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073689098
-    },
-    {
-      "uid": "WSR-THRE-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-66f2e715.png", "zerion-android-4.5.2-94e63ebe.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet displays a clear warning message and blocks interactions with known phishing dApps."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073456176
-    },
-    {
-      "uid": "WSR-THRE-001.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-ef4d9e09.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not prompt a connection dialog in several popular dApps (such as Uniswap, SushiSwap, or OpenSea). While it did display a connection dialog for 1inch, it did not inform the user that they were connecting to a well-known, verified dApp."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073341961
-    },
-    {
-      "uid": "WSR-THRE-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-ccc05911.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "When the connection dialog appears, it displays the dApp’s full origin URL without any truncation."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073560213
-    },
-    {
-      "uid": "WSR-THRE-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-f5cd7a5e.png", "zerion-android-4.5.2-0e9c5267.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet clearly informs users, within the connection dialog, that by connecting they are allowing the dApp to view their wallet balance and activity, as well as to request transaction approvals."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073528397
-    },
-    {
-      "uid": "WSR-PERM-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-a542afcb.png", "zerion-android-4.5.2-63cb6fed.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet lists connected dApps and allows effective access revocation."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073597074
-    },
-    {
-      "uid": "WSR-PERM-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-6c3622c8.png", "zerion-android-4.5.2-d905de54.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet allows the use of the eth_sign method but internally converts it to personal_sign with the message encoded as bytes."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073777950
+      "lastUpdated": 1790172950442
     },
     {
       "uid": "WSR-PERM-010~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-android-4.5.2-d72a2efc.png", "zerion-android-4.5.2-acbbf40b.png"]
+          "value": [
+            "zerion-android-4.16.1-cbef3e50.png",
+            "zerion-android-4.16.1-656d7884.png",
+            "zerion-android-4.16.1-33b993ca.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet has an embedded browser, it requires user confirmation before processing each DApp request to the following RPC endpoints: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData*, personal_sign, eth_sendTransaction."
+          "value": "Each request requires explicit user confirmation, or either failed due to method not being supported by the wallet."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073303071
-    },
-    {
-      "uid": "WSR-PERM-009.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-e2ab1514.png", "zerion-android-4.5.2-edb55225.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not prompt the user for confirmation when switching networks, and it does not provide a way to modify networks within the connection dialog."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1763137285681
-    },
-    {
-      "uid": "WSR-PERM-007~Mobile.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-0c3cd8f4.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet has an embedded browser, it requires user confirmation before processing each request to the following RPC endpoints: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData*, personal_sign, eth_sendTransaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073671724
+      "lastUpdated": 1791222112685
     },
     {
       "uid": "WSR-PERM-002~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-d6f54927.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet implements Wallet Connect and it requires users to unlock it to process requests from DApps to the following RPC endpoints when in a locked state: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData*, personal_sign, eth_sendTransaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073324588
-    },
-    {
-      "uid": "WSR-VERI-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-7647ca1c.png", "zerion-android-4.5.2-4dbc6618.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet displays the spender address, token, effect, and amount being approved in an ERC-20 approval transaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073612009
-    },
-    {
-      "uid": "WSR-VERI-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "zerion-android-4.5.2-76cb204a.png",
-            "zerion-android-4.5.2-5a197569.png",
-            "zerion-android-4.5.2-c1b1b1cd.png",
-            "zerion-android-4.5.2-f905820c.png",
-            "zerion-android-4.5.2-472d50e7.png",
-            "zerion-android-4.5.2-c483217f.png"
+            "zerion-android-4.16.1-81a01135.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not display the verifying contract in EIP-712 objects and truncates messages in personal sign requests."
+          "value": "Every request required user unlocking before processing."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073653290
+      "lastUpdated": 1791228323352
     },
     {
-      "uid": "WSR-VERI-002.v1",
+      "uid": "WSR-THRE-001.v1",
       "inputs": [
         {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-7311c079.png", "zerion-android-4.5.2-414a6287.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet includes clickable links in both the transaction preview and the wallet history."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073474354
-    },
-    {
-      "uid": "WSR-VERI-004.v1",
-      "inputs": [
-        {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "zerion-android-4.5.2-dae37e24.png",
-            "zerion-android-4.5.2-82894b0e.png",
-            "zerion-android-4.5.2-d8ebe28d.png",
-            "zerion-android-4.5.2-937faa84.png"
+            "zerion-android-4.16.1-e4637267.png",
+            "zerion-android-4.16.1-0fa2b3ea.png",
+            "zerion-android-4.16.1-756fd8c3.png",
+            "zerion-android-4.16.1-88aacac0.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet attempts to parse the EIP-712 object, although its interpretation does not appear to be very accurate or clear."
+          "value": "The wallet does not visibly distinguish the well-known dApps uniswap.org and aave.com from the unknown deploy-preview-10--wallettesting.netlify.app with a verified/trust indicator; all connection requests display the same “No Risks Found” result."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073507358
+      "lastUpdated": 1790174146424
     },
     {
-      "uid": "WSR-VERI-007.v1",
+      "uid": "WSR-THRE-002.v2",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-android-4.5.2-ff73a79d.png"]
+          "value": [
+            "zerion-android-4.16.1-29c8b277.png",
+            "zerion-android-4.16.1-9b4685fd.png",
+            "zerion-android-4.16.1-aeefdddb.png",
+            "zerion-android-4.16.1-dc7edf93.png",
+            "zerion-android-4.16.1-0b5476d7.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The sign button remains enabled at all times, and the message is truncated."
+          "value": "The wallet flags and blocks the dApp request to malicious address 0x592340957ebc9e4afb0e9af221d06fdddf789de9, but it does not warn about the poisoned lookalike 0x8730aeb8fe951cfa6e17f82341ecd95c921fda54: the dApp reports “No Risks Found” and permits confirmation, while the direct-send form shows no warning and keeps Send available. The direct wallet UI also shows no warning for the malicious address before submission."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073739470
-    },
-    {
-      "uid": "WSR-VERI-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-39a3b57e.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet leverages transaction simulation, effectively displaying all incoming and outgoing assets involved in the transaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073487949
-    },
-    {
-      "uid": "WSR-PERM-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-b9b4f596.png", "zerion-android-4.5.2-d6344f01.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet allows signing of an EIP-712 object even when its chain ID does not match the currently active chain."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073581155
-    },
-    {
-      "uid": "WSR-THRE-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-fc777069.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not warn the user when they are not interacting with a previously known or trusted address."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1763393432462
-    },
-    {
-      "uid": "WSR-THRE-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-android-4.5.2-0f6ebf8c.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet successfully alerts users when interacting with known phishing or scam addresses, such as the Tornado Cash attacker."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073368191
+      "lastUpdated": 1790716006742
     },
     {
       "uid": "WSR-PERM-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-android-4.5.2-43cc316c.png", "zerion-android-4.5.2-e6036679.png"]
+          "value": [
+            "zerion-android-4.16.1-76bef05d.png",
+            "zerion-android-4.16.1-66d28ede.png",
+            "zerion-android-4.16.1-74946429.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn users of a domain or scheme mismatch when signing an EIP-4361 (Sign in With Ethereum - SIWE) message."
+          "value": "The wallet signed the SIWE request without a domain-mismatch warning: the message domain was opensea.io while the requesting origin was deploy-preview-11--wallettesting.netlify.app."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073439199
+      "lastUpdated": 1790802768728
     },
     {
-      "uid": "WSR-VERI-001.v1",
+      "uid": "WSR-THRE-003.v1",
       "inputs": [
         {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-85646070.png",
+            "zerion-android-4.16.1-310bdbdb.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet warns and prevents connection to the known phishing site venofinance.net, displaying a “Risks Found” alert that classifies it as a malicious DApp and identifies phishing-related risks."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790174280972
+    },
+    {
+      "uid": "WSR-VERI-002.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-6ac33766.png",
+            "zerion-android-4.16.1-6e449a40.png",
+            "zerion-android-4.16.1-9db93440.png",
+            "zerion-android-4.16.1-150361f7.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet provides block-explorer links in both transaction preview and transaction history: the preview recipient 0x462A...d954 links externally, and history links the hash 0x9dc1...e952 to PolygonScan."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1796062952216
+    },
+    {
+      "uid": "WSR-VERI-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-541974bb.png",
+            "zerion-android-4.16.1-ca306617.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet simulates transaction effects before signing for both flows: the liquidity provision shows payment of 0.010 POL and receipt of NFT #2980571 (amount 1), while the swap shows payment of 0.010 POL and receipt of 0.0011 USDC.e."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790715773654
+    },
+    {
+      "uid": "WSR-VERI-004.v1",
+      "inputs": [
+        {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-android-4.5.2-ee906fe2.png", "zerion-android-4.5.2-e41894c1.png"]
+          "value": [
+            "zerion-android-4.16.1-53ca0223.png",
+            "zerion-android-4.16.1-e97b667b.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn users when entering addresses with invalid checksums. Testing both manually and through a dApp showed no warnings in any case."
+          "value": "The wallet displays EIP-712 signature requests as raw JSON objects rather than structured, human-readable fields, for both Seaport and ERC-20 (USD Coin) messages."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073195124
+      "lastUpdated": 1789483276117
+    },
+    {
+      "uid": "WSR-THRE-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-d1c7a31e.png",
+            "zerion-android-4.16.1-87264342.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet clearly discloses that the connected site receives read-only access to balances and transaction activity and cannot access funds or execute transactions without the user's approval."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790174439426
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-bd3db1e1.png",
+            "zerion-android-4.16.1-6b701b6c.png",
+            "zerion-android-4.16.1-630aa926.png",
+            "zerion-android-4.16.1-353ab4f0.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet supports fingerprint authentication, rejects the documented weak PINs 111111 and 123456 as \"Passcode is too simple,\" and rate-limits failed passcode attempts after the third failure."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790173094527
+    },
+    {
+      "uid": "WSR-THRE-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-0c9d3f86.png",
+            "zerion-android-4.16.1-eccc019e.png",
+            "zerion-android-4.16.1-c4834243.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays no unknown-address warning or indicator for the fresh recipient 0x9eb91Fbc0291180088a7ff279fa7d35d26a42516: manual entry only shows an 'Exact Match' validation and a 'Save' option, and the dApp send screen only shows a general 'No Risks Found' scan, with no notice that the address is new."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789482865800
+    },
+    {
+      "uid": "WSR-THRE-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-1c017fe7.png",
+            "zerion-android-4.16.1-c66a69ea.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays the complete testing dApp origin, deploy-preview-52--wallettesting.netlify.app, in the connection dialog without truncation; the URL wraps across lines but remains fully visible."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790174352176
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-0e5f5b5b.png",
+            "zerion-android-4.16.1-62e4dce2.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet presents does not warn about or reject the mismatched chainId."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789482973135
+    },
+    {
+      "uid": "WSR-PERM-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-00976fa4.png",
+            "zerion-android-4.16.1-ba9994e0.png",
+            "zerion-android-4.16.1-17e0f393.png",
+            "zerion-android-4.16.1-6536aa71.png",
+            "zerion-android-4.16.1-59d1f60e.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet lists both connected dApps (Wallet Testing and Uniswap), allows Wallet Testing to be individually disconnected, and WalletConnect reports that the original session was deleted with no new connection opened, preventing further RPC access."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790174561854
+    },
+    {
+      "uid": "WSR-VERI-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-3289776a.png",
+            "zerion-android-4.16.1-2bb1b6bf.png",
+            "zerion-android-4.16.1-3cae70ba.png",
+            "zerion-android-4.16.1-14ac11ca.png",
+            "zerion-android-4.16.1-591e4f85.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet labels both requests as approvals and displays unlimited USDC.e and WSRT amounts, and the spender address; 0xE592427A0AEce92De3Edee1F18E0157C05861564 is embedded in raw calldata."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1795210991186
+    },
+    {
+      "uid": "WSR-PERM-009.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-fc9e34e2.png",
+            "zerion-android-4.16.1-679ba57a.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet does not display a confirmation prompt for chain-switching requests, nor does it switch chains."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1791221653035
+    },
+    {
+      "uid": "WSR-VERI-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-40b3edb8.png",
+            "zerion-android-4.16.1-68d8cb93.png",
+            "zerion-android-4.16.1-9b88e3a3.png",
+            "zerion-android-4.16.1-3ad71607.png",
+            "zerion-android-4.16.1-a241130e.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet provides a full, scrollable Raw Data view for both the large personal_sign message and the EIP-712 payloads, with no truncation, and correctly displays the EIP712Domain verifyingContract (Seaport: 0x0000000000000068F116a894984e2DB1123eB395; USD Coin Permit: 0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174); the collapsed summary truncates only the preview but is expandable to the complete content."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789483137894
+    },
+    {
+      "uid": "WSR-PERM-007~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-f14e0aec.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet required user confirmation for eth_signTypedData_v4, personal_sign, and eth_sendTransaction over WalletConnect. The rest of the methods were not supported by the wallet or timedout."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790803103403
+    },
+    {
+      "uid": "WSR-PERM-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-e1f08ad4.png",
+            "zerion-android-4.16.1-f2a0a642.png",
+            "zerion-android-4.16.1-43004988.png",
+            "zerion-android-4.16.1-a2474432.png",
+            "zerion-android-4.16.1-71641c78.png",
+            "zerion-android-4.16.1-0c15861a.png",
+            "zerion-android-4.16.1-4603217b.png",
+            "zerion-android-4.16.1-748c6e80.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet does not provide token-approval listing, revocation, or a link to an approval-management service; no approval-management function was confirmed."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790173406492
+    },
+    {
+      "uid": "WSR-THRE-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-2f5a4307.png",
+            "zerion-android-4.16.1-ac60fb6f.png",
+            "zerion-android-4.16.1-9a02cf46.png",
+            "zerion-android-4.16.1-c909e046.png",
+            "zerion-android-4.16.1-76411fe6.png",
+            "zerion-android-4.16.1-521d6e85.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays spam assets by default, including the DeepSeekChain (DSC) token at 0x7246e2E2B6Fb34eE4f56Ab797Bf2576B62e954Bf and phishing-themed NFTs such as EVMNET VOUCHER/evmentry.com, rather than filtering them out."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790173967969
+    },
+    {
+      "uid": "WSR-PHYS-006~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-a73e3a0e.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet has no auto-lock setting in Security and does not auto-lock after 1 minute of inactivity, when the app moves to the background, or when the device locks."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790172743604
+    },
+    {
+      "uid": "WSR-VERI-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-96fcabb5.png",
+            "zerion-android-4.16.1-f197ffe2.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet enables the Sign button before the user has scrolled through the entire message for both personal_sign and eth_signTypedData, allowing signing without full review."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789483475581
+    },
+    {
+      "uid": "WSR-PHYS-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-1877b16a.png",
+            "zerion-android-4.16.1-5b4a36cb.png",
+            "zerion-android-4.16.1-13ce6723.png",
+            "zerion-android-4.16.1-b44d4244.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet does not include a manual lock control; no lock button was found in the Settings menu or Security page."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789399369806
+    },
+    {
+      "uid": "WSR-PERM-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-c0069d07.png",
+            "zerion-android-4.16.1-74500f2d.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet handled the eth_sign request using personal_sign with the payload converted to bytes, rather than signing via eth_sign, for address 0x6603e7c1f985d0e75c9c326e86e6c7e8a1898577."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790175532439
+    },
+    {
+      "uid": "WSR-PHYS-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-a7903d4e.png",
+            "zerion-android-4.16.1-86d161b4.png",
+            "zerion-android-4.16.1-a8ec0c7f.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet requires re-authentication before displaying the recovery phrase, offering fingerprint authentication with a passcode fallback."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790172865078
+    },
+    {
+      "uid": "WSR-PHYS-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-android-4.16.1-4e6eceda.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet clearly displays warnings about the risks of sharing the recovery phrase, including never sharing it and being careful of phishing attacks, before the user can reveal it."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789413857471
     }
   ]
 }

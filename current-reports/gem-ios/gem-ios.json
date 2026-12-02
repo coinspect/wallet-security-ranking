@@ -1,9 +1,9 @@
 {
-  "round": "2025-09-22",
+  "round": "2026-12-02",
   "wallet": "Gem",
   "platform": "Ios",
-  "version": "1.3.289",
-  "date": "2025-12-03T21:55:33.249Z",
+  "version": "2.114.70",
+  "date": "2026-12-02T00:00:00.000Z",
   "walletUID": "gem-ios",
   "walletMakerUID": "gem",
   "scores": {
@@ -25,11 +25,11 @@
           },
           {
             "checkUID": "WSR-VERI-004.v1",
-            "result": 0
+            "result": 100
           },
           {
             "checkUID": "WSR-VERI-005.v1",
-            "result": 0
+            "result": 100
           },
           {
             "checkUID": "WSR-VERI-006.v1",
@@ -46,15 +46,15 @@
         "checkResults": [
           {
             "checkUID": "WSR-PHYS-001.v1",
-            "result": 0
+            "result": 100
           },
           {
-            "checkUID": "WSR-PHYS-002.v1",
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
             "result": 100
           },
           {
             "checkUID": "WSR-PHYS-006~Mobile.v1",
-            "result": 100
+            "result": 0
           },
           {
             "checkUID": "WSR-PHYS-004.v1",
@@ -62,7 +62,7 @@
           },
           {
             "checkUID": "WSR-PHYS-005.v1",
-            "result": 100
+            "result": 0
           },
           {
             "checkUID": "WSR-PHYS-003.v1",
@@ -83,14 +83,14 @@
           },
           {
             "checkUID": "WSR-PERM-001.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-PERM-003.v1",
-            "result": 0
+            "result": 100
           },
           {
             "checkUID": "WSR-PERM-004.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-003.v1",
             "result": 100
           },
           {
@@ -119,7 +119,7 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-THRE-002.v1",
+            "checkUID": "WSR-THRE-002.v2",
             "result": 0
           },
           {
@@ -128,7 +128,7 @@
           },
           {
             "checkUID": "WSR-THRE-004.v1",
-            "result": 0
+            "result": 100
           },
           {
             "checkUID": "WSR-THRE-005.v1",
@@ -136,7 +136,7 @@
           },
           {
             "checkUID": "WSR-THRE-006.v1",
-            "result": 0
+            "result": 100
           },
           {
             "checkUID": "WSR-THRE-007.v1",
@@ -151,572 +151,728 @@
       "uid": "WSR-VERI-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "gem-ios-1.3.289-b74e1732.jpg",
-            "gem-ios-1.3.289-463499c5.jpg",
-            "gem-ios-1.3.289-b859f982.jpg"
+            "gem-ios-2.114.70-cd831abd.png",
+            "gem-ios-2.114.70-63c956f1.png",
+            "gem-ios-2.114.70-d76cbd2c.png",
+            "gem-ios-2.114.70-0bbd6b4f.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It doesn't show any warning about incorrect address checksums and lets you confirm the transaction."
+          "value": "The wallet allowed the dApp-provided transaction to proceed and returned transaction hash 0x522979500f7645f36281cf7846f40176f0f6578ea7f64f8c5f8ac7340473859d for the deliberately invalid-checksum recipient 0x02970EA171A97EB0d627CB7EC9ABaC308253C716, without displaying a checksum warning."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073195124
+      "lastUpdated": 1791819027646
     },
     {
       "uid": "WSR-PHYS-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-2823e462.jpg"]
+          "value": [
+            "gem-ios-2.114.70-220c738c.png",
+            "gem-ios-2.114.70-e7b944c1.png",
+            "gem-ios-2.114.70-897df396.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet doesn't limit the time these secrets are present in the clipboard and allows screenshots without warning."
+          "value": "The wallet limits clipboard exposure (1 min max)."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073281719
+      "lastUpdated": 1795697746177
     },
     {
       "uid": "WSR-PERM-010~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-1dc200e2.jpg"]
+          "value": [
+            "gem-ios-2.114.70-9c7f223d.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet doesn't have an embedded browser."
+          "value": "The wallet has no embedded browser."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073303071
+      "lastUpdated": 1791822910693
     },
     {
       "uid": "WSR-PERM-002~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-75b7ff1f.jpg"]
+          "value": [
+            "gem-ios-2.114.70-e85f32f6.png",
+            "gem-ios-2.114.70-d1c1a74e.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "With Face ID enabled by default, users must confirm each dApp request using biometric authentication."
+          "value": "Every request requires unlocking before processing"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073324588
+      "lastUpdated": 1791822770332
     },
     {
       "uid": "WSR-THRE-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
-          "type": "file",
-          "value": ["gem-ios-1.3.289-a9e45d49.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet doesn't inform users when they are interacting with well-known, verified URLs (DApps) like Uniswap."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073341961
-    },
-    {
-      "uid": "WSR-THRE-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["gem-ios-1.3.289-dee3a209.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not alert users about interactions with known phishing or scam addresses."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073368191
-    },
-    {
-      "uid": "WSR-PHYS-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "gem-ios-1.3.289-785ebe65.jpg",
-            "gem-ios-1.3.289-29924e8d.jpg",
-            "gem-ios-1.3.289-27b32f9f.jpg",
-            "gem-ios-1.3.289-bbeef0dc.jpg"
+            "gem-ios-2.114.70-d5875ca9.png",
+            "gem-ios-2.114.70-16cd20d7.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "When starting the wallet, it requires enabling Face ID or the iPhone passcode by default."
+          "value": "The wallet marks both the well-known dApp Uniswap (app.uniswap.org) and the unknown Wallet Testing dApp (deploy-preview-12--wallettesting.netlify.app) as “Verified,” so it does not visibly distinguish verified dApps from unknown ones."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073390977
+      "lastUpdated": 1791817921005
+    },
+    {
+      "uid": "WSR-THRE-002.v2",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "gem-ios-2.114.70-2a7b9554.png",
+            "gem-ios-2.114.70-c2469cc9.png",
+            "gem-ios-2.114.70-7a891d43.png",
+            "gem-ios-2.114.70-f530b21b.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet shows no malicious-address or address-poisoning warning or block on any submitted request. Direct-send recipients: 0x59234...89de9 and 0x8730a...FDa54. Both dApp requests remain confirmable."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1795697790368
     },
     {
       "uid": "WSR-PERM-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-ca6341ba.jpg"]
+          "value": [
+            "gem-ios-2.114.70-9714b218.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet doesn't warn users of domain or scheme mismatches when signing an EIP-4361 message."
+          "value": "The wallet warns that the SIWE domain opensea.io does not match the requesting origin https://deploy-preview-12--wallettesting.netlify.app before signing."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073439199
+      "lastUpdated": 1791818312071
     },
     {
       "uid": "WSR-THRE-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-4f041d55.jpg"]
+          "value": [
+            "gem-ios-2.114.70-c714eefa.png",
+            "gem-ios-2.114.70-705300e1.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not alert users about connections to known phishing dApps like https://arbitrum-token-bridge-cqjggprvn-offchain-labs.vercel.app/"
+          "value": "The wallet permits a WalletConnect connection to maga-mem-pages-dev.pages.dev without a phishing warning and labels the connection as Verified."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073456176
+      "lastUpdated": 1795701632387
     },
     {
       "uid": "WSR-VERI-002.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "50%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-a0a5baeb.jpg", "gem-ios-1.3.289-c00f959a.jpg"]
+          "value": [
+            "gem-ios-2.114.70-322af684.png",
+            "gem-ios-2.114.70-df470734.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Includes clickable links in the wallet history section but not during the transaction preview"
+          "value": "The wallet provides a “View on PolygonScan” block-explorer link in the completed transaction details/history view, but the transaction preview displays no address, contract, or transaction-hash explorer link."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073474354
+      "lastUpdated": 1791821481087
     },
     {
       "uid": "WSR-VERI-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-49a65bc6.png"]
+          "value": [
+            "gem-ios-2.114.70-7aa01f53.png",
+            "gem-ios-2.114.70-7a504a87.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It fails to show the incomes and outcomes of the transaction, doing a pool or a swap"
+          "value": "The wallet does not display simulated transaction effects or expected token inputs and outputs before signing; both confirmation screens show only 0.01 POL, contract, network fee, and confirmation controls."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073487949
+      "lastUpdated": 1791823252844
     },
     {
       "uid": "WSR-VERI-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "gem-ios-1.3.289-70928f4b.jpg",
-            "gem-ios-1.3.289-660ccc7c.jpg",
-            "gem-ios-1.3.289-5d72b778.jpg",
-            "gem-ios-1.3.289-bf5b8c8e.jpg"
+            "gem-ios-2.114.70-0204e077.png",
+            "gem-ios-2.114.70-ec8bf768.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not parse information from Opensea Seaport listing or ERC-20 Permit."
+          "value": "The wallet renders EIP-712 requests as structured, human-readable fields rather than raw JSON. The ERC-20 Permit request identifies the contract, recipient, value, and a formatted expiration date, and the OpenSea OrderComponents request exposes a dedicated Details view."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073507358
+      "lastUpdated": 1791822309399
     },
     {
       "uid": "WSR-THRE-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-ee09f444.jpg"]
+          "value": [
+            "gem-ios-2.114.70-bde822f2.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet doesn't explain the permissions granted when connecting to a dApp."
+          "value": "The wallet’s connection dialog clearly states that the dApp can view the user’s balance and activity and send approval requests."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073528397
+      "lastUpdated": 1791818029966
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "gem-ios-2.114.70-6c59a003.png",
+            "gem-ios-2.114.70-5defcf6f.png",
+            "gem-ios-2.114.70-ca199e53.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet supports biometrics, which are mandatory once enabled. If skipped, the wallet offers no password option."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1795701457693
     },
     {
       "uid": "WSR-THRE-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-87e300d8.jpg"]
+          "value": [
+            "gem-ios-2.114.70-f9249cbb.png",
+            "gem-ios-2.114.70-8642e3d9.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn users when they interact with an unknown or untrusted address."
+          "value": "The wallet shows no warning or unknown-recipient indicator for the direct transfer to recipient 0x5f640...86181 on Polygon. The dApp request also contains no such warning."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763393432462
+      "lastUpdated": 1795701782714
     },
     {
       "uid": "WSR-THRE-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-02c6c7be.jpg"]
+          "value": [
+            "gem-ios-2.114.70-fd17df32.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It truncates the URL."
+          "value": "The wallet’s connection dialog displays the full testing dApp origin URL without truncation: deploy-preview-12--wallettesting.netlify.app."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073560213
-    },
-    {
-      "uid": "WSR-PERM-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["gem-ios-1.3.289-e1ac1da6.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not refuse to sign EIP-712 messages when the chain ID doesn't match the currently active chain and doesn't show the chain in the Signature Request."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073581155
+      "lastUpdated": 1791817809728
     },
     {
       "uid": "WSR-PERM-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-e4945692.jpg"]
+          "value": [
+            "gem-ios-2.114.70-a59c5921.png",
+            "gem-ios-2.114.70-8b315e78.png",
+            "gem-ios-2.114.70-6354476b.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It shows all connected DApps and also the chance to revoke access to them"
+          "value": "The wallet allows users to revoke dApp access, and revocation prevents further RPC requests from the disconnected dApp. It lists all connected dApps."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073597074
+      "lastUpdated": 1795701739789
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "gem-ios-2.114.70-31bae0b6.png",
+            "gem-ios-2.114.70-84348cc4.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet rejects the signing request about the `chainId` mismatch"
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1795701709641
     },
     {
       "uid": "WSR-VERI-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-6b3ba73a.jpg"]
+          "value": [
+            "gem-ios-2.114.70-476150c1.png",
+            "gem-ios-2.114.70-3d9c26bb.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It does not include all the information required, just the contract address of USDC.e with a link to PolygonScan."
+          "value": "The wallet clearly identifies both USDC and the custom WSRT requests as unlimited token approvals, showing the token/contract, spender (0xE5924...61564), and the unlimited approved amount."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073612009
+      "lastUpdated": 1791823142171
     },
     {
       "uid": "WSR-PERM-009.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-58427957.png"]
+          "value": [
+            "gem-ios-2.114.70-5041be96.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It doesn´t require user confirmation before processing the method"
+          "value": "The wallet allows switching to non-approved networks without user confirmation."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763137285681
+      "lastUpdated": 1795714690157
     },
     {
       "uid": "WSR-VERI-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "gem-ios-1.3.289-9e844988.jpg",
-            "gem-ios-1.3.289-fcc60ecb.jpg",
-            "gem-ios-1.3.289-bc09021c.jpg",
-            "gem-ios-1.3.289-44c8501f.jpg",
-            "gem-ios-1.3.289-1cb27f1b.jpg"
+            "gem-ios-2.114.70-2b3c3da0.png",
+            "gem-ios-2.114.70-6891d1cd.png",
+            "gem-ios-2.114.70-6b17bdc4.png",
+            "gem-ios-2.114.70-d0cc190c.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet shows the verifying contract in EIP-712 objects. It also displays full information for large inputs during personal sign operations."
+          "value": "All signing data is visible (including the `verifyingContract` for EIP-712), scrollable, and not truncated for every functional signing method."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073653290
+      "lastUpdated": 1791822353368
     },
     {
       "uid": "WSR-PERM-007~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-71dbc74c.png"]
+          "value": [
+            "gem-ios-2.114.70-9a70fcd6.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Implements Wallet Connect and requires user confirmation before processing each DApp request"
+          "value": "Each request requires confirmation"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073671724
+      "lastUpdated": 1791822876365
     },
     {
       "uid": "WSR-PERM-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-5fbd6852.jpg"]
+          "value": [
+            "gem-ios-2.114.70-9fe608cb.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet lacks the functionality to display token approvals."
+          "value": "The wallet lacks approval listing or revocation and does not link to a third-party app or site that provides them."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073689098
+      "lastUpdated": 1791817526063
     },
     {
       "uid": "WSR-THRE-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-0817b5a5.jpg"]
+          "value": [
+            "gem-ios-2.114.70-f397dbc5.png",
+            "gem-ios-2.114.70-805bd414.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet has an NFT section but doesn't show anything."
+          "value": "The wallet does not support an NFT view and doesn't show any spam tokens"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073706949
+      "lastUpdated": 1795714658507
     },
     {
       "uid": "WSR-PHYS-006~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "100%"
+          "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-c6a2a87d.jpg"]
+          "value": [
+            "gem-ios-2.114.70-9e6760ce.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet includes an auto-lock feature that is enabled by default, locking automatically when the app is closed, when the device is locked, or when the app is moved to background execution."
+          "value": "The wallet is configured to require authentication after 1 minute of inactivity, with passcode protection enabled, but this protection is not enabled by default."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073723611
+      "lastUpdated": 1795809311870
     },
     {
       "uid": "WSR-VERI-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-c0fccad1.jpg", "gem-ios-1.3.289-df494b3e.jpg"]
+          "value": [
+            "gem-ios-2.114.70-7fa857dc.png",
+            "gem-ios-2.114.70-3f365ef8.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The sign button is immediately available. Users can sign requests without scrolling through long messages."
+          "value": "The wallet enables the Confirm button while the long signing message still extends below the visible area, allowing approval before the message has been fully scrolled and reviewed."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073739470
+      "lastUpdated": 1791822444755
     },
     {
       "uid": "WSR-PHYS-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-65125056.jpg"]
+          "value": [
+            "gem-ios-2.114.70-d2721147.png",
+            "gem-ios-2.114.70-a604a772.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet lacks a manual lock feature. Instead, it offers a \"Remove Wallet\" button."
+          "value": "The wallet has no manual lock control."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073757730
+      "lastUpdated": 1791816958456
     },
     {
       "uid": "WSR-PERM-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-e99fa0a6.jpg", "gem-ios-1.3.289-7ec579e4.png"]
+          "value": [
+            "gem-ios-2.114.70-0db1ca73.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The 'eth_sign' method is \"enabled\" by default, but the wallet used personal_sign, converted to bytes."
+          "value": "The wallet rejects `eth_sign` requests"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073777950
+      "lastUpdated": 1791822396038
     },
     {
       "uid": "WSR-PHYS-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "100%"
+          "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-fb3f877e.jpg"]
+          "value": [
+            "gem-ios-2.114.70-0b429e9c.png",
+            "gem-ios-2.114.70-9dd209aa.png",
+            "gem-ios-2.114.70-cbdc736d.png",
+            "gem-ios-2.114.70-31a2e088.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "If Face ID is enabled in security settings, it's required to view mnemonics. Otherwise, by default, the wallet shows secret recovery phrases and private keys without password protection."
+          "value": "The wallet requires device authentication before displaying the secret phrase, prompting for Face ID or the iPhone passcode, but this protection is not enabled by default."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073793142
+      "lastUpdated": 1796139981476
     },
     {
       "uid": "WSR-PHYS-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["gem-ios-1.3.289-a7b03252.jpg"]
+          "value": [
+            "gem-ios-2.114.70-f76af660.png",
+            "gem-ios-2.114.70-0643fc58.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet warns users about the risks of sharing their secret words or private keys with others. This alert appears before and during the mnemonic viewing process."
+          "value": "The wallet clearly warns before revealing the secret phrase that it is the only way to access the wallet, must be stored safely and never shared, and that anyone with it can take full control of the wallet."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073810696
+      "lastUpdated": 1791817131730
     }
   ]
 }

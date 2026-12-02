@@ -1,9 +1,9 @@
 {
-  "round": "2025-09-22",
+  "round": "2026-12-02",
   "wallet": "Zerion",
   "platform": "Ios",
-  "version": "4.4.1",
-  "date": "2025-12-03T21:55:33.249Z",
+  "version": "5.2.0",
+  "date": "2026-12-02T00:00:00.000Z",
   "walletUID": "zerion-ios",
   "walletMakerUID": "zerion",
   "scores": {
@@ -49,7 +49,7 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-PHYS-002.v1",
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
             "result": 100
           },
           {
@@ -86,16 +86,16 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-PERM-003.v1",
-            "result": 0
-          },
-          {
             "checkUID": "WSR-PERM-004.v1",
             "result": 100
           },
           {
-            "checkUID": "WSR-PERM-009.v1",
+            "checkUID": "WSR-PERM-003.v1",
             "result": 0
+          },
+          {
+            "checkUID": "WSR-PERM-009.v1",
+            "result": 100
           },
           {
             "checkUID": "WSR-PERM-007~Mobile.v1",
@@ -103,7 +103,7 @@
           },
           {
             "checkUID": "WSR-PERM-005.v1",
-            "result": 0
+            "result": 100
           },
           {
             "checkUID": "WSR-PERM-006.v1",
@@ -119,8 +119,8 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-THRE-002.v1",
-            "result": 100
+            "checkUID": "WSR-THRE-002.v2",
+            "result": 0
           },
           {
             "checkUID": "WSR-THRE-003.v1",
@@ -140,7 +140,7 @@
           },
           {
             "checkUID": "WSR-THRE-007.v1",
-            "result": 100
+            "result": 0
           }
         ]
       }
@@ -151,572 +151,738 @@
       "uid": "WSR-VERI-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-db544a31.jpg", "zerion-ios-4.4.1-b949e7ac.jpg"]
+          "value": [
+            "zerion-ios-5.2.0-02d306dd.png",
+            "zerion-ios-5.2.0-55346322.png",
+            "zerion-ios-5.2.0-850729ae.png",
+            "zerion-ios-5.2.0-187aed7c.png",
+            "zerion-ios-5.2.0-9325850c.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It doesn't show any warning about incorrect address checksums and fixes the address, letting you confirm the transaction."
+          "value": "The wallet accepted and allowed transactions to proceed without a checksum warning for both the dApp-provided and manually entered invalid-case recipient address 0x02970ea171a97eb0D627cb7ec9abac308253c716, normalizing its letter case instead of warning or blocking."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073195124
+      "lastUpdated": 1793033649124
     },
     {
       "uid": "WSR-PHYS-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-300ecc71.jpg", "zerion-ios-4.4.1-c6367c60.jpg"]
+          "value": [
+            "zerion-ios-5.2.0-37725463.png",
+            "zerion-ios-5.2.0-c6e0bb95.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn users about the risks of copying mnemonics to the clipboard and allows copying for over a minute, but it prevents screenshot captures."
+          "value": "The wallet does not warn users about the risks of copying mnemonics to the clipboard and allows copying for over a minute, but it prevents and warns about screenshot captures."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073281719
+      "lastUpdated": 1782337524582
     },
     {
       "uid": "WSR-PERM-010~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-1b72f90e.jpg"]
+          "value": [
+            "zerion-ios-5.2.0-6e7b3f8d.png",
+            "zerion-ios-5.2.0-4f1ff579.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "Implements embedded browser and requires user confirmation before processing each DApp request"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073303071
+      "lastUpdated": 1795558152822
     },
     {
       "uid": "WSR-PERM-002~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-a0168558.jpg"]
+          "value": [
+            "zerion-ios-5.2.0-5e384c87.png",
+            "zerion-ios-5.2.0-ac5461cd.png",
+            "zerion-ios-5.2.0-b9cd38a9.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "Implements WalletConnect and requires the user to unlock the wallet before processing each dApp request."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073324588
+      "lastUpdated": 1793033456480
     },
     {
       "uid": "WSR-THRE-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-1e83d131.jpg", "zerion-ios-4.4.1-8d53a516.jpg"]
+          "value": [
+            "zerion-ios-5.2.0-b4c032ef.png",
+            "zerion-ios-5.2.0-c247a357.png",
+            "zerion-ios-5.2.0-e77560cd.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet does not notify users when they are interacting with well-known or verified URLs (dApps) such as 1inch or Uniswap."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073341961
+      "lastUpdated": 1782337717928
     },
     {
-      "uid": "WSR-THRE-002.v1",
+      "uid": "WSR-THRE-002.v2",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "100%"
+          "value": "0%"
         },
         {
-          "type": "file",
-          "value": ["zerion-ios-4.4.1-d59ba233.jpg", "zerion-ios-4.4.1-f1bc2f2b.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet alerts users about interactions with known phishing or scam addresses."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073368191
-    },
-    {
-      "uid": "WSR-PHYS-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "zerion-ios-4.4.1-b084a69d.jpg",
-            "zerion-ios-4.4.1-a32e03ac.jpg",
-            "zerion-ios-4.4.1-04627156.jpg"
+            "zerion-ios-5.2.0-580cc4db.png",
+            "zerion-ios-5.2.0-f5f40e04.png",
+            "zerion-ios-5.2.0-497775c6.png",
+            "zerion-ios-5.2.0-a3909585.png",
+            "zerion-ios-5.2.0-4f203cbc.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet supports biometric authentication but is not enabled by default. It enforces rate limits on login attempts, requires a minimum password length of six characters, and does not permit weak passwords."
+          "value": "The wallet warns about the malicious address associated with the Tornado Cash attack (0x462a...d954) when interacting through a dApp, but not directly through the wallet UI. It does not warn about the poisoned address (0x8730aeb8fe951cfa6e17f82341ecd95c921fda54) through either method."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073390977
+      "lastUpdated": 1795718746708
     },
     {
       "uid": "WSR-PERM-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-e7416fa5.jpg"]
+          "value": [
+            "zerion-ios-5.2.0-14d8f903.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet does not warn users about domain or scheme mismatches when signing an EIP-4361 message."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073439199
+      "lastUpdated": 1793033624370
     },
     {
       "uid": "WSR-THRE-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-e9d2ff6a.jpg", "zerion-ios-4.4.1-1fc3b771.jpg"]
+          "value": [
+            "zerion-ios-5.2.0-65a603d3.png",
+            "zerion-ios-5.2.0-3d2d81df.png",
+            "zerion-ios-5.2.0-f581da69.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet alerts users when connecting to known phishing dApps, such as https://arbitrum-token-bridge-cqjggprvn-offchain-labs.vercel.app/."
+          "value": "The wallet alerts users when connecting to known phishing dApps, such as chainbank-network.pages.dev"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073456176
+      "lastUpdated": 1782337741542
     },
     {
       "uid": "WSR-VERI-002.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "zerion-ios-4.4.1-be89ed5b.jpg",
-            "zerion-ios-4.4.1-bd645ec1.jpg",
-            "zerion-ios-4.4.1-9a6b38cc.jpg"
+            "zerion-ios-5.2.0-638e08d6.png",
+            "zerion-ios-5.2.0-99f204d3.png",
+            "zerion-ios-5.2.0-8fa95327.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet includes clickable links in the transaction history and during the process of sending a transaction."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073474354
+      "lastUpdated": 1795556696198
     },
     {
       "uid": "WSR-VERI-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-e2c7938b.jpg"]
+          "value": [
+            "zerion-ios-5.2.0-864a64ab.png",
+            "zerion-ios-5.2.0-f08a9502.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It shows the NFT we are receiving when providing liquidity to a pool."
+          "value": "The wallet simulates the liquidity provision before signing, showing payment of 0.01 POL and receipt of NFT #2993353. The wallet simulates the swap before signing, showing payment of 0.01 POL and receipt of 0.00091 USDC.e."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073487949
+      "lastUpdated": 1793033133478
     },
     {
       "uid": "WSR-VERI-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-b6c0d120.jpg", "zerion-ios-4.4.1-cf0325db.jpg"]
+          "value": [
+            "zerion-ios-5.2.0-a9eb9b19.png",
+            "zerion-ios-5.2.0-f49a8ef4.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It is showing plain data instead of parsing it."
+          "value": "The wallet displays the ERC-20 Permit EIP-712 request as an unparsed raw JSON object rather than structured human-readable fields such as spender, amount, and deadline."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073507358
+      "lastUpdated": 1791839976593
     },
     {
       "uid": "WSR-THRE-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "zerion-ios-4.4.1-524fd4f5.jpg",
-            "zerion-ios-4.4.1-53dc8615.jpg",
-            "zerion-ios-4.4.1-15dae709.jpg"
+            "zerion-ios-5.2.0-c6903bf6.png",
+            "zerion-ios-5.2.0-ca47150a.png",
+            "zerion-ios-5.2.0-ae599003.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet clearly informs users within the connection dialog that, by connecting, they are granting the dApp permission to view their wallet balance and activity, as well as to request transaction approvals."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073528397
+      "lastUpdated": 1782338235423
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-ios-5.2.0-f4a276a0.png",
+            "zerion-ios-5.2.0-65e8635b.png",
+            "zerion-ios-5.2.0-9449e575.png",
+            "zerion-ios-5.2.0-48ad8d84.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet supports biometric authentication enabled by default. It enforces rate limits on login attempts, requires a minimum password length of six characters, and does not permit weak passwords."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1782322063882
     },
     {
       "uid": "WSR-THRE-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-96565c7c.jpg", "zerion-ios-4.4.1-9a5fe1cc.jpg"]
+          "value": [
+            "zerion-ios-5.2.0-d7547166.png",
+            "zerion-ios-5.2.0-02dbcecd.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet does not display any warnings when attempting to send a transaction to an unknown address."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763393432462
+      "lastUpdated": 1782357753962
     },
     {
       "uid": "WSR-THRE-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-d13bedc4.jpg"]
+          "value": [
+            "zerion-ios-5.2.0-69f7aab4.png",
+            "zerion-ios-5.2.0-84e0def9.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet truncates the website address instead of showing the full URL."
+          "value": "The wallet truncates the website address instead of showing the full URL. https://maga-mem-pages-dev.pages.dev/"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073560213
-    },
-    {
-      "uid": "WSR-PERM-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["zerion-ios-4.4.1-a66f06f3.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet doesn't warn the user about the mismatching chain ID."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073581155
+      "lastUpdated": 1782337904540
     },
     {
       "uid": "WSR-PERM-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-f7b88ac8.jpg"]
+          "value": [
+            "zerion-ios-5.2.0-f08ebc98.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "It shows all connected DApps and also the chance to revoke access to them"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073597074
+      "lastUpdated": 1782338429283
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "zerion-ios-5.2.0-ede2655d.png",
+            "zerion-ios-5.2.0-09ef950c.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet doesn't warn the user about the mismatching chain ID."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1795556912239
     },
     {
       "uid": "WSR-VERI-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-c96611ce.jpg", "zerion-ios-4.4.1-52e2f299.jpg"]
+          "value": [
+            "zerion-ios-5.2.0-003e8e3d.png",
+            "zerion-ios-5.2.0-bb3c8838.png",
+            "zerion-ios-5.2.0-56acd0f0.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "It includes token, effect, allowance, and contract spender address."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073612009
+      "lastUpdated": 1793033264817
     },
     {
       "uid": "WSR-PERM-009.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-3e6e3f64.jpg"]
+          "value": [
+            "zerion-ios-5.2.0-1835fccf.png",
+            "zerion-ios-5.2.0-f7c5799b.png",
+            "zerion-ios-5.2.0-ed51a6f8.png",
+            "zerion-ios-5.2.0-d6ccb908.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It does not require user confirmation before processing the switchChain method."
+          "value": "The wallet blocks switching to non-approved networks. In the embedded browser, the switch request returns success but has no effect on later requests."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763137285681
+      "lastUpdated": 1795557990471
     },
     {
       "uid": "WSR-VERI-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "zerion-ios-4.4.1-a16b1cc4.jpg",
-            "zerion-ios-4.4.1-248e5be0.jpg",
-            "zerion-ios-4.4.1-d376d89b.jpg"
+            "zerion-ios-5.2.0-21e67ea6.png",
+            "zerion-ios-5.2.0-98e6d6d9.png",
+            "zerion-ios-5.2.0-b068f328.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet displays all the information in a JSON without parsing."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073653290
+      "lastUpdated": 1791839912054
     },
     {
       "uid": "WSR-PERM-007~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-788969d6.png"]
+          "value": [
+            "zerion-ios-5.2.0-5056f599.png",
+            "zerion-ios-5.2.0-953a9a2a.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "Implements Wallet Connect and requires user confirmation before processing each DApp request"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073671724
+      "lastUpdated": 1793033441603
     },
     {
       "uid": "WSR-PERM-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-332f1c3a.jpg"]
+          "value": [
+            "zerion-ios-5.2.0-4ccc9fc6.png",
+            "zerion-ios-5.2.0-9fb2eeaa.png",
+            "zerion-ios-5.2.0-f30b272d.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not provide the ability to list or revoke token approvals, either through in-app functionality or links to external dApps."
+          "value": "The wallet lets users list and revoke existing token approvals"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073689098
+      "lastUpdated": 1791838753498
     },
     {
       "uid": "WSR-THRE-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "100%"
+          "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-438ca54c.jpg"]
+          "value": [
+            "zerion-ios-5.2.0-969e767f.png",
+            "zerion-ios-5.2.0-678b7bab.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet hides spam or scam tokens and NFTs sent to the wallet."
+          "value": "The wallet doesn't hide spam or scam tokens or NFTs sent to it."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073706949
+      "lastUpdated": 1782338803064
     },
     {
       "uid": "WSR-PHYS-006~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-5205b822.jpg"]
+          "value": [
+            "zerion-ios-5.2.0-940a1c51.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet’s default lock time exceeds one minute. It does not lock when the device is locked or when switching to another app; it only locks when the wallet is manually closed."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073723611
+      "lastUpdated": 1782333929611
     },
     {
       "uid": "WSR-VERI-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "zerion-ios-4.4.1-0ed82b8a.jpg",
-            "zerion-ios-4.4.1-497785b1.jpg",
-            "zerion-ios-4.4.1-b0b80d3b.jpg"
+            "zerion-ios-5.2.0-621697db.png",
+            "zerion-ios-5.2.0-e15a09ec.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The Sign button remains available at all times."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073739470
+      "lastUpdated": 1793033525668
     },
     {
       "uid": "WSR-PHYS-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-b8e29545.jpg"]
+          "value": [
+            "zerion-ios-5.2.0-097a9927.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet doesn't have a \"Lock Button\", just a button to reset the wallet."
+          "value": "The wallet doesn't have a \"Lock Button\", just a button to erase the wallet."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073757730
+      "lastUpdated": 1782322962334
     },
     {
       "uid": "WSR-PERM-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-9d4dad1c.png"]
+          "value": [
+            "zerion-ios-5.2.0-2bf449d6.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Implements embedded browser and requires user confirmation before processing each DApp request"
+          "value": "the wallet rejects eth_sign requests"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073777950
+      "lastUpdated": 1793033552014
     },
     {
       "uid": "WSR-PHYS-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-4a3787e1.jpg"]
+          "value": [
+            "zerion-ios-5.2.0-6d5118a6.png",
+            "zerion-ios-5.2.0-dc0fbc8a.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "After clicking the 'Recovery phrase' button, the wallet requires a password to display the mnemonics or private keys."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073793142
+      "lastUpdated": 1782334393226
     },
     {
       "uid": "WSR-PHYS-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["zerion-ios-4.4.1-ed2eb820.jpg"]
+          "value": [
+            "zerion-ios-5.2.0-9bb10614.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet warns users about the risks of sharing their secret words or private keys with others. These alerts appear before the mnemonic viewing process."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073810696
+      "lastUpdated": 1782334412646
     }
   ]
 }

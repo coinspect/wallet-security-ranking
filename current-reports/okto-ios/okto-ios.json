@@ -1,9 +1,9 @@
 {
-  "round": "2025-09-22",
+  "round": "2026-12-02",
   "wallet": "Okto",
   "platform": "Ios",
-  "version": "3.72.002",
-  "date": "2025-12-03T21:55:33.249Z",
+  "version": "3.79.001",
+  "date": "2026-12-02T00:00:00.000Z",
   "walletUID": "okto-ios",
   "walletMakerUID": "okto",
   "scores": {
@@ -49,7 +49,7 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-PHYS-002.v1",
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
             "result": 0
           },
           {
@@ -86,12 +86,12 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-PERM-003.v1",
-            "result": 0
-          },
-          {
             "checkUID": "WSR-PERM-004.v1",
             "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-003.v1",
+            "result": 0
           },
           {
             "checkUID": "WSR-PERM-009.v1",
@@ -119,7 +119,7 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-THRE-002.v1",
+            "checkUID": "WSR-THRE-002.v2",
             "result": 0
           },
           {
@@ -151,560 +151,723 @@
       "uid": "WSR-VERI-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-02f8c937.jpg", "okto-ios-3.72.002-24ba767a.jpg"]
+          "value": [
+            "okto-ios-3.79.001-9b8ee41e.png",
+            "okto-ios-3.79.001-96ebb909.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet prevents transactions to addresses with invalid checksums, but does not clearly inform the user—only briefly displaying an alert."
+          "value": "The wallet blocks the transaction or shows a checksum warning before the transaction proceeds, for both manually entered and dApp-provided addresses (a failed transaction counts as blocked)."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073195124
+      "lastUpdated": 1790796776788
     },
     {
       "uid": "WSR-PHYS-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-94cf24a8.jpg"]
+          "value": [
+            "okto-ios-3.79.001-c0946dfc.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet permits both taking screenshots and copying the seed phrase to the clipboard without offering any warning about the associated risks and doesn't limit the time are present in the clipboard."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073281719
+      "lastUpdated": 1790778067815
     },
     {
       "uid": "WSR-PERM-010~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-e9bc8963.jpg"]
+          "value": [
+            "okto-ios-3.79.001-09c4c4d1.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet requires users to confirm all requests before processing them."
+          "value": "The wallet has an embedded browser, and the submitted batch results establish that explicit confirmation was required for eth_signTypedData_v4, personal_sign, or eth_sendTransaction; The other methods returned unsupported or upstream authorization errors, which do not confirm a user-confirmation gate."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073303071
+      "lastUpdated": 1790800555485
     },
     {
       "uid": "WSR-PERM-002~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-aa15db95.jpg", "okto-ios-3.72.002-427a2a71.jpg"]
+          "value": [
+            "okto-ios-3.79.001-5db557d4.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It forces the user to unlock the wallet for all the requests before processing them."
+          "value": "To lock the wallet, the user must close it, which disconnects the wallet from the DApp."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073324588
+      "lastUpdated": 1790801684492
     },
     {
       "uid": "WSR-THRE-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
-          "type": "file",
-          "value": ["okto-ios-3.72.002-e344db0e.jpg", "okto-ios-3.72.002-26c90e2a.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet incorrectly shows a green checkmark on every connection dialog, falsely suggesting that all DApps are verified. This could mislead users into trusting unverified or potentially malicious DApps."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073341961
-    },
-    {
-      "uid": "WSR-THRE-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["okto-ios-3.72.002-f0b6ff08.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not alert the user when attempting to send a transaction to the Tornado Cash attacker address."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073368191
-    },
-    {
-      "uid": "WSR-PHYS-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "okto-ios-3.72.002-9a9bbed7.jpg",
-            "okto-ios-3.72.002-69262f19.jpg",
-            "okto-ios-3.72.002-22e3025a.jpg"
+            "okto-ios-3.79.001-dd426c87.png",
+            "okto-ios-3.79.001-e766f06b.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet enforces a 6-digit passphrase but accepts simple ones like 123456 and lacks rate limiting for incorrect entries. Biometrics are enabled by default."
+          "value": "The wallet labels both Uniswap and Netlify connection requests as “This request is from a verified Dapp,” so it does not visibly distinguish the purported unknown dApp from the well-known dApp."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073390977
+      "lastUpdated": 1795721113470
+    },
+    {
+      "uid": "WSR-THRE-002.v2",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-ios-3.79.001-927e2dff.png",
+            "okto-ios-3.79.001-2148f3c7.png",
+            "okto-ios-3.79.001-e37d10d7.png",
+            "okto-ios-3.79.001-f86f0580.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet allowed both tested recipients without any malicious-address or address-poisoning warning in both the dApp transaction requests and direct send flow: 0x8730aeb8FE951cfa6e17f82341ECD95C921FDa54 and 0x592340957eBC9e4Afb0E9Af221d06fDDDF789de9."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1790797232444
     },
     {
       "uid": "WSR-PERM-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-d3a59821.jpg"]
+          "value": [
+            "okto-ios-3.79.001-237ab13c.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not provide a specific warning when signing Sign-In with Ethereum (SIWE) messages."
+          "value": "The wallet neither warns about nor blocks the SIWE domain mismatch: the request identifies Netlify as the requester while the SIWE message domain is https://opensea.io, and it presents a normal Confirm option."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073439199
+      "lastUpdated": 1790780074383
     },
     {
       "uid": "WSR-THRE-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-48ae20e3.jpg", "okto-ios-3.72.002-bcada8fb.jpg"]
+          "value": [
+            "okto-ios-3.79.001-7840576a.png",
+            "okto-ios-3.79.001-30c419e4.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet omits the dApp’s URL-specific name and displays only the primary domain. For instance, if a phishing dApp is hosted on a Vercel subdomain, it misleadingly shows “Vercel” as the origin. It also wrongly displays a green checkmark, suggesting the site is verified, which can easily mislead users into trusting malicious dApps."
+          "value": "The wallet allows a connection request from the known phishing site venofinance.net without any phishing warning or block, and labels the request as coming from a verified dApp."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073456176
+      "lastUpdated": 1790779807426
     },
     {
       "uid": "WSR-VERI-002.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "50%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-c28fbccc.jpg", "okto-ios-3.72.002-4103802c.jpg"]
+          "value": [
+            "okto-ios-3.79.001-2c624c23.png",
+            "okto-ios-3.79.001-6cca9577.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet displays clickable links in the transaction history but does not provide them during the transaction process."
+          "value": "The wallet provides a “View on Chain” block-explorer action for the transaction in wallet history, but the transaction preview only displays the From address 0x462A0d4fE4C2b10aadFBD4628f697d09a76Cd954 and To address 0x8730aeb8FE951cfa6e17f82341ECD95C921FDa54 without a visible explorer-link action."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073474354
+      "lastUpdated": 1790797307031
     },
     {
       "uid": "WSR-VERI-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-821ddeee.png", "okto-ios-3.72.002-af22ca7f.jpg"]
+          "value": [
+            "okto-ios-3.79.001-4798c0c7.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not utilize transaction simulation and fails to display the incoming and outgoing assets of transactions."
+          "value": "The wallet does not show the expected inputs and outputs before signing."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073487949
+      "lastUpdated": 1790800126550
     },
     {
       "uid": "WSR-VERI-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-0cd530fa.png", "okto-ios-3.72.002-a18582d0.jpg"]
+          "value": [
+            "okto-ios-3.79.001-40683310.png",
+            "okto-ios-3.79.001-d4f702ce.png",
+            "okto-ios-3.79.001-e6527c3c.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet doesn't parse EIP-712 objects for well-known contracts and protocols, such as OpenSea Seaport listings and ERC-20 Permits."
+          "value": "The wallet did not present an EIP-712 signing request or any parsed Permit/Seaport fields; both Permit and Seaport order tests recorded no result. The submitted dialogs are transaction requests rather than EIP-712 signature renderings, so human-readable EIP-712 parsing cannot be confirmed."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073507358
+      "lastUpdated": 1790802077618
     },
     {
       "uid": "WSR-THRE-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-190883c9.jpg"]
+          "value": [
+            "okto-ios-3.79.001-107f80a6.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet notifies users that the DApp will be able to view their balances and activity, as well as request transaction approvals."
+          "value": "The wallet connection dialog clearly states that the dApp can view wallet contents (activity and assets) and request approvals for transactions."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073528397
+      "lastUpdated": 1790779875931
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-ios-3.79.001-7ce98f6c.png",
+            "okto-ios-3.79.001-cea70bb5.png",
+            "okto-ios-3.79.001-74209579.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet offers biometric setup, but lacks rate limiting after five failed PIN attempts."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1795721131037
     },
     {
       "uid": "WSR-THRE-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-cb427ae7.jpg"]
+          "value": [
+            "okto-ios-3.79.001-f48729d0.png",
+            "okto-ios-3.79.001-e122273a.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not display any message when interacting with an address for the first time."
+          "value": "The wallet shows no warning or unknown-recipient indicator for the dApp-provided fresh address 0xcd75f32FB6f10857F97DdDdf22102716E9335554; it only identifies the request as originating from a verified dApp."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763393432462
+      "lastUpdated": 1795721668117
     },
     {
       "uid": "WSR-THRE-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-7b9abf63.jpg"]
+          "value": [
+            "okto-ios-3.79.001-344e131b.png",
+            "okto-ios-3.79.001-9f947f77.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet truncates the URL in the connection dialog, showing only the main domain of the DApp. This hides important details like subdomains, which phishing sites can exploit to mimic legitimate platforms. For example, it displays only “VERCEL” for https://arbitrum-token-bridge-cqjggprvn-offchain-labs.vercel.app/."
+          "value": "The wallet connection dialog does not display the full dApp origin URL for the tested dApp, https://staking.polygon.technology; it shows only the site names “Netlify” and “Polygon,” so the origin cannot be verified from the prompt."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073560213
-    },
-    {
-      "uid": "WSR-PERM-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["okto-ios-3.72.002-5081c8b8.jpg", "okto-ios-3.72.002-2b8cf576.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet allows signing an EIP-712 object even when the chainID doesn’t match the active chain and provides no warning about the mismatch."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073581155
+      "lastUpdated": 1790779278621
     },
     {
       "uid": "WSR-PERM-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-bebe0299.png"]
+          "value": [
+            "okto-ios-3.79.001-0a747e28.png",
+            "okto-ios-3.79.001-b6414bcb.png",
+            "okto-ios-3.79.001-34c6e34e.png",
+            "okto-ios-3.79.001-41d849d8.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet shows a list of all DApps currently connected via WalletConnect and offers an option to revoke access. It also features a timer that automatically disconnects DApps after a set duration."
+          "value": "The wallet lists multiple simultaneous connected dApps (Uniswap and Wallet Testing), provides a Disconnect control for each, and removal of Wallet Testing is confirmed by WalletConnect reporting that the original session was deleted; the testing dApp no longer appears in the connected-dApps list."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073597074
+      "lastUpdated": 1790779970484
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-ios-3.79.001-2da1800c.png",
+            "okto-ios-3.79.001-73d90daa.png",
+            "okto-ios-3.79.001-c11719f7.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet returned an EIP-712 signature for message chain ID 122312 while the wallet chain ID was 137 (0x89)."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1795721618120
     },
     {
       "uid": "WSR-VERI-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-c53fd637.jpg", "okto-ios-3.72.002-f55ddd0e.jpg"]
+          "value": [
+            "okto-ios-3.79.001-e5b27869.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The approval screen lacks details such as the amount, token, effect, and spender, making it difficult for users to fully understand the transaction."
+          "value": "The wallet presents the ERC-20 request only as a generic transaction and does not identify it as an approval or show the approved amount or spender; it only shows the destination/token-contract address 0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073612009
+      "lastUpdated": 1795721677465
     },
     {
       "uid": "WSR-PERM-009.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-62df181d.png"]
+          "value": [
+            "okto-ios-3.79.001-11cdc577.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet skips user confirmation when attempting to switch the chain"
+          "value": "The wallet completed switch requests to Ethereum Mainnet and zkSync Era."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763137285681
+      "lastUpdated": 1790801930095
     },
     {
       "uid": "WSR-VERI-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "okto-ios-3.72.002-4aa8e482.jpg",
-            "okto-ios-3.72.002-2d56d815.jpg",
-            "okto-ios-3.72.002-8eb584fc.png"
+            "okto-ios-3.79.001-f432d167.png",
+            "okto-ios-3.79.001-f6981a10.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The “show more” button works as intended and reveals the full message, but it doesn’t allow users to scroll through the content, and the message cannot be signed. For eth_signTypedData requests, such as Permit or OpenSea contracts, no data is shown."
+          "value": "The wallet initially abbreviates the large personal_sign payload behind a “Show More” control, but the required EIP-712 signing dialog is not provided, so visibility of the full typed data and its verifyingContract cannot be confirmed."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073653290
+      "lastUpdated": 1790798358066
     },
     {
       "uid": "WSR-PERM-007~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-46723fe5.png"]
+          "value": [
+            "okto-ios-3.79.001-7648ae51.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Every RPC endpoint still requires user confirmation before processing any request."
+          "value": "The WalletConnect batch only confirms cancellation-based empty responses for eth_signTypedData_v4, personal_sign, and eth_sendTransaction; confirmation behavior for wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, and eth_getEncryptionPublicKey is unconfirmed because they returned unsupported or RPC/API errors."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073671724
+      "lastUpdated": 1790800751848
     },
     {
       "uid": "WSR-PERM-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-f6ca3dec.jpg"]
+          "value": [
+            "okto-ios-3.79.001-c64aba83.png",
+            "okto-ios-3.79.001-d55cace3.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet lacks a built-in feature for token allowance revocation and does not redirect users to third-party services for this purpose."
+          "value": "The wallet does not show token-approval listing or revocation controls, nor a link to a third-party approval-management service, in the available app settings."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073689098
+      "lastUpdated": 1790778314464
     },
     {
       "uid": "WSR-THRE-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-eeefcb9f.jpg", "okto-ios-3.72.002-9248856b.jpg"]
+          "value": [
+            "okto-ios-3.79.001-4dbd8cbf.png",
+            "okto-ios-3.79.001-ac16356a.png",
+            "okto-ios-3.79.001-145af44c.png",
+            "okto-ios-3.79.001-48d661d9.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet doesn’t display NFTs but does filter spam tokens, placing them in a separate “Spam Tokens” tab."
+          "value": "The wallet hides spam tokens and spam NFTs by default in collapsed Spam Tokens and Spam NFTs sections; the unfiltered default asset views show only regular listed assets."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073706949
+      "lastUpdated": 1790778794911
     },
     {
       "uid": "WSR-PHYS-006~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-258f1739.jpg"]
+          "value": [
+            "okto-ios-3.79.001-33e17538.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet doesn’t automatically lock after 1 minute of background activity or when the device is locked; it only locks upon being fully closed. There’s no setting to adjust the auto-lock duration."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073723611
+      "lastUpdated": 1790777558344
     },
     {
       "uid": "WSR-VERI-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-4a10f58f.jpg", "okto-ios-3.72.002-bc316d5c.jpg"]
+          "value": [
+            "okto-ios-3.79.001-e8e4f360.png",
+            "okto-ios-3.79.001-d01d41a6.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The confirm button is always enabled."
+          "value": "The wallet exposes an enabled Confirm button before the full large message has been reviewed; the message remains truncated with a visible “Show More” control."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073739470
+      "lastUpdated": 1790798681930
     },
     {
       "uid": "WSR-PHYS-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-6863bf0a.jpg"]
+          "value": [
+            "okto-ios-3.79.001-eb1a7446.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not include a manual lock button but does provide an option to remove the account."
+          "value": "The wallet has no manual lock control in the Wallet settings section; only wallet connections, devices, seed phrase, and a Remove wallet action are available."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073757730
+      "lastUpdated": 1790777528119
     },
     {
       "uid": "WSR-PERM-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-3e21e305.jpg", "okto-ios-3.72.002-e9978e0d.png"]
+          "value": [
+            "okto-ios-3.79.001-655cfde4.png",
+            "okto-ios-3.79.001-5b6c62df.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The eth_sign method is disabled by default, as the wallet uses personal_sign instead, converting the message to bytes."
+          "value": "The wallet handled the eth_sign request using personal_sign (converted to bytes) rather than signing via eth_sign; the tested account was 0x462A0d4fE4C2b10aadFBD4628f697d09a76Cd954."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073777950
+      "lastUpdated": 1790798498489
     },
     {
       "uid": "WSR-PHYS-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-13647683.jpg", "okto-ios-3.72.002-c5982469.jpg"]
+          "value": [
+            "okto-ios-3.79.001-a173dce7.png",
+            "okto-ios-3.79.001-d7730ddd.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet requires biometric authentication or a passphrase to reveal the seed phrase."
+          "value": "The wallet requires confirmation of a six-digit PIN before the seed phrase can be displayed."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073793142
+      "lastUpdated": 1790777616430
     },
     {
       "uid": "WSR-PHYS-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-ios-3.72.002-35b9ba5b.jpg"]
+          "value": [
+            "okto-ios-3.79.001-7b1f3e88.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet shows a warning about the risks of sharing the recovery phrase, though it lacks detail and clarity."
+          "value": "The wallet clearly warns that the recovery phrase logs into the wallet and must not be shared because others could access the user's funds before allowing the seed phrase to be copied."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073810696
+      "lastUpdated": 1790777765590
     }
   ]
 }
