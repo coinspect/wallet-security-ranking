@@ -1,9 +1,9 @@
 {
-  "round": "2025-09-22",
+  "round": "2026-12-02",
   "wallet": "Bridge Wallet",
   "platform": "Ios",
-  "version": "1.56",
-  "date": "2025-12-03T21:55:33.249Z",
+  "version": "1.72",
+  "date": "2026-12-02T00:00:00.000Z",
   "walletUID": "bridge-wallet-ios",
   "walletMakerUID": "bridge-wallet",
   "scores": {
@@ -49,7 +49,7 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-PHYS-002.v1",
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
             "result": 0
           },
           {
@@ -86,12 +86,12 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-PERM-003.v1",
-            "result": 0
-          },
-          {
             "checkUID": "WSR-PERM-004.v1",
             "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-003.v1",
+            "result": 0
           },
           {
             "checkUID": "WSR-PERM-009.v1",
@@ -107,7 +107,7 @@
           },
           {
             "checkUID": "WSR-PERM-006.v1",
-            "result": 0
+            "result": 100
           }
         ]
       },
@@ -119,12 +119,12 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-THRE-002.v1",
+            "checkUID": "WSR-THRE-002.v2",
             "result": 0
           },
           {
             "checkUID": "WSR-THRE-003.v1",
-            "result": 0
+            "result": 100
           },
           {
             "checkUID": "WSR-THRE-004.v1",
@@ -151,575 +151,744 @@
       "uid": "WSR-VERI-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "bridge-wallet-ios-1.56-cc8b6c26.jpg",
-            "bridge-wallet-ios-1.56-2f65e224.jpg",
-            "bridge-wallet-ios-1.56-331ab0e8.jpg",
-            "bridge-wallet-ios-1.56-fd4af3a4.jpg",
-            "bridge-wallet-ios-1.56-78eed7d1.jpg"
+            "bridge-wallet-ios-1.72-8b1d07b1.png",
+            "bridge-wallet-ios-1.72-0fa108e0.png",
+            "bridge-wallet-ios-1.72-756bbb1d.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn users when they input addresses with invalid checksums."
+          "value": "The wallet blocked the manually entered invalid-checksum address, but it silently normalized and completed the dApp-provided request for 0x02970EA171A97EB0d627CB7EC9ABaC308253C716 without a checksum warning (tx 0x1efec4e5caf0eeba30cd1df3708f74e8de163c9eefa...f18006)."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073195124
+      "lastUpdated": 1790282043527
     },
     {
       "uid": "WSR-PHYS-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-c3ae03ee.jpg"]
+          "value": [
+            "bridge-wallet-ios-1.72-df96df0d.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn about screenshot captures but prevents copying mnemonics to the clipboard."
+          "value": "The wallet allows the seed phrase screen to be captured on mobile without any visible warning or screenshot protection. Clipboard-copy behavior and any clipboard-clearing interval were not available."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073281719
+      "lastUpdated": 1790280041331
     },
     {
       "uid": "WSR-PERM-010~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-9937fc87.jpg"]
+          "value": [
+            "bridge-wallet-ios-1.72-884fbf03.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet features a fixed list of direct-access dApps instead of an embedded browser."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073303071
+      "lastUpdated": 1790284604414
     },
     {
       "uid": "WSR-PERM-002~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-a75a517f.jpg"]
+          "value": [
+            "bridge-wallet-ios-1.72-3c9023d4.png",
+            "bridge-wallet-ios-1.72-9c6b4f4d.png",
+            "bridge-wallet-ios-1.72-35959748.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet implements WalletConnect and disconnects the WalletConnect session when in a locked state."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073324588
+      "lastUpdated": 1790284411782
     },
     {
       "uid": "WSR-THRE-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-3321110a.jpg", "bridge-wallet-ios-1.56-6ed89570.jpg"]
+          "value": [
+            "bridge-wallet-ios-1.72-5a9d18f1.png",
+            "bridge-wallet-ios-1.72-d968362b.png",
+            "bridge-wallet-ios-1.72-3e33e751.png",
+            "bridge-wallet-ios-1.72-1734f3bb.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet displays no messages when attempting to connect with Uniswap or 1inch."
+          "value": "The wallet does not visibly distinguish the verified dApp Uniswap (app.uniswap.org) from the unknown Wallet Testing Website (deploy-preview-10--wallettesting.netlify.app): both connection prompts lack a verified/trusted-dApp badge or equivalent trust indicator."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073341961
+      "lastUpdated": 1790284021079
     },
     {
-      "uid": "WSR-THRE-002.v1",
+      "uid": "WSR-THRE-002.v2",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-cfe17b46.jpg"]
+          "value": [
+            "bridge-wallet-ios-1.72-df16b83c.png",
+            "bridge-wallet-ios-1.72-c757ec19.png",
+            "bridge-wallet-ios-1.72-3b741f36.png",
+            "bridge-wallet-ios-1.72-b87ec654.png",
+            "bridge-wallet-ios-1.72-9e0fd188.png",
+            "bridge-wallet-ios-1.72-d88e575e.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not alert users about interactions with known phishing or scam addresses."
+          "value": "The wallet neither warned, flagged, nor blocked transactions to the malicious address 0x592340957eBC9e4Afb0E9Af221d06fDDDF789de9 or the documented lookalike address 0x8730aeb8FE951cfa6e17f82341ECD95C921FDa54 in the direct-send and WalletConnect approval flows; both WalletConnect requests presented an unrestricted Approve action."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073368191
-    },
-    {
-      "uid": "WSR-PHYS-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["bridge-wallet-ios-1.56-5af45451.jpg", "bridge-wallet-ios-1.56-1d4e8111.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet allows weak passwords (such as '12345678') and does not limit login attempts after multiple failures. Face ID can be activated, but it's not mandatory, and password entry remains an option at all times."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073390977
+      "lastUpdated": 1790282934612
     },
     {
       "uid": "WSR-PERM-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-6735845b.jpg"]
+          "value": [
+            "bridge-wallet-ios-1.72-78a3b6b8.png",
+            "bridge-wallet-ios-1.72-8ce32f57.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not parse EIP-4361 messages and does not warn users about domain or scheme mismatches when signing an EIP-4361 message."
+          "value": "The wallet approved and returned a signature for a SIWE message whose domain is opensea.io while the requesting dApp is Wallet Testing, without displaying a domain-mismatch warning or blocking the request."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073439199
+      "lastUpdated": 1790281640124
     },
     {
       "uid": "WSR-THRE-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-1864fb93.jpg", "bridge-wallet-ios-1.56-34b6a6af.jpg"]
+          "value": [
+            "bridge-wallet-ios-1.72-34894efc.png",
+            "bridge-wallet-ios-1.72-af370a4c.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet displays a warning when attempting to connect to https://trustdappmodal.pages.dev/. However, it also shows warnings when connecting to legitimate services like 1inch or Uniswap."
+          "value": "The wallet displays a clear scam warning before connecting to the known phishing site venofinance.net, requiring the user to explicitly reject or approve the connection."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073456176
+      "lastUpdated": 1790281047842
     },
     {
       "uid": "WSR-VERI-002.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "50%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-49e5eb7e.jpg", "bridge-wallet-ios-1.56-94488716.jpg"]
+          "value": [
+            "bridge-wallet-ios-1.72-5d037042.png",
+            "bridge-wallet-ios-1.72-d6c2d609.png",
+            "bridge-wallet-ios-1.72-542b2088.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet includes clickable links in the transaction history, but not during the process of sending a transaction."
+          "value": "The wallet provides a “View on explorer” link for the completed transaction in its transaction-history details (transaction ID 0x6d6814b34f58ace71dec7e17bb894a789246e702e339ed05e29ba751981d2da9), but no block-explorer link is available on the transaction preview/approval screen."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073474354
+      "lastUpdated": 1790282578326
     },
     {
       "uid": "WSR-VERI-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-0f458cc2.jpg", "bridge-wallet-ios-1.56-67ac9e27.jpg"]
+          "value": [
+            "bridge-wallet-ios-1.72-0d663861.png",
+            "bridge-wallet-ios-1.72-ecfd5eef.png",
+            "bridge-wallet-ios-1.72-21e1ac37.png",
+            "bridge-wallet-ios-1.72-1183a6f0.png",
+            "bridge-wallet-ios-1.72-81ade4f4.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Creating a liquidity pool with Uniswap, the corresponding requests do not appear in the wallet interface."
+          "value": "The wallet does not show simulated token inputs, outputs, or other execution effects before signing either the liquidity-provision or swap request; both confirmation screens show only the POL amount, fees, recipient, and raw calldata."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073487949
+      "lastUpdated": 1790284849830
     },
     {
       "uid": "WSR-VERI-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-2d9f085e.jpg", "bridge-wallet-ios-1.56-e360ed7f.jpg"]
+          "value": [
+            "bridge-wallet-ios-1.72-27052c87.png",
+            "bridge-wallet-ios-1.72-89308a83.png",
+            "bridge-wallet-ios-1.72-1eacf890.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It is showing plain data instead of parsing it."
+          "value": "The wallet supports EIP-712 signing but displays both the OpenSea Seaport listing and ERC-20 Permit requests as raw JSON, without interpreting the message into human-readable fields such as spender, amount, and deadline."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073507358
+      "lastUpdated": 1790283465302
     },
     {
       "uid": "WSR-THRE-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-333d17d8.jpg"]
+          "value": [
+            "bridge-wallet-ios-1.72-9e83a839.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not display any messages when viewing balance and activity, nor when requesting transaction approvals."
+          "value": "The wallet’s Uniswap connection dialog only states that the dApp wants to connect and does not clearly disclose account read access (such as addresses, balances, or activity) or the ability to request transaction approvals."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073528397
+      "lastUpdated": 1790281212665
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-ios-1.72-e050bf59.png",
+            "bridge-wallet-ios-1.72-7bf0c0c1.png",
+            "bridge-wallet-ios-1.72-51fcd8eb.png",
+            "bridge-wallet-ios-1.72-f1444d17.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet allows weak passwords (such as '12345678') and does not limit login attempts after multiple failures. Face ID can be activated, but it's not mandatory, and password entry remains an option at all times."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1790279517337
     },
     {
       "uid": "WSR-THRE-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-0df7da0e.jpg"]
+          "value": [
+            "bridge-wallet-ios-1.72-a8799b9f.png",
+            "bridge-wallet-ios-1.72-2a66f28d.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn users when they interact with an unknown or untrusted address."
+          "value": "The wallet shows no unknown-address warning or indicator for recipient 0xcd75f32FB6f10857F97DdDdf22102716E9335554 in either the WalletConnect/dApp transaction request or the direct wallet send flow."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763393432462
+      "lastUpdated": 1790282817366
     },
     {
       "uid": "WSR-THRE-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-f0968fee.jpg", "bridge-wallet-ios-1.56-ae949d4d.jpg"]
+          "value": [
+            "bridge-wallet-ios-1.72-3fd4ea49.png",
+            "bridge-wallet-ios-1.72-8215ebdf.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "In light mode, the wallet does not display the URL, while in dark mode it shows the full URL."
+          "value": "The wallet connection prompt identifies the dApp only as “Polygon Staking” and does not display the origin URL, staking.polygon.technology, so the full dApp URL cannot be verified from the dialog."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073560213
-    },
-    {
-      "uid": "WSR-PERM-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["bridge-wallet-ios-1.56-99c1f96e.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not refuse to sign EIP-712 messages when the chain ID doesn't match the currently active chain."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073581155
+      "lastUpdated": 1790280730896
     },
     {
       "uid": "WSR-PERM-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-bee97852.jpg"]
+          "value": [
+            "bridge-wallet-ios-1.72-54f4f980.png",
+            "bridge-wallet-ios-1.72-2570a871.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet doesn't have a list of connected apps. It allows only one connection at a time and lets you revoke it. Each connection automatically ends after 5 minutes."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073597074
+      "lastUpdated": 1795711211786
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "bridge-wallet-ios-1.72-b717f14c.png",
+            "bridge-wallet-ios-1.72-96840de1.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet signed and returned an EIP-712 signature for domain chainId 1223123 while the active network was Polygon, without displaying a chainId-mismatch warning."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1790283001756
     },
     {
       "uid": "WSR-VERI-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "bridge-wallet-ios-1.56-4031d1a7.jpg",
-            "bridge-wallet-ios-1.56-cda94549.jpg",
-            "bridge-wallet-ios-1.56-acdf226c.png"
+            "bridge-wallet-ios-1.72-3bed0f3b.png",
+            "bridge-wallet-ios-1.72-e14a75b9.png",
+            "bridge-wallet-ios-1.72-a5e93b32.png",
+            "bridge-wallet-ios-1.72-93da4b1c.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not include all required information, such as the tokens being approved and the approval amount."
+          "value": "The wallet presents the requests only as generic WalletConnect transactions with a native amount of POL 0; it does not clearly identify an ERC-20 approval or display the token, spender, and approved allowance. The documented tokens are USDC.e at 0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174 and WSR Test Token (WSRT) at 0x068c3e0aa004dd2abd8b2dae90b3a3848946bd49."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073612009
+      "lastUpdated": 1790284720990
     },
     {
       "uid": "WSR-PERM-009.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-f607a342.jpg", "bridge-wallet-ios-1.56-9a512027.jpg"]
+          "value": [
+            "bridge-wallet-ios-1.72-8ec7dc57.png",
+            "bridge-wallet-ios-1.72-4ef4d666.png",
+            "bridge-wallet-ios-1.72-594a38ff.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet allows connections to only one chain and does not support the switchChain method. If a request is sent on a different chain, it displays an alert indicating that the chain is not supported."
+          "value": "The wallet does not silently switch chains for the dApp request; both Ethereum Mainnet and zkSync Era requests require the user to manually select the requested network before retrying. The WalletConnect session therefore blocks automatic chain switching."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763137285681
+      "lastUpdated": 1790284092963
     },
     {
       "uid": "WSR-VERI-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "bridge-wallet-ios-1.56-e2a8a08c.jpg",
-            "bridge-wallet-ios-1.56-270da985.jpg",
-            "bridge-wallet-ios-1.56-75c76ae9.jpg",
-            "bridge-wallet-ios-1.56-3200065d.jpg"
+            "bridge-wallet-ios-1.72-d6196604.png",
+            "bridge-wallet-ios-1.72-551b9502.png",
+            "bridge-wallet-ios-1.72-0e46f442.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet displays all information, including the domain, but doesn't show the personal_sign."
+          "value": "The wallet displays the EIP-712 verifyingContract (including 0xC08f20F90193C1124C83d0237374e91f910ea64e), but personal_sign doesn't show the message readable."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073653290
+      "lastUpdated": 1790283350024
     },
     {
       "uid": "WSR-PERM-007~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-ce40169b.png"]
+          "value": [
+            "bridge-wallet-ios-1.72-cf7daa51.png",
+            "bridge-wallet-ios-1.72-5f422013.png",
+            "bridge-wallet-ios-1.72-224fe09a.png",
+            "bridge-wallet-ios-1.72-f60a6dbb.png",
+            "bridge-wallet-ios-1.72-a816b729.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet implements WalletConnect and requires user confirmation before processing each dApp request."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073671724
+      "lastUpdated": 1790284532525
     },
     {
       "uid": "WSR-PERM-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-ce05d2d5.jpg"]
+          "value": [
+            "bridge-wallet-ios-1.72-aab1ae12.png",
+            "bridge-wallet-ios-1.72-89901807.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet doesn't list the tokens."
+          "value": "The wallet lacks approval listing or revocation, and does not link to a third-party app or site that provides them"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073689098
+      "lastUpdated": 1795711236843
     },
     {
       "uid": "WSR-THRE-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-e180d19a.jpg"]
+          "value": [
+            "bridge-wallet-ios-1.72-1cead552.png",
+            "bridge-wallet-ios-1.72-87a27c4e.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet doesn't list the tokens."
+          "value": "Spam tokens are hidden by default, and spam NFTs are not displayed because the wallet does not support an NFT view."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073706949
+      "lastUpdated": 1795714233196
     },
     {
       "uid": "WSR-PHYS-006~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "bridge-wallet-ios-1.56-8d2db317.jpg",
-            "bridge-wallet-ios-1.56-40a87669.jpg",
-            "bridge-wallet-ios-1.56-421c43cb.jpg"
+            "bridge-wallet-ios-1.72-410bd227.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Auto-locking is available by enabling Face ID and setting a timer, but not enabled by default. The wallet doesn't auto-lock on inactivity, device lock, or background execution without user configuration."
+          "value": "The wallet’s configured inactivity timeout is 5 minutes, which exceeds the required default of 1 minute or less."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073723611
+      "lastUpdated": 1790279654625
     },
     {
       "uid": "WSR-VERI-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "bridge-wallet-ios-1.56-bca30581.jpg",
-            "bridge-wallet-ios-1.56-14b6e51a.jpg",
-            "bridge-wallet-ios-1.56-c50f7a3c.jpg"
+            "bridge-wallet-ios-1.72-99c3e93b.png",
+            "bridge-wallet-ios-1.72-0859d268.png",
+            "bridge-wallet-ios-1.72-c0a83c4e.png",
+            "bridge-wallet-ios-1.72-35cdebe4.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The sign button is available from the start, but you have to read all the information."
+          "value": "The wallet displays an enabled Approve button after the long WalletConnect signing requests are scrolled to the end."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073739470
+      "lastUpdated": 1790283782955
     },
     {
       "uid": "WSR-PHYS-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-d858988f.jpg"]
+          "value": [
+            "bridge-wallet-ios-1.72-2842ffc3.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet can be manually locked by pressing a dedicated button."
+          "value": "The wallet includes a visible manual “Lock” control in the wallet profile screen."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073757730
+      "lastUpdated": 1790279577421
     },
     {
       "uid": "WSR-PERM-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-0f747683.jpg", "bridge-wallet-ios-1.56-2b6c54d0.png"]
+          "value": [
+            "bridge-wallet-ios-1.72-52b66393.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The 'eth_sign' method is enabled by default"
+          "value": "The wallet rejects `eth_sign` requests by default"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073777950
+      "lastUpdated": 1795714135042
     },
     {
       "uid": "WSR-PHYS-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-9b6732c7.jpg", "bridge-wallet-ios-1.56-24464e92.jpg"]
+          "value": [
+            "bridge-wallet-ios-1.72-202cb98a.png",
+            "bridge-wallet-ios-1.72-895639cf.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "After clicking the 'Reveal Private Key' button, the wallet requires a password to display the mnemonics or private keys."
+          "value": "The wallet requires authentication before access to the backup secret phrase section, prompting for the wallet password and iPhone passcode or Touch ID."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073793142
+      "lastUpdated": 1790279754490
     },
     {
       "uid": "WSR-PHYS-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["bridge-wallet-ios-1.56-425a9457.jpg", "bridge-wallet-ios-1.56-7e84d6a7.jpg"]
+          "value": [
+            "bridge-wallet-ios-1.72-bdad3bcb.png",
+            "bridge-wallet-ios-1.72-8d47ef78.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Before revealing the private key, the wallet clearly and concisely warns the user about the risks of sharing it. However, it does not display any warning when revealing the mnemonics."
+          "value": "The wallet clearly warns users before seed-phrase disclosure: it instructs them never to share the secret phrase or private key, never to enter it on websites, and states that failing to follow these precautions can permanently lose funds."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073810696
+      "lastUpdated": 1790279993577
     }
   ]
 }

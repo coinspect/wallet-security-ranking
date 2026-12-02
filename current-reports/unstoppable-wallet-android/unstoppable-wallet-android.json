@@ -1,27 +1,64 @@
 {
-  "round": "2025-09-22",
+  "round": "2026-12-02",
   "wallet": "Unstoppable Wallet",
   "platform": "Android",
-  "version": "0.45.2",
-  "date": "2025-12-12T13:54:35.964Z",
+  "version": "0.51.1",
+  "date": "2026-12-02T00:00:00.000Z",
   "walletUID": "unstoppable-wallet-android",
   "walletMakerUID": "unstoppable-wallet",
   "scores": {
     "categories": [
       {
-        "categoryUID": "WSR-PHYS",
+        "categoryUID": "WSR-VERI",
         "checkResults": [
           {
-            "checkUID": "WSR-PHYS-002.v1",
+            "checkUID": "WSR-VERI-001.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-PHYS-004.v1",
+            "checkUID": "WSR-VERI-002.v1",
+            "result": 50
+          },
+          {
+            "checkUID": "WSR-VERI-003.v1",
             "result": 0
+          },
+          {
+            "checkUID": "WSR-VERI-004.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-005.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-VERI-006.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-VERI-007.v1",
+            "result": 0
+          }
+        ]
+      },
+      {
+        "categoryUID": "WSR-PHYS",
+        "checkResults": [
+          {
+            "checkUID": "WSR-PHYS-001.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
+            "result": 100
           },
           {
             "checkUID": "WSR-PHYS-006~Mobile.v1",
             "result": 100
+          },
+          {
+            "checkUID": "WSR-PHYS-004.v1",
+            "result": 0
           },
           {
             "checkUID": "WSR-PHYS-005.v1",
@@ -30,43 +67,6 @@
           {
             "checkUID": "WSR-PHYS-003.v1",
             "result": 0
-          },
-          {
-            "checkUID": "WSR-PHYS-001.v1",
-            "result": 100
-          }
-        ]
-      },
-      {
-        "categoryUID": "WSR-THRE",
-        "checkResults": [
-          {
-            "checkUID": "WSR-THRE-007.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-THRE-003.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-001.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-006.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-THRE-004.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-005.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-002.v1",
-            "result": 0
           }
         ]
       },
@@ -74,19 +74,23 @@
         "categoryUID": "WSR-PERM",
         "checkResults": [
           {
-            "checkUID": "WSR-PERM-005.v1",
+            "checkUID": "WSR-PERM-010~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-002~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-001.v1",
             "result": 0
+          },
+          {
+            "checkUID": "WSR-PERM-003.v1",
+            "result": 100
           },
           {
             "checkUID": "WSR-PERM-004.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-PERM-006.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-PERM-010~Mobile.v1",
             "result": 100
           },
           {
@@ -98,49 +102,45 @@
             "result": 100
           },
           {
-            "checkUID": "WSR-PERM-002~Mobile.v1",
+            "checkUID": "WSR-PERM-005.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PERM-006.v1",
             "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-003.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-PERM-001.v1",
-            "result": 0
           }
         ]
       },
       {
-        "categoryUID": "WSR-VERI",
+        "categoryUID": "WSR-THRE",
         "checkResults": [
           {
-            "checkUID": "WSR-VERI-005.v1",
+            "checkUID": "WSR-THRE-001.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-VERI-006.v1",
+            "checkUID": "WSR-THRE-002.v2",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-THRE-003.v1",
             "result": 100
           },
           {
-            "checkUID": "WSR-VERI-002.v1",
-            "result": 50
-          },
-          {
-            "checkUID": "WSR-VERI-004.v1",
+            "checkUID": "WSR-THRE-004.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-VERI-007.v1",
+            "checkUID": "WSR-THRE-005.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-VERI-003.v1",
-            "result": 0
+            "checkUID": "WSR-THRE-006.v1",
+            "result": 100
           },
           {
-            "checkUID": "WSR-VERI-001.v1",
-            "result": 0
+            "checkUID": "WSR-THRE-007.v1",
+            "result": 100
           }
         ]
       }
@@ -148,608 +148,741 @@
   },
   "results": [
     {
-      "uid": "WSR-PHYS-002.v1",
+      "uid": "WSR-VERI-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
-          "type": "file",
-          "value": ["unstoppable-wallet-android-0.45.2-89020c3d.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not prompt users to set a passphrase during the initial setup configuration. It supports biometric authentication, but this feature is disabled by default."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073390977
-    },
-    {
-      "uid": "WSR-PHYS-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "unstoppable-wallet-android-0.45.2-2cdc0bfb.png",
-            "unstoppable-wallet-android-0.45.2-ba442879.png"
+            "unstoppable-wallet-android-0.51.1-407b4fa7.png",
+            "unstoppable-wallet-android-0.51.1-cb8e07a2.png",
+            "unstoppable-wallet-android-0.51.1-8cab13f7.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not feature a manual lock button."
+          "value": "The wallet blocks the manually entered invalid-checksum address 0x02970EA171A97EB0d627CB7EC9ABaC308253C716, but it allowed the same dApp-provided address to reach confirmation and returned transaction hash 0x8be0e2cd5109f7917008caa504583db2080948cdabd6450afb6897ec275d7840 without a checksum warning."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073757730
-    },
-    {
-      "uid": "WSR-PHYS-006~Mobile.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "unstoppable-wallet-android-0.45.2-d5dbe79b.png",
-            "unstoppable-wallet-android-0.45.2-e7967c49.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not have passphrase or biometrics enabled by default. After setting up a passphrase and leaving the app for 1 minute, the user is required to unlock the wallet."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073723611
-    },
-    {
-      "uid": "WSR-PHYS-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["unstoppable-wallet-android-0.45.2-177bc3d4.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "Wallet permits registration and wallet addition without a mandatory passphrase or biometric setup. No authentication prompts appear due to the absence of default security settings. Seed phrases are accessible without authentication if the user hasn't enabled passphrase or biometric options. In the case the passphrase is setup, then it forces the user to authenticate before proceeding."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073793142
-    },
-    {
-      "uid": "WSR-PHYS-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["unstoppable-wallet-android-0.45.2-70adc5b1.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet displays a warning icon at the top right of the screen, providing information about private keys/mnemonics but does not warns the user about the risks of sharing them."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073810696
+      "lastUpdated": 1790369828518
     },
     {
       "uid": "WSR-PHYS-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
-          "type": "file",
-          "value": ["unstoppable-wallet-android-0.45.2-e782f4db.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet prevents users from taking screenshots of the mnemonic view. It does allow copying the mnemonics to the clipboard, but it includes a clear warning about the associated risks, encouraging users to proceed with caution."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073281719
-    },
-    {
-      "uid": "WSR-THRE-007.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["unstoppable-wallet-android-0.45.2-aa89386c.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not feature NFTs listing and it also does not show spam/scam tokens."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073706949
-    },
-    {
-      "uid": "WSR-PERM-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "unstoppable-wallet-android-0.45.2-5fd4607e.png",
-            "unstoppable-wallet-android-0.45.2-d44b5b48.png"
+            "unstoppable-wallet-android-0.51.1-03fa4da0.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Wallet does not offer functionality to revoke token allowances. No references to this feature found in website or documentation."
+          "value": "The wallet displays a prominent “Risk of Copying” warning before allowing recovery-phrase copying, and screenshot capture is prevented."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073689098
-    },
-    {
-      "uid": "WSR-THRE-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["unstoppable-wallet-android-0.45.2-fffcd81f.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not alert about connections to known phishing dApps. Users need to pay a subscription for domain verifications."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073456176
-    },
-    {
-      "uid": "WSR-THRE-001.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "unstoppable-wallet-android-0.45.2-c9ffc4da.png",
-            "unstoppable-wallet-android-0.45.2-bb2e74cd.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not inform users when they are interacting with well-known, verified dApps. Users need to pay a subscription for domain verifications."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073341961
-    },
-    {
-      "uid": "WSR-THRE-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["unstoppable-wallet-android-0.45.2-96c7b2f5.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet displays the full dApp origin URL, even for long URLs, without truncation."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073560213
-    },
-    {
-      "uid": "WSR-THRE-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["unstoppable-wallet-android-0.45.2-84b3e9ab.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not inform users in a clear manner, within the connection dialog, that by connecting they are allowing the dApp to view their wallet balance and activity, as well as to request transaction approvals."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073528397
-    },
-    {
-      "uid": "WSR-PERM-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "unstoppable-wallet-android-0.45.2-0d2aba62.png",
-            "unstoppable-wallet-android-0.45.2-af3a4733.png",
-            "unstoppable-wallet-android-0.45.2-4f819da3.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet lists connected dApps and provides an option to revoke access; however, the Pairings section does not effectively revoke access, leaving connections still active after attempting revocation."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073597074
-    },
-    {
-      "uid": "WSR-PERM-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "unstoppable-wallet-android-0.45.2-46686d35.png",
-            "unstoppable-wallet-android-0.45.2-f1366f7b.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet supports the eth_sign method, which is enabled and functional by default."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073777950
+      "lastUpdated": 1790605643026
     },
     {
       "uid": "WSR-PERM-010~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "unstoppable-wallet-android-0.45.2-18e266fb.png",
-            "unstoppable-wallet-android-0.45.2-005ffbba.png",
-            "unstoppable-wallet-android-0.45.2-d3759aed.png"
+            "unstoppable-wallet-android-0.51.1-9d2d5201.png",
+            "unstoppable-wallet-android-0.51.1-1d3de965.png",
+            "unstoppable-wallet-android-0.51.1-897c2340.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet lacks an embedded browser."
+          "value": "The wallet has no embedded browser."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073303071
-    },
-    {
-      "uid": "WSR-PERM-009.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "unstoppable-wallet-android-0.45.2-cc816d33.png",
-            "unstoppable-wallet-android-0.45.2-31a61525.png",
-            "unstoppable-wallet-android-0.45.2-1f86ee0a.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not prompt the user for confirmation when switching networks, and it does not provide a way to modify networks within the connection dialog."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1763137285681
-    },
-    {
-      "uid": "WSR-PERM-007~Mobile.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["unstoppable-wallet-android-0.45.2-2675cb6a.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet implements Wallet Connect and it requires user confirmation before processing each request to the following RPC endpoints: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData*, personal_sign, eth_sendTransaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073671724
+      "lastUpdated": 1790951634376
     },
     {
       "uid": "WSR-PERM-002~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
-          "type": "file",
-          "value": ["unstoppable-wallet-android-0.45.2-aec704fc.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet implements Wallet Connect and it requires users to unlock it to process requests from DApps to the following RPC endpoints when in a locked state: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData*, personal_sign, eth_sendTransaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073324588
-    },
-    {
-      "uid": "WSR-VERI-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "unstoppable-wallet-android-0.45.2-5f6c53ad.png",
-            "unstoppable-wallet-android-0.45.2-1b510f07.png"
+            "unstoppable-wallet-android-0.51.1-eac2e027.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet displays the effect, spender address, token symbol, and amount during an approval transaction preview, but it does not show the token name."
+          "value": "The wallet at 0x6603e7c1F985D0E75C9C326e86E6C7E8a1898577 returned errors for wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, and eth_getEncryptionPublicKey, while eth_signTypedData_v4, personal_sign, and eth_sendTransaction timed out. Meaning no information was leaked."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073612009
+      "lastUpdated": 1790952164907
     },
     {
-      "uid": "WSR-VERI-006.v1",
+      "uid": "WSR-THRE-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "100%"
+          "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "unstoppable-wallet-android-0.45.2-8fe3494c.png",
-            "unstoppable-wallet-android-0.45.2-e98c64e6.png",
-            "unstoppable-wallet-android-0.45.2-ccd899ce.png"
+            "unstoppable-wallet-android-0.51.1-6fb0b19a.png",
+            "unstoppable-wallet-android-0.51.1-97470f67.png",
+            "unstoppable-wallet-android-0.51.1-d1f82bce.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not truncate large messages when signing a personal sign request and also displays the verifying contract of an EIP-712 object."
+          "value": "The wallet does not display a verified/trusted dApp badge or other explicit trust indicator for Uniswap (app.uniswap.org) compared with the unknown Wallet Testing dApp (deploy-preview-10-wallettesting.netlify.app). This is a paid feature."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073653290
+      "lastUpdated": 1790368206588
     },
     {
-      "uid": "WSR-VERI-002.v1",
+      "uid": "WSR-THRE-002.v2",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "50%"
+          "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "unstoppable-wallet-android-0.45.2-037a3642.png",
-            "unstoppable-wallet-android-0.45.2-48b671c2.png"
+            "unstoppable-wallet-android-0.51.1-7438e0d7.png",
+            "unstoppable-wallet-android-0.51.1-5e8ee7d5.png",
+            "unstoppable-wallet-android-0.51.1-acb36a76.png",
+            "unstoppable-wallet-android-0.51.1-5d044a66.png",
+            "unstoppable-wallet-android-0.51.1-fc867171.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet provides a clickable link to the transaction hash in the wallet history, allowing users to easily verify the transaction on a block explorer. However, it does not include any clickable links—such as to the recipient address or dApp URL—during the transaction preview, which limits users' ability to review and verify transaction details before confirmation."
+          "value": "The wallet allows transactions without any warning or block for the known malicious address 0x592340957eBC9e4Afb0E9Af221d06fDDDF789de9 and the lookalike address 0x8730aeb8FE951cfa6e17f82341ECD95C921FDa54 in both the direct wallet UI and dApp confirmation flows."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073474354
-    },
-    {
-      "uid": "WSR-VERI-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "unstoppable-wallet-android-0.45.2-ffbe9f85.png",
-            "unstoppable-wallet-android-0.45.2-326d639e.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not parse EIP-712 objects and instead displays the raw, unparsed data."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073507358
-    },
-    {
-      "uid": "WSR-VERI-007.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "unstoppable-wallet-android-0.45.2-276cd9a8.png",
-            "unstoppable-wallet-android-0.45.2-c02f0daa.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "Sign buttons are available from the start."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073739470
-    },
-    {
-      "uid": "WSR-VERI-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["unstoppable-wallet-android-0.45.2-7850d745.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not provide a transaction simulation when attempting to sign or before executing a transaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073487949
-    },
-    {
-      "uid": "WSR-PERM-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "unstoppable-wallet-android-0.45.2-8d50b368.png",
-            "unstoppable-wallet-android-0.45.2-36efb053.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not warn the user or rejects transaction when attempting to sign an EIP-712 object with a chainId that does not match the currently active chain."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073581155
-    },
-    {
-      "uid": "WSR-THRE-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["unstoppable-wallet-android-0.45.2-d27f6f2a.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not warn users when they are not interacting with a previously known or trusted address."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1763393432462
-    },
-    {
-      "uid": "WSR-THRE-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["unstoppable-wallet-android-0.45.2-146edb8e.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not warn or prevent users from interacting with a known phishing address, such as the Tornado Cash attacker."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073368191
+      "lastUpdated": 1790370047852
     },
     {
       "uid": "WSR-PERM-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "unstoppable-wallet-android-0.45.2-9736a688.png",
-            "unstoppable-wallet-android-0.45.2-e625f042.png"
+            "unstoppable-wallet-android-0.51.1-dbc94de5.png",
+            "unstoppable-wallet-android-0.51.1-97410f48.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn users of a domain or scheme mismatch when signing an EIP-4361 (Sign in With Ethereum - SIWE) message."
+          "value": "The wallet permits confirmation of a SIWE message for opensea.io requested by deploy-preview-10-wallettesting.netlify.app without displaying any domain-mismatch warning or blocking the request."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073439199
+      "lastUpdated": 1790368498825
     },
     {
-      "uid": "WSR-VERI-001.v1",
+      "uid": "WSR-THRE-003.v1",
       "inputs": [
         {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-9485636e.png",
+            "unstoppable-wallet-android-0.51.1-9ee5e537.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet warns during connection attempts that maga-mem-pages-dev.pages.dev and venofinance.net are known scams/known malicious domains and that connecting may cost the user funds."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790368309620
+    },
+    {
+      "uid": "WSR-VERI-002.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "50%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-a983599e.png",
+            "unstoppable-wallet-android-0.51.1-b17a81de.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet provides a clickable \"View on polygonscan.com\" block-explorer link in transaction history, but the transaction preview only displays the recipient address (0x462A...d954) with a copy control and no explorer link."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790370130691
+    },
+    {
+      "uid": "WSR-VERI-003.v1",
+      "inputs": [
+        {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "unstoppable-wallet-android-0.45.2-9d586d99.png",
-            "unstoppable-wallet-android-0.45.2-9084bd6d.png",
-            "unstoppable-wallet-android-0.45.2-c2d60662.png"
+            "unstoppable-wallet-android-0.51.1-fa269e95.png",
+            "unstoppable-wallet-android-0.51.1-fc2da583.png",
+            "unstoppable-wallet-android-0.51.1-01baa783.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn or block transactions to addresses with invalid checksums when using a dApp. However, it does prevent the transaction when the address is entered manually."
+          "value": "The wallet does not provide a clear pre-signing simulation of the expected token inputs and outputs for the liquidity-provision and swap requests; it shows raw transaction details (such as Mint, value, and calldata) and unlabeled values instead."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073195124
+      "lastUpdated": 1790369100201
+    },
+    {
+      "uid": "WSR-VERI-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-bd00f64a.png",
+            "unstoppable-wallet-android-0.51.1-c62061d4.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet renders EIP-712 Permit and Seaport OrderComponents requests as structured, human-readable fields rather than raw JSON, including the request type, domain, contract, token/spender and allowance amount, expiry, and network."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790368874631
+    },
+    {
+      "uid": "WSR-THRE-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-a7b23c14.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet’s connection dialog discloses only that the dApp may view the user’s public address; it does not clearly disclose the dApp’s ability to request transaction approvals."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790368356707
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-5ee600f3.png",
+            "unstoppable-wallet-android-0.51.1-97d8fcfa.png",
+            "unstoppable-wallet-android-0.51.1-5e6efa28.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet supports biometric authentication and allows easy-to-guess passcodes such as “111111,” but rate-limits authentication attempts after the fifth failed attempt. Both options are disabled by default."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790605395804
+    },
+    {
+      "uid": "WSR-THRE-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-36182371.png",
+            "unstoppable-wallet-android-0.51.1-ab4fe17d.png",
+            "unstoppable-wallet-android-0.51.1-e35f2a0e.png",
+            "unstoppable-wallet-android-0.51.1-ca5817f9.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet shows no unknown-address warning or indicator when sending 0.001 POL directly to 0x9eb91Fbc0291180088a7ff279FA7d35d26a42516."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790369734983
+    },
+    {
+      "uid": "WSR-THRE-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-8a22f382.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays the full dApp origin URL, deploy-preview-10-wallettesting.netlify.app, in the connection dialog without truncation."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790368058809
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-1c358a28.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays a prominent \"Wrong Network!\" warning that the EIP-712 request is bound to a different network than the connected Polygon network, explaining that signing could produce a signature valid somewhere unintended."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790368536021
+    },
+    {
+      "uid": "WSR-PERM-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-c60db4c7.png",
+            "unstoppable-wallet-android-0.51.1-33184762.png",
+            "unstoppable-wallet-android-0.51.1-422c48ce.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet lists the two connected dApps (Uniswap and WalletTesting) and provides a disconnect control for WalletTesting (deploy-preview-10-wallettesting.netlify.app). After revocation, WalletConnect reported that the original session was deleted and no new connection was opened, preventing further requests through that session."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790368438663
+    },
+    {
+      "uid": "WSR-VERI-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-2630cd4f.png",
+            "unstoppable-wallet-android-0.51.1-83a480a0.png",
+            "unstoppable-wallet-android-0.51.1-0c4c7497.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet identifies the direct custom-token request as “Approve,” but does not decode and display the approved token, spender, or allowance amount; it only shows the destination and raw input. A separate dialog shows an unlimited USDC.e allowance and spender 0xE592...1564, but the required direct-approve dialog is incomplete. The documented known token is USDC.e at 0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790369180552
+    },
+    {
+      "uid": "WSR-PERM-009.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-08668821.png",
+            "unstoppable-wallet-android-0.51.1-3149df1c.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet completed WalletConnect `wallet_switchEthereumChain` requests to Ethereum Mainnet and zkSync Era without a confirmation prompt, despite the connection disclosure listing Polygon as the approved network. The tested wallet address was 0x6603e7c1F985D0E75C9C326e86E6C7E8a1898577."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790951587024
+    },
+    {
+      "uid": "WSR-VERI-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-df88a7af.png",
+            "unstoppable-wallet-android-0.51.1-1733bf64.png",
+            "unstoppable-wallet-android-0.51.1-c33479b3.png",
+            "unstoppable-wallet-android-0.51.1-cf10baa0.png",
+            "unstoppable-wallet-android-0.51.1-ca5251fb.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet renders the EIP-712 domain and verifyingContract (0x00000000000068F116a894984e2DB1123eB395), but the large personal_sign message cannot be scrolled, so its full content cannot be inspected in the signing flow."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790369015209
+    },
+    {
+      "uid": "WSR-PERM-007~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-95328527.png",
+            "unstoppable-wallet-android-0.51.1-bbce877d.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "Each request sent required user confirmation."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790604148577
+    },
+    {
+      "uid": "WSR-PERM-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-b8595613.png",
+            "unstoppable-wallet-android-0.51.1-6451a0f6.png",
+            "unstoppable-wallet-android-0.51.1-633d77e3.png",
+            "unstoppable-wallet-android-0.51.1-a6e46829.png",
+            "unstoppable-wallet-android-0.51.1-f970d7a0.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet does not show token-approval listing or revocation in the submitted token-details, security, privacy, or settings views, and no link to an external approval-management service is visible."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790370416362
+    },
+    {
+      "uid": "WSR-THRE-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-eff6783b.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet does not provide an NFT section, and the default asset list excludes spam/scam tokens."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790370648416
+    },
+    {
+      "uid": "WSR-PHYS-006~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-6a1ff05d.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet has Auto-Lock enabled and configured to automatically lock the app after 1 minute of inactivity."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790367626066
+    },
+    {
+      "uid": "WSR-VERI-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-a888498a.png",
+            "unstoppable-wallet-android-0.51.1-949b19f6.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet enables the Confirm button before the message content is opened or scrolled to the end, including for the displayed OrderComponents typed-data signing request."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790368671261
+    },
+    {
+      "uid": "WSR-PHYS-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-599cd9ee.png",
+            "unstoppable-wallet-android-0.51.1-8263f5db.png",
+            "unstoppable-wallet-android-0.51.1-bfdb01b9.png",
+            "unstoppable-wallet-android-0.51.1-d3c122fd.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet has no manual lock control."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790604395271
+    },
+    {
+      "uid": "WSR-PERM-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-11db0289.png",
+            "unstoppable-wallet-android-0.51.1-f7dbefe6.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet rejects the eth_sign request by default, returning the error \"Missing or invalid. request() method: eth_sign\" for address 0x6603e7c1F985D0E75C9C326e86E6C7E8a1898577."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790368630858
+    },
+    {
+      "uid": "WSR-PHYS-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-6836e10e.png",
+            "unstoppable-wallet-android-0.51.1-6c74e026.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet has passcode protection disabled by default. When enabled, authentication is required to access the seed phrase."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1795800292422
+    },
+    {
+      "uid": "WSR-PHYS-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "unstoppable-wallet-android-0.51.1-66b4ef41.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet warns users not to share their seed phrase but does not explicitly explain the risks of doing so."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1795800514119
     }
   ]
 }

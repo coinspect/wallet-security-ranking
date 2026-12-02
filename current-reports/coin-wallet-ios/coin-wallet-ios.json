@@ -1,9 +1,9 @@
 {
-  "round": "2025-09-22",
+  "round": "2026-12-02",
   "wallet": "Coin Wallet",
   "platform": "Ios",
-  "version": "6.19.0",
-  "date": "2025-12-03T21:55:33.249Z",
+  "version": "6.33.0",
+  "date": "2026-12-02T00:00:00.000Z",
   "walletUID": "coin-wallet-ios",
   "walletMakerUID": "coin-wallet",
   "scores": {
@@ -49,7 +49,7 @@
             "result": 100
           },
           {
-            "checkUID": "WSR-PHYS-002.v1",
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
             "result": 100
           },
           {
@@ -86,16 +86,16 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-PERM-003.v1",
-            "result": 100
-          },
-          {
             "checkUID": "WSR-PERM-004.v1",
             "result": 100
           },
           {
-            "checkUID": "WSR-PERM-009.v1",
+            "checkUID": "WSR-PERM-003.v1",
             "result": 0
+          },
+          {
+            "checkUID": "WSR-PERM-009.v1",
+            "result": 100
           },
           {
             "checkUID": "WSR-PERM-007~Mobile.v1",
@@ -119,7 +119,7 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-THRE-002.v1",
+            "checkUID": "WSR-THRE-002.v2",
             "result": 0
           },
           {
@@ -151,560 +151,738 @@
       "uid": "WSR-VERI-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-93b62bd3.jpg", "coin-wallet-ios-6.19.0-62a1a183.jpg"]
+          "value": [
+            "coin-wallet-ios-6.33.0-fc988898.png",
+            "coin-wallet-ios-6.33.0-e73726b6.png",
+            "coin-wallet-ios-6.33.0-32fafbd8.png",
+            "coin-wallet-ios-6.33.0-2563cb9f.png",
+            "coin-wallet-ios-6.33.0-06a4b5ee.png",
+            "coin-wallet-ios-6.33.0-faad7010.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet blocks transactions with invalid checksum addresses when using a DApp, but allows them when entered manually through the wallet."
+          "value": "The wallet allowed a transaction to the invalid-checksum address 0x02970EA171A97EB0d627CB7EC9ABaC308253C716 without any checksum warning; the 0.01 POL manual transfer completed successfully."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073195124
+      "lastUpdated": 1793132886550
     },
     {
       "uid": "WSR-PHYS-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-20d0adde.jpg"]
+          "value": [
+            "coin-wallet-ios-6.33.0-d02e2bcb.png",
+            "coin-wallet-ios-6.33.0-5030d397.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "Does not have seed phrase backup functionality."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073281719
+      "lastUpdated": 1793129898172
     },
     {
       "uid": "WSR-PERM-010~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-857a73b0.jpg"]
+          "value": [
+            "coin-wallet-ios-6.33.0-32cb3d7e.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not have embedded browser functionality."
+          "value": "The wallet has no embedded browser."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073303071
+      "lastUpdated": 1793135591290
     },
     {
       "uid": "WSR-PERM-002~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-e5096e11.png"]
+          "value": [
+            "coin-wallet-ios-6.33.0-4f996637.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "When you lock the wallet, it disconnects from the dApp."
+          "value": "Every request requires unlocking before processing and no information is leaked while locked"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073324588
+      "lastUpdated": 1793135334963
     },
     {
       "uid": "WSR-THRE-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-9883a291.png", "coin-wallet-ios-6.19.0-8e44105e.jpg"]
+          "value": [
+            "coin-wallet-ios-6.33.0-1f8407dd.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet does not offer a DApp preview menu to show users the DApp URL. Once the user scans the QR code and press connect, the wallet connects the DApp without further permission requests."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073341961
+      "lastUpdated": 1793130277168
     },
     {
-      "uid": "WSR-THRE-002.v1",
+      "uid": "WSR-THRE-002.v2",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-157b3d6d.jpg"]
+          "value": [
+            "coin-wallet-ios-6.33.0-b03cadb4.png",
+            "coin-wallet-ios-6.33.0-5c813793.png",
+            "coin-wallet-ios-6.33.0-5157e92b.png",
+            "coin-wallet-ios-6.33.0-cf36ed68.png",
+            "coin-wallet-ios-6.33.0-18737aeb.png",
+            "coin-wallet-ios-6.33.0-a221c483.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not alert users about interactions with known phishing or scam addresses."
+          "value": "The wallet allows confirmation without any warning for the displayed recipient addresses, including 0x592340957eBC9e4Afb0E9Af221d06fDDDF789de9 and 0x8730aeb8FE951cfa6e17f82341ECD95C921FDa54."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073368191
-    },
-    {
-      "uid": "WSR-PHYS-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-509f9c2b.jpg", "coin-wallet-ios-6.19.0-3fd58ae4.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet has biometrics and rate limits (3) attempts and closes the account so you have to \"Open existing wallet\" again although it allows weak pins like 1111."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073390977
+      "lastUpdated": 1793133115535
     },
     {
       "uid": "WSR-PERM-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-45c5d628.jpg"]
+          "value": [
+            "coin-wallet-ios-6.33.0-ef7eea66.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet doesn't warn users of domain or scheme mismatches when signing an EIP-4361 message."
+          "value": "The wallet allows confirmation of the SIWE request for opensea.io without a warning that its domain differs from the requesting dApp's origin."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073439199
+      "lastUpdated": 1793132009908
     },
     {
       "uid": "WSR-THRE-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-aa512cc1.jpg", "coin-wallet-ios-6.19.0-33ac51d3.png"]
+          "value": [
+            "coin-wallet-ios-6.33.0-a00d32b2.png",
+            "coin-wallet-ios-6.33.0-5e7a944f.png",
+            "coin-wallet-ios-6.33.0-caec5b5c.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not offer a DApp preview menu to show users the DApp URL. Once the user scans the QR code and press connect, the wallet connects to known phishing dApps like https://arbitrum-token-bridge-cqjggprvn-offchain-labs.vercel.app/"
+          "value": "The wallet does not alert users about interactions with known phishing or scam addresses."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073456176
+      "lastUpdated": 1795809716503
     },
     {
       "uid": "WSR-VERI-002.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "50%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-142601e4.jpg", "coin-wallet-ios-6.19.0-f1e4cbd5.jpg"]
+          "value": [
+            "coin-wallet-ios-6.33.0-cd10893b.png",
+            "coin-wallet-ios-6.33.0-74332823.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet includes clickable links in the transaction history but does not provide them in transaction previews."
+          "value": "The wallet provides a “View in Block Explorer” link in transaction history details but not on the transaction confirmation preview."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073474354
+      "lastUpdated": 1793133299578
     },
     {
       "uid": "WSR-VERI-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-6c4bf3da.jpg", "coin-wallet-ios-6.19.0-6f026c9c.png"]
+          "value": [
+            "coin-wallet-ios-6.33.0-68a7e05c.png",
+            "coin-wallet-ios-6.33.0-606c9714.png",
+            "coin-wallet-ios-6.33.0-e7b2e7a8.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It fails to show the incomes and all the outcomes of the transaction."
+          "value": "The wallet does not simulate the liquidity provision or swap effects before signing; it displays only 0.01 POL, the network fee, and a recipient address."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073487949
+      "lastUpdated": 1793135761152
     },
     {
       "uid": "WSR-VERI-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-983c84a8.jpg", "coin-wallet-ios-6.19.0-f3fc64c3.jpg"]
+          "value": [
+            "coin-wallet-ios-6.33.0-94216eda.png",
+            "coin-wallet-ios-6.33.0-c216a0b4.png",
+            "coin-wallet-ios-6.33.0-299fe961.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It displays plain data within the EIP-712 object."
+          "value": "The wallet displays ERC-20 Permit and OpenSea Seaport EIP-712 signature requests as raw JSON rather than structured, human-readable signing details."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073507358
+      "lastUpdated": 1793134028539
     },
     {
       "uid": "WSR-THRE-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-d08d2e14.jpg"]
+          "value": [
+            "coin-wallet-ios-6.33.0-b2642d55.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet connects directly without approval and does not inform the user within the connection dialog about the permissions being granted when connecting to a DApp."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073528397
+      "lastUpdated": 1793131938027
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coin-wallet-ios-6.33.0-4e3394f3.png",
+            "coin-wallet-ios-6.33.0-30a4d82a.png",
+            "coin-wallet-ios-6.33.0-e82729cb.png",
+            "coin-wallet-ios-6.33.0-151d1dee.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet supports Face ID, allows easy PIN, and resets the account after three incorrect PIN attempts."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1793118431803
     },
     {
       "uid": "WSR-THRE-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-7879d0da.jpg"]
+          "value": [
+            "coin-wallet-ios-6.33.0-ff28fbf6.png",
+            "coin-wallet-ios-6.33.0-ce88c862.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn users when they interact with an unknown or untrusted address."
+          "value": "The wallet displays no warning or indicator for recipient 0x8730aeb8FE951cfa6e17f82341ECD95C921FDa54. The wallet detects no funds, so a manual transaction can't be started and no screenshot could be captured."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763393432462
+      "lastUpdated": 1795720128259
     },
     {
       "uid": "WSR-THRE-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-afa7caa8.jpg"]
+          "value": [
+            "coin-wallet-ios-6.33.0-ad4c271d.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet does not offer a DApp preview menu to show users the DApp URL."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073560213
-    },
-    {
-      "uid": "WSR-PERM-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-7ab47209.jpg", "coin-wallet-ios-6.19.0-a5d06c1f.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet refuses to sign EIP-712 messages when the chain ID doesn't match the currently active chain."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073581155
+      "lastUpdated": 1793130170015
     },
     {
       "uid": "WSR-PERM-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-5ce66d30.jpg"]
+          "value": [
+            "coin-wallet-ios-6.33.0-326c5d39.png",
+            "coin-wallet-ios-6.33.0-c6418df7.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet lets you connect to a single dApp and offers effective access revocation."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073597074
+      "lastUpdated": 1795719888437
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coin-wallet-ios-6.33.0-e679aac3.png",
+            "coin-wallet-ios-6.33.0-ec2bfca8.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet signed the EIP-712 message for chain ID 122312 while the wallet chain ID was 137, without a chainId-mismatch warning."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1793133519765
     },
     {
       "uid": "WSR-VERI-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-43af40d1.png", "coin-wallet-ios-6.19.0-d662aba1.jpg"]
+          "value": [
+            "coin-wallet-ios-6.33.0-8f8e4d18.png",
+            "coin-wallet-ios-6.33.0-a6973e96.png",
+            "coin-wallet-ios-6.33.0-83cd9d80.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The app doesn't show who's receiving token approval or how many tokens are approved, just the contract address."
+          "value": "The wallet labels the USDC.e and WSR Test Token approval requests only as \"Confirm transaction\" and omits the approval action, token details, spender, and approved amount."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073612009
+      "lastUpdated": 1793135712244
     },
     {
       "uid": "WSR-PERM-009.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-20112f1c.png"]
+          "value": [
+            "coin-wallet-ios-6.33.0-34f866c6.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet switches chains without requesting user confirmation."
+          "value": "The wallet blocks switching to non-approved networks."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763137285681
+      "lastUpdated": 1793134517947
     },
     {
       "uid": "WSR-VERI-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "coin-wallet-ios-6.19.0-f15d6568.jpg",
-            "coin-wallet-ios-6.19.0-15ed047a.jpg",
-            "coin-wallet-ios-6.19.0-e894d3ef.jpg"
+            "coin-wallet-ios-6.33.0-179f2509.png",
+            "coin-wallet-ios-6.33.0-a29de032.png",
+            "coin-wallet-ios-6.33.0-eff51c52.png",
+            "coin-wallet-ios-6.33.0-646beab7.png",
+            "coin-wallet-ios-6.33.0-02f04b46.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet displays the verifying contract in the EIP-712 object and does not truncate information when a large input is provided during a personal sign."
+          "value": "The wallet displays the complete large personal_sign and EIP-712 payloads in scrollable signature dialogs without truncation, including each displayed EIP712Domain verifyingContract."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073653290
+      "lastUpdated": 1795720203957
     },
     {
       "uid": "WSR-PERM-007~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-357fa2c7.png"]
+          "value": [
+            "coin-wallet-ios-6.33.0-678b7f45.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Implements Wallet Connect and requires user confirmation before processing each DApp request"
+          "value": "Each request requires confirmation"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073671724
+      "lastUpdated": 1793135461022
     },
     {
       "uid": "WSR-PERM-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-8cb094a1.jpg"]
+          "value": [
+            "coin-wallet-ios-6.33.0-3e9d2d32.png",
+            "coin-wallet-ios-6.33.0-22575c9a.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet lacks the functionality to display token approvals."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073689098
+      "lastUpdated": 1793130047786
     },
     {
       "uid": "WSR-THRE-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-07dc83fe.jpg"]
+          "value": [
+            "coin-wallet-ios-6.33.0-25cfa710.png",
+            "coin-wallet-ios-6.33.0-f3d5533a.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not support listing or displaying NFTs, as it lacks this functionality."
+          "value": "The wallet does not support listing or displaying NFTs, as it lacks this functionality. Spam tokens are hidden by default."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073706949
+      "lastUpdated": 1795720286377
     },
     {
       "uid": "WSR-PHYS-006~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-572d3a11.jpg"]
+          "value": [
+            "coin-wallet-ios-6.33.0-07fc678c.png",
+            "coin-wallet-ios-6.33.0-c79e0d07.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet lacks an automatic locking system, remaining unlocked by default. No lock occurs after exiting, remaining locked for over 1 minute, or when the device gets locked."
+          "value": "The wallet does not auto-lock in any of these cases. The wallet does not expose an auto-lock timeout setting in its Security or PIN & Face ID settings."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073723611
+      "lastUpdated": 1795720228354
     },
     {
       "uid": "WSR-VERI-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "coin-wallet-ios-6.19.0-f6ea9397.jpg",
-            "coin-wallet-ios-6.19.0-3c7802c3.jpg",
-            "coin-wallet-ios-6.19.0-2d4e2095.jpg"
+            "coin-wallet-ios-6.33.0-55b2420c.png",
+            "coin-wallet-ios-6.33.0-719e1e36.png",
+            "coin-wallet-ios-6.33.0-6f956fae.png",
+            "coin-wallet-ios-6.33.0-776e61c0.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The sign button is available from the start but requires the user to scroll through a large message before being able to sign the request."
+          "value": "The wallet enables the Confirm button for an eth_signTypedData request after the full message has been scrolled to the end."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073739470
+      "lastUpdated": 1795721756021
     },
     {
       "uid": "WSR-PHYS-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-ce7fd3a2.jpg"]
+          "value": [
+            "coin-wallet-ios-6.33.0-189854d4.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet lacks a manual lock feature. Instead, it just offers a \"Log Out\" button which deletes the account from the wallet."
+          "value": "The wallet has no manual lock control."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073757730
+      "lastUpdated": 1793118521713
     },
     {
       "uid": "WSR-PERM-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-92a77929.jpg", "coin-wallet-ios-6.19.0-b76c8d31.png"]
+          "value": [
+            "coin-wallet-ios-6.33.0-28e58ccf.png",
+            "coin-wallet-ios-6.33.0-c8e8fede.png",
+            "coin-wallet-ios-6.33.0-2c478319.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The 'eth_sign' method is \"enabled\" by default but the wallet used personal_sign, converted to bytes."
+          "value": "The wallet redirects eth_sign requests to personal_sign and returns a personal_sign-format signature instead of performing raw signing."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073777950
+      "lastUpdated": 1793134093661
     },
     {
       "uid": "WSR-PHYS-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-ea3b0025.jpg"]
+          "value": [
+            "coin-wallet-ios-6.33.0-fd32a46c.png",
+            "coin-wallet-ios-6.33.0-76c38769.png",
+            "coin-wallet-ios-6.33.0-93c9aeac.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "After clicking the 'Export private key' button, the wallet requires a password to display the mnemonics or private keys. It doesn't support mnemonics back up."
+          "value": "Does not have seed phrase backup functionality."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073793142
+      "lastUpdated": 1793129857170
     },
     {
       "uid": "WSR-PHYS-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["coin-wallet-ios-6.19.0-4b208d56.jpg"]
+          "value": [
+            "coin-wallet-ios-6.33.0-ad12456f.png",
+            "coin-wallet-ios-6.33.0-60e9d5ad.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It subtly tells you it's risky to share your secret words or private keys with others. This alert appears before the mnemonic viewing process."
+          "value": "Does not have seed phrase backup functionality."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073810696
+      "lastUpdated": 1793129894921
     }
   ]
 }
