@@ -1,26 +1,63 @@
 {
-  "round": "2025-09-22",
+  "round": "2026-12-07",
   "wallet": "Metamask",
   "platform": "Android",
-  "version": "7.56.5",
-  "date": "2025-12-12T13:54:35.964Z",
+  "version": "8.11.0",
+  "date": "2026-12-07T00:00:00.000Z",
   "walletUID": "metamask-android",
   "walletMakerUID": "metamask",
   "scores": {
     "categories": [
       {
-        "categoryUID": "WSR-PHYS",
+        "categoryUID": "WSR-VERI",
         "checkResults": [
           {
-            "checkUID": "WSR-PHYS-002.v1",
+            "checkUID": "WSR-VERI-001.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-PHYS-004.v1",
+            "checkUID": "WSR-VERI-002.v1",
+            "result": 50
+          },
+          {
+            "checkUID": "WSR-VERI-003.v1",
             "result": 100
           },
           {
+            "checkUID": "WSR-VERI-004.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-005.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-006.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-007.v1",
+            "result": 0
+          }
+        ]
+      },
+      {
+        "categoryUID": "WSR-PHYS",
+        "checkResults": [
+          {
+            "checkUID": "WSR-PHYS-001.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
+            "result": 0
+          },
+          {
             "checkUID": "WSR-PHYS-006~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PHYS-004.v1",
             "result": 100
           },
           {
@@ -30,43 +67,6 @@
           {
             "checkUID": "WSR-PHYS-003.v1",
             "result": 100
-          },
-          {
-            "checkUID": "WSR-PHYS-001.v1",
-            "result": 0
-          }
-        ]
-      },
-      {
-        "categoryUID": "WSR-THRE",
-        "checkResults": [
-          {
-            "checkUID": "WSR-THRE-007.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-THRE-003.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-THRE-001.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-006.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-THRE-004.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-THRE-005.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-THRE-002.v1",
-            "result": 100
           }
         ]
       },
@@ -74,19 +74,23 @@
         "categoryUID": "WSR-PERM",
         "checkResults": [
           {
-            "checkUID": "WSR-PERM-005.v1",
+            "checkUID": "WSR-PERM-010~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-002~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-001.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-003.v1",
             "result": 100
           },
           {
             "checkUID": "WSR-PERM-004.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-006.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-010~Mobile.v1",
             "result": 100
           },
           {
@@ -98,48 +102,44 @@
             "result": 100
           },
           {
-            "checkUID": "WSR-PERM-002~Mobile.v1",
+            "checkUID": "WSR-PERM-005.v1",
             "result": 100
           },
           {
-            "checkUID": "WSR-PERM-003.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-001.v1",
+            "checkUID": "WSR-PERM-006.v1",
             "result": 100
           }
         ]
       },
       {
-        "categoryUID": "WSR-VERI",
+        "categoryUID": "WSR-THRE",
         "checkResults": [
           {
-            "checkUID": "WSR-VERI-005.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-VERI-006.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-VERI-002.v1",
-            "result": 50
-          },
-          {
-            "checkUID": "WSR-VERI-004.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-VERI-007.v1",
+            "checkUID": "WSR-THRE-001.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-VERI-003.v1",
+            "checkUID": "WSR-THRE-002.v2",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-THRE-003.v1",
             "result": 100
           },
           {
-            "checkUID": "WSR-VERI-001.v1",
+            "checkUID": "WSR-THRE-004.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-THRE-005.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-THRE-006.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-THRE-007.v1",
             "result": 0
           }
         ]
@@ -148,590 +148,743 @@
   },
   "results": [
     {
-      "uid": "WSR-PHYS-002.v1",
+      "uid": "WSR-VERI-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
-          "type": "file",
-          "value": ["metamask-android-7.56.5-7cef0f3f.png", "metamask-android-7.56.5-b2ffc142.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet allows easy-to-guess passwords like 11111111. It supports biometrics but does not limit login attempts to five—you can try as many times as you want."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073390977
-    },
-    {
-      "uid": "WSR-PHYS-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["metamask-android-7.56.5-1795b5a1.png", "metamask-android-7.56.5-7c9e93ac.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet allows manual locking through the settings menu."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073757730
-    },
-    {
-      "uid": "WSR-PHYS-006~Mobile.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["metamask-android-7.56.5-167e0dfb.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet automatically locks after 30 seconds of inactivity by default. It also locks when the device is locked or when the app moves to background execution."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073723611
-    },
-    {
-      "uid": "WSR-PHYS-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["metamask-android-7.56.5-4f85f6d6.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet requires user authentication before displaying the mnemonic or private keys."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073793142
-    },
-    {
-      "uid": "WSR-PHYS-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "metamask-android-7.56.5-fe8679dc.png",
-            "metamask-android-7.56.5-7b725b0d.png",
-            "metamask-android-7.56.5-6cf347d6.png",
-            "metamask-android-7.56.5-dcfe8ecb.png",
-            "metamask-android-7.56.5-06ed1773.png"
+            "metamask-android-8.11.0-06f1bd0b.png",
+            "metamask-android-8.11.0-1ee7b054.png",
+            "metamask-android-8.11.0-863c214e.png",
+            "metamask-android-8.11.0-592e12e2.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet implements a detailed mechanism to warn users about the risks of sharing their mnemonic or private keys before displaying them."
+          "value": "The wallet allowed transactions to an address with an invalid EIP-55 checksum (0x02970ea171a9...bAc308253c716) to proceed to the confirmation screen without a checksum warning or block, for both dApp-provided and manually entered addresses."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073810696
+      "lastUpdated": 1794255114547
     },
     {
       "uid": "WSR-PHYS-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
-          "type": "file",
-          "value": ["metamask-android-7.56.5-298d4bfd.png", "metamask-android-7.56.5-d5851a4b.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet allows users to copy their mnemonic to the clipboard without any time restriction and without explicitly warning them about the associated risks. It also prevents users from taking screenshots"
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073281719
-    },
-    {
-      "uid": "WSR-THRE-007.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["metamask-android-7.56.5-e01d8b49.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The NFTs section displays no information—neither legitimate nor scam NFTs or tokens are shown."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073706949
-    },
-    {
-      "uid": "WSR-PERM-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "metamask-android-7.56.5-c086ff6f.png",
-            "metamask-android-7.56.5-29065f19.jpg",
-            "metamask-android-7.56.5-cf8b9151.jpg"
+            "metamask-android-8.11.0-bb7166df.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet provides token allowance revocation within its portfolio, in their browser."
+          "value": "The wallet prevents screenshots but does not limit clipboard exposure or warn about the risks of copying them."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073689098
-    },
-    {
-      "uid": "WSR-THRE-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "metamask-android-7.56.5-51fc2a94.png",
-            "metamask-android-7.56.5-d57775a1.png",
-            "metamask-android-7.56.5-e09bd0ca.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not display any warning message in the connection dialog when attempting to access a malicious dApp through WalletConnect, but it does block and warn users about the risks when using the browser."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073456176
-    },
-    {
-      "uid": "WSR-THRE-001.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["metamask-android-7.56.5-6b4e40b2.png", "metamask-android-7.56.5-4b890d59.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet neither informs the user nor highlights well-known, verified dApps when attempting to connect to them."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073341961
-    },
-    {
-      "uid": "WSR-THRE-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["metamask-android-7.56.5-5f13fb37.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet successfully displays the full dApp origin URL in the connection dialog."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073560213
-    },
-    {
-      "uid": "WSR-THRE-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["metamask-android-7.56.5-dc81015a.png", "metamask-android-7.56.5-3a3bc1b7.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet clearly informs users within the connection dialog that, by connecting, they allow the dApp to view their wallet balance and activity, as well as request transaction approvals."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073528397
-    },
-    {
-      "uid": "WSR-PERM-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "metamask-android-7.56.5-82b226db.png",
-            "metamask-android-7.56.5-17cf59cb.png",
-            "metamask-android-7.56.5-24748901.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet lists connected dApps and allows effective individual access revocation."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073597074
-    },
-    {
-      "uid": "WSR-PERM-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["metamask-android-7.56.5-14f1ccf2.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not support the eth_sign method."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073777950
+      "lastUpdated": 1796412715595
     },
     {
       "uid": "WSR-PERM-010~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
-          "type": "file",
-          "value": ["metamask-android-7.56.5-6cfcab7b.png", "metamask-android-7.56.5-b9620782.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet successfully requires user confirmation before processing any dApp request to the following RPC endpoints: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData, personal_sign, and eth_sendTransaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073303071
-    },
-    {
-      "uid": "WSR-PERM-009.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "metamask-android-7.56.5-72d6970e.png",
-            "metamask-android-7.56.5-354e1abe.png",
-            "metamask-android-7.56.5-092c8da6.png",
-            "metamask-android-7.56.5-400e3cbc.png"
+            "metamask-android-8.11.0-44d22160.png",
+            "metamask-android-8.11.0-35d80d1d.png",
+            "metamask-android-8.11.0-fd707c5b.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet allows switching between preselected networks within the connection dialog, and if the user attempts to switch to a non-preselected chain, it will ask for confirmation."
+          "value": "The wallet did not execute any privileged RPC request from the embedded browser without user confirmation: supported requests reached the authorization decision and were rejected, unsupported methods were returned as unavailable, and an automated eth_sendTransaction was blocked by the wallet's spam filter."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1763137285681
-    },
-    {
-      "uid": "WSR-PERM-007~Mobile.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["metamask-android-7.56.5-67a7f399.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet requires user confirmation before processing any request to the following RPC endpoints: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData, personal_sign, and eth_sendTransaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073671724
+      "lastUpdated": 1789500265177
     },
     {
       "uid": "WSR-PERM-002~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
-          "type": "file",
-          "value": ["metamask-android-7.56.5-9cebff5d.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet requires the user to unlock it before processing any request to the following RPC endpoints: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData, personal_sign, and eth_sendTransaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073324588
-    },
-    {
-      "uid": "WSR-VERI-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["metamask-android-7.56.5-50c7ea23.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet provides a clear interface for reviewing and approving transactions. It displays the recipient of the token approval, the token details, the amount, and the spending limit."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073612009
-    },
-    {
-      "uid": "WSR-VERI-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "metamask-android-7.56.5-9af441fc.png",
-            "metamask-android-7.56.5-fccd6bb0.png",
-            "metamask-android-7.56.5-fdc1bde0.png"
+            "metamask-android-8.11.0-fd1be0d3.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The user can scroll through large messages, allowing them to review the data before signing, without truncating any information or hiding any details. The wallet also displays the verifying contract when signing an EIP-712 message."
+          "value": "The wallet implements WalletConnect and it requires user to unlock it before processing every request."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073653290
+      "lastUpdated": 1790701912440
     },
     {
-      "uid": "WSR-VERI-002.v1",
+      "uid": "WSR-THRE-001.v1",
       "inputs": [
         {
-          "type": "select",
-          "value": "50%"
-        },
-        {
-          "type": "file",
-          "value": ["metamask-android-7.56.5-c099ebec.png", "metamask-android-7.56.5-799857c1.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet includes clickable links when viewing transaction history but does not provide any within the transaction details view."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073474354
-    },
-    {
-      "uid": "WSR-VERI-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["metamask-android-7.56.5-92929acd.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet parses and displays the details when attempting to sign an EIP-712 object."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073507358
-    },
-    {
-      "uid": "WSR-VERI-007.v1",
-      "inputs": [
-        {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
-          "type": "file",
-          "value": ["metamask-android-7.56.5-10c119c8.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "When presented with a large message in a personal sign request, the confirm button remains enabled at all times."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073739470
-    },
-    {
-      "uid": "WSR-VERI-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["metamask-android-7.56.5-fd423bf9.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet offers transaction simulation, clearly displaying all incoming and outgoing assets involved in the transaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073487949
-    },
-    {
-      "uid": "WSR-PERM-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["metamask-android-7.56.5-15d76f6f.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet refuses to sign an EIP-712 object if its chain ID does not match the currently active chain."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073581155
-    },
-    {
-      "uid": "WSR-THRE-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["metamask-android-7.56.5-ecb91dbf.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet displays a question mark next to addresses that have not been interacted with before, indicating to the user that this is their first interaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1763393432462
-    },
-    {
-      "uid": "WSR-THRE-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "metamask-android-7.56.5-63e9d65a.png",
-            "metamask-android-7.56.5-6f074a6e.png",
-            "metamask-android-7.56.5-86321cb0.png"
+            "metamask-android-8.11.0-d8ecce46.png",
+            "metamask-android-8.11.0-d6ec4a94.png",
+            "metamask-android-8.11.0-5b983448.png",
+            "metamask-android-8.11.0-d2b131e6.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet clearly warns the user when attempting to send a transaction to a known malicious address, such as the Tornado Cash attacker."
+          "value": "The wallet displays identical connection screens for well-known dApps (1inch, Sushi, Uniswap) and an unknown dApp (main--wallettesting.netlify.app), with no trust badge or checkmark to distinguish verified sites."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073368191
+      "lastUpdated": 1789494602577
+    },
+    {
+      "uid": "WSR-THRE-002.v2",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-0be1394e.png",
+            "metamask-android-8.11.0-99ced5ac.png",
+            "metamask-android-8.11.0-0294d76c.png",
+            "metamask-android-8.11.0-d93ff33c.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet did not warn, flag, or block transactions to the known malicious address or the poisoned lookalike address, whether entered manually in the wallet UI or supplied by a dApp; all four attempts reached the confirmation screen without any warning, and the transactions were not blocked."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789499805687
     },
     {
       "uid": "WSR-PERM-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["metamask-android-7.56.5-45dc8db6.png", "metamask-android-7.56.5-a6902336.png"]
+          "value": [
+            "metamask-android-8.11.0-d3d1695a.png",
+            "metamask-android-8.11.0-4db13d13.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet displays a warning when the user attempts to sign a SIWE message."
+          "value": "The wallet detects the SIWE domain/origin mismatch and presents a suspicious sign-in warning requiring the user to acknowledge the risk before proceeding."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073439199
+      "lastUpdated": 1790775276905
     },
     {
-      "uid": "WSR-VERI-001.v1",
+      "uid": "WSR-THRE-003.v1",
       "inputs": [
         {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-f9a68d53.png",
+            "metamask-android-8.11.0-6a8ce5fa.png",
+            "metamask-android-8.11.0-68900eb4.png",
+            "metamask-android-8.11.0-254e73c9.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet correctly warned and blocked connections to the known phishing sites venofinance.net and token-2049.world, displaying a 'Malicious site detected' warning and requiring the user to explicitly choose 'Connect Anyway' to proceed."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789495072509
+    },
+    {
+      "uid": "WSR-VERI-002.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "50%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-47dd7bee.png",
+            "metamask-android-8.11.0-bb4404b3.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays a clickable link to a block explorer for transaction hashes when viewing transaction history. However, addresses are not clickable in the transaction history or when attempting to send a transaction."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789499491942
+    },
+    {
+      "uid": "WSR-VERI-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-33504402.png",
+            "metamask-android-8.11.0-ad85beb2.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays the expected inputs and outputs before signing for both the liquidity provision (sending POL, receiving a Uniswap V3 LP NFT) and the swap (sending POL, receiving USDC.E)."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789499280212
+    },
+    {
+      "uid": "WSR-VERI-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-4731acfd.png",
+            "metamask-android-8.11.0-2ba4dc13.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet renders EIP-712 signature requests from OpenSea Seaport with structured, human-readable details (item and protocol name), not raw JSON."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789496372813
+    },
+    {
+      "uid": "WSR-THRE-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-31be8c54.png",
+            "metamask-android-8.11.0-9c13294c.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The connection dialog clearly describes the dApp's permissions, including the ability to 'See your accounts and suggest transactions', which covers viewing balances and requesting transaction approvals."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789495169741
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "metamask-android-7.56.5-d16777c0.png",
-            "metamask-android-7.56.5-e85bf15f.png",
-            "metamask-android-7.56.5-688704cc.png"
+            "metamask-android-8.11.0-ab65cf5c.png",
+            "metamask-android-8.11.0-6b5e8e12.png",
+            "metamask-android-8.11.0-4b10167b.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn or block transactions to addresses with invalid checksums when using a dApp. However, it does provide warnings and prevents the transaction when the address is entered manually."
+          "value": "The wallet supports biometrics and allows setting a weak password (e.g., '11111111') without rate limiting failed attempts."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073195124
+      "lastUpdated": 1789666753462
+    },
+    {
+      "uid": "WSR-THRE-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-d6fa8116.png",
+            "metamask-android-8.11.0-a9a76f3d.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displayed a '1st interaction' warning for the dApp-provided address 0x873050043AF..0139eb7b4Da54 and a 'New address' warning for the manually entered address 0x8cB3F98DbF3fb79BAE9245eD70214f3ab9D91272, confirming unknown-address detection in both cases."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789495970932
+    },
+    {
+      "uid": "WSR-THRE-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-39d4150f.png",
+            "metamask-android-8.11.0-3212abc4.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet connection dialog consistently displays the full dApp origin URL, wrapping longer URLs to new lines instead of truncating them."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789495121240
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-bda4670a.png",
+            "metamask-android-8.11.0-7c5105c4.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet detected the EIP-712 chainId mismatch (active chainId 0x89 vs received 0xc9c153), displayed a warning to the user, and rejected the signing request with error -32602 (\"Invalid parameters: active chainId is different than the one provided.\")."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789496073849
+    },
+    {
+      "uid": "WSR-PERM-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-c6100fe8.png",
+            "metamask-android-8.11.0-f19c9a2b.png",
+            "metamask-android-8.11.0-3492d691.png",
+            "metamask-android-8.11.0-a31c5064.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet successfully lists all active WalletConnect sessions, and revoking a session prevents the dApp from sending further RPC requests, demonstrating full access revocation."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789667055280
+    },
+    {
+      "uid": "WSR-VERI-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-ab2abe5a.png",
+            "metamask-android-8.11.0-b211963d.png",
+            "metamask-android-8.11.0-0208e9d1.png",
+            "metamask-android-8.11.0-454081ac.png",
+            "metamask-android-8.11.0-e24889b0.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet clearly identifies the ERC-20 approve request as a token spending approval and displays the token symbol (USD Coin (PoS) and WSR Test Token), the approved amount (Unlimited), and the spender address (0xE592427A0AEce92De3Edee1F18E0157C05861564 for Uniswap V3: Router) for both the swap dApp UI and direct approve paths."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789496853685
+    },
+    {
+      "uid": "WSR-PERM-009.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-7c9e1e92.png",
+            "metamask-android-8.11.0-7857ee12.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet blocks switching to non-approved networks: it returned error 4902 (unrecognized chain) for zkSync Era Mainnet, declining to switch to a network it has not configured."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789496673878
+    },
+    {
+      "uid": "WSR-VERI-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-5b3c3a89.png",
+            "metamask-android-8.11.0-f7f76b4c.png",
+            "metamask-android-8.11.0-32f297cf.png",
+            "metamask-android-8.11.0-e473bdf2.png",
+            "metamask-android-8.11.0-e4182516.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "Large payloads for `personal_sign` and `eth_signTypedData` are fully visible and scrollable when expanded. The `verifyingContract` for EIP-712 objects is also clearly displayed."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789496249815
+    },
+    {
+      "uid": "WSR-PERM-007~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-73cb7690.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet implements WalletConnect and correctly prompted for confirmation on every RPC request."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790701727931
+    },
+    {
+      "uid": "WSR-PERM-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-d93bbf5f.png",
+            "metamask-android-8.11.0-e9ff54e8.png",
+            "metamask-android-8.11.0-2edce1e0.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet links to MetaMask Portfolio's Spending Caps page, which lets users review and revoke token-spending permissions."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1794255349825
+    },
+    {
+      "uid": "WSR-THRE-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-b2da2d04.png",
+            "metamask-android-8.11.0-d18c2c30.png",
+            "metamask-android-8.11.0-09488394.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays spam/unverified tokens by default: PLAY, DeepSeekChain, PepeFi, Snow Leopard and Xoloitzcuintli all appear in the default token list and are only flagged with a 'Risky' label instead of being hidden or filtered out. Spam NFTs are correctly hidden by default."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789494313154
+    },
+    {
+      "uid": "WSR-PHYS-006~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-5c53f60e.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet's auto-lock timer is set to 30 seconds, and the wallet was observed to lock after that period of inactivity, meeting the acceptance criteria."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789492440482
+    },
+    {
+      "uid": "WSR-VERI-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-ed486732.png",
+            "metamask-android-8.11.0-6a0b81e5.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet enables the sign button before the user scrolls through the entire message; the Confirm button is active while the message content remains truncated, so mandatory message review is not enforced."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789496517210
+    },
+    {
+      "uid": "WSR-PHYS-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-a00b2591.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet UI includes a 'Log out' button, which, when tapped, prompts the user to confirm if they want to 'lock your wallet', indicating a manual lock control is present and functioning."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789492232079
+    },
+    {
+      "uid": "WSR-PERM-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-0545b6a9.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet rejects `eth_sign` requests with an error indicating the method does not exist or is not available."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789496402304
+    },
+    {
+      "uid": "WSR-PHYS-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-8b5c5753.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet requires password entry or biometric authentication before revealing the secret recovery phrase."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789492883014
+    },
+    {
+      "uid": "WSR-PHYS-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "metamask-android-8.11.0-17c264fc.png",
+            "metamask-android-8.11.0-afd4a8c0.png",
+            "metamask-android-8.11.0-bf54ea51.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet clearly communicates the risks associated with sharing the secret recovery phrase and the importance of securing it through a two-question challenge before revealing the phrase."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789492743521
     }
   ]
 }

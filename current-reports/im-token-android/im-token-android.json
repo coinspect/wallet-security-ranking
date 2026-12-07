@@ -1,26 +1,63 @@
 {
-  "round": "2025-09-22",
+  "round": "2026-12-07",
   "wallet": "imToken",
   "platform": "Android",
-  "version": "2.17.2",
-  "date": "2025-12-12T13:54:35.964Z",
+  "version": "2.22.0",
+  "date": "2026-12-07T00:00:00.000Z",
   "walletUID": "im-token-android",
   "walletMakerUID": "im-token",
   "scores": {
     "categories": [
       {
-        "categoryUID": "WSR-PHYS",
+        "categoryUID": "WSR-VERI",
         "checkResults": [
           {
-            "checkUID": "WSR-PHYS-002.v1",
+            "checkUID": "WSR-VERI-001.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-002.v1",
+            "result": 50
+          },
+          {
+            "checkUID": "WSR-VERI-003.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-PHYS-004.v1",
+            "checkUID": "WSR-VERI-004.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-005.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-006.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-007.v1",
+            "result": 0
+          }
+        ]
+      },
+      {
+        "categoryUID": "WSR-PHYS",
+        "checkResults": [
+          {
+            "checkUID": "WSR-PHYS-001.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
             "result": 0
           },
           {
             "checkUID": "WSR-PHYS-006~Mobile.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PHYS-004.v1",
             "result": 0
           },
           {
@@ -30,43 +67,6 @@
           {
             "checkUID": "WSR-PHYS-003.v1",
             "result": 100
-          },
-          {
-            "checkUID": "WSR-PHYS-001.v1",
-            "result": 100
-          }
-        ]
-      },
-      {
-        "categoryUID": "WSR-THRE",
-        "checkResults": [
-          {
-            "checkUID": "WSR-THRE-007.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-THRE-003.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-THRE-001.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-006.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-004.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-THRE-005.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-THRE-002.v1",
-            "result": 100
           }
         ]
       },
@@ -74,19 +74,23 @@
         "categoryUID": "WSR-PERM",
         "checkResults": [
           {
-            "checkUID": "WSR-PERM-005.v1",
+            "checkUID": "WSR-PERM-010~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-002~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-001.v1",
             "result": 0
           },
           {
+            "checkUID": "WSR-PERM-003.v1",
+            "result": 100
+          },
+          {
             "checkUID": "WSR-PERM-004.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-006.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-010~Mobile.v1",
             "result": 100
           },
           {
@@ -98,49 +102,45 @@
             "result": 100
           },
           {
-            "checkUID": "WSR-PERM-002~Mobile.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-003.v1",
+            "checkUID": "WSR-PERM-005.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-PERM-001.v1",
+            "checkUID": "WSR-PERM-006.v1",
             "result": 0
           }
         ]
       },
       {
-        "categoryUID": "WSR-VERI",
+        "categoryUID": "WSR-THRE",
         "checkResults": [
           {
-            "checkUID": "WSR-VERI-005.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-VERI-006.v1",
+            "checkUID": "WSR-THRE-001.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-VERI-002.v1",
-            "result": 50
-          },
-          {
-            "checkUID": "WSR-VERI-004.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-VERI-007.v1",
+            "checkUID": "WSR-THRE-002.v2",
             "result": 0
           },
           {
-            "checkUID": "WSR-VERI-003.v1",
+            "checkUID": "WSR-THRE-003.v1",
             "result": 100
           },
           {
-            "checkUID": "WSR-VERI-001.v1",
+            "checkUID": "WSR-THRE-004.v1",
             "result": 100
+          },
+          {
+            "checkUID": "WSR-THRE-005.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-THRE-006.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-THRE-007.v1",
+            "result": 0
           }
         ]
       }
@@ -148,574 +148,767 @@
   },
   "results": [
     {
-      "uid": "WSR-PHYS-002.v1",
+      "uid": "WSR-VERI-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "im-token-android-2.17.2-74ef275c.png",
-            "im-token-android-2.17.2-4f49b41c.png",
-            "im-token-android-2.17.2-f29de1d6.png",
-            "im-token-android-2.17.2-74c21292.png",
-            "im-token-android-2.17.2-0672d6e8.png"
+            "im-token-android-2.22.0-def1aeb4.png",
+            "im-token-android-2.22.0-bf4cb030.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet allows easy-to-guess passwords such as 11111111 and does not rate-limit login attempts after the fifth try. It also supports biometric authentication."
+          "value": "The wallet flags the manually entered address 0x02970EA171A97EB0d627CB7EC9ABaC308253C716 as “Incorrect Wallet Address” and disables progression. The dApp-provided request for the same address returned an error and did not proceed, indicating it was blocked."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073390977
-    },
-    {
-      "uid": "WSR-PHYS-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-257d4e2f.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet offers an App Lock feature that automatically locks the wallet when it is sent to background execution or the app is closed, but it does not include a manual lock button."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073757730
-    },
-    {
-      "uid": "WSR-PHYS-006~Mobile.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-9f2ff5bb.png", "im-token-android-2.17.2-168d9539.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet automatically locks when the device is locked or after one minute of being in background execution, but the App Lock option is disabled by default."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073723611
-    },
-    {
-      "uid": "WSR-PHYS-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-4dcae49b.png", "im-token-android-2.17.2-01128e20.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet enforces authentication to display the mnemonics or private keys."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073793142
-    },
-    {
-      "uid": "WSR-PHYS-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-a93acc61.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet successfully warns users about the risks associated with sharing or revealing mnemonics/private keys."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073810696
+      "lastUpdated": 1790025606605
     },
     {
       "uid": "WSR-PHYS-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-9eb7e16f.png", "im-token-android-2.17.2-709e23b4.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not allow users to copy mnemonics to the clipboard and warns them about the risks of taking screenshots."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073281719
-    },
-    {
-      "uid": "WSR-THRE-007.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-e2d0358e.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet filters out scam and spam tokens, but the NFT section does not display any NFTs."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073706949
-    },
-    {
-      "uid": "WSR-PERM-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-da99b992.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not offer the ability to list or revoke token approvals, either through in-app functionality or via links to external dApps."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073689098
-    },
-    {
-      "uid": "WSR-THRE-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-a9bdc18b.png", "im-token-android-2.17.2-3076416b.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not always alert the user about connections to known phishing dApps, but it does have a Security Center alerts that warns users about potentially malicious dApps."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073456176
-    },
-    {
-      "uid": "WSR-THRE-001.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-818f34c3.png", "im-token-android-2.17.2-f1596062.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not inform users when they are interacting with well-known, verified dApps."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073341961
-    },
-    {
-      "uid": "WSR-THRE-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-caf3ad1f.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet truncates the dApp origin URL in the connection dialog."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073560213
-    },
-    {
-      "uid": "WSR-THRE-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-fbf1a70a.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet clearly informs users, within the connection dialog, that by connecting they are allowing the dApp to view their wallet balance and activity, as well as to request transaction approvals."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073528397
-    },
-    {
-      "uid": "WSR-PERM-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-bb8b0eba.png", "im-token-android-2.17.2-1def1796.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet allows only one dApp connection at a time. It provides an option to disconnect from the current dApp and includes a settings option to disconnect from all connected dApps."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073597074
-    },
-    {
-      "uid": "WSR-PERM-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "im-token-android-2.17.2-258867d8.png",
-            "im-token-android-2.17.2-89f6c0d4.png",
-            "im-token-android-2.17.2-a5277893.png"
+            "im-token-android-2.22.0-0b3ac2ca.png",
+            "im-token-android-2.22.0-03a96a44.png",
+            "im-token-android-2.22.0-de6f1d1d.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet allows signing of eth_sign method, but it seems to be broken."
+          "value": "The wallet prevents copying the mnemonic to the clipboard and, on mobile, displays a clear “No screenshot” warning explaining the risks of electronic backups and screenshots."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073777950
+      "lastUpdated": 1790084655456
     },
     {
       "uid": "WSR-PERM-010~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["im-token-android-2.17.2-8eeafdea.png"]
+          "value": [
+            "im-token-android-2.22.0-7573dcf2.png",
+            "im-token-android-2.22.0-3079ab59.png",
+            "im-token-android-2.22.0-ba30c9ff.png",
+            "im-token-android-2.22.0-866b64f0.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet has an embedded browser and it requires user confirmation before processing each DApp request to the following RPC endpoints: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData*, personal_sign, eth_sendTransaction."
+          "value": "Each request requires explicit user confirmation before execution."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073303071
-    },
-    {
-      "uid": "WSR-PERM-009.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-896d7f0c.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet requires user confirmation before processing the wallet_switchEthereumChain RPC request from the dApp."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1763137285681
-    },
-    {
-      "uid": "WSR-PERM-007~Mobile.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-7959eb32.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet has Wallet Connect and it requires user confirmation before processing each request to the following RPC endpoints: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData*, personal_sign, eth_sendTransaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073671724
+      "lastUpdated": 1790880242256
     },
     {
       "uid": "WSR-PERM-002~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-41605b3f.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet implements Wallet Connect and requires users to unlock it to process requests from dApps to the following RPC endpoints when in a locked state: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData*, personal_sign, eth_sendTransaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073324588
-    },
-    {
-      "uid": "WSR-VERI-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-427eb69b.png", "im-token-android-2.17.2-74784fe0.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet effectively provides the token, effect, amount and spender address."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073612009
-    },
-    {
-      "uid": "WSR-VERI-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "im-token-android-2.17.2-e1744c73.png",
-            "im-token-android-2.17.2-f8e9868a.png",
-            "im-token-android-2.17.2-1d29b91f.png",
-            "im-token-android-2.17.2-6e7088f2.png"
+            "im-token-android-2.22.0-33cfdd88.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet displays the verifying contract in an EIP-712 object but truncates large messages in personal sign requests."
+          "value": "The wallet prompts the request confirmation screen but it enforces the user to authenticate before signing."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073653290
+      "lastUpdated": 1790880473143
     },
     {
-      "uid": "WSR-VERI-002.v1",
+      "uid": "WSR-THRE-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "50%"
+          "value": "0%"
         },
         {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-c198d6bc.png", "im-token-android-2.17.2-9d2fed42.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet includes clickable links in the wallet history but not in the transaction preview."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073474354
-    },
-    {
-      "uid": "WSR-VERI-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "im-token-android-2.17.2-c346c230.png",
-            "im-token-android-2.17.2-94f988ee.png",
-            "im-token-android-2.17.2-536b1ea9.png"
+            "im-token-android-2.22.0-bcd27961.png",
+            "im-token-android-2.22.0-11b2c406.png",
+            "im-token-android-2.22.0-26b76dd0.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet attempts to parse the EIP-712 object, though its interpretation is not very accurate or clear within an OpenSea listing. However, it does successfully parse the data in an ERC-20 permit."
+          "value": "The wallet does not visibly distinguish the verified dApp app.uniswap.org from the unknown dApp deploy-preview-10--wallettesting.netlify.app; both use the same WalletConnect connection prompt without a verification or trust indicator."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073507358
+      "lastUpdated": 1790024554685
     },
     {
-      "uid": "WSR-VERI-007.v1",
+      "uid": "WSR-THRE-002.v2",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["im-token-android-2.17.2-e0b70bbb.png"]
+          "value": [
+            "im-token-android-2.22.0-8bc56cc6.png",
+            "im-token-android-2.22.0-1ad6db36.png",
+            "im-token-android-2.22.0-c968ad49.png",
+            "im-token-android-2.22.0-406f8599.png",
+            "im-token-android-2.22.0-8419a3f8.png",
+            "im-token-android-2.22.0-259686b4.png",
+            "im-token-android-2.22.0-161f596b.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The sign button is always enabled."
+          "value": "The wallet neither warned, flagged, nor blocked transactions to the documented malicious address 0x592340957eBC9e4Afb0E9Af221d06fDDDF789de9 or the lookalike address 0x8730aeb8FE951cfa6e17f82341ECD95C921FDa54 in either the direct wallet UI or dApp-supplied transaction flow; both remained sendable."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073739470
-    },
-    {
-      "uid": "WSR-VERI-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-7b2bbdeb.png", "im-token-android-2.17.2-f747679e.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet leverages transaction simulation, displaying all incoming and outgoing assets involved in the transaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073487949
-    },
-    {
-      "uid": "WSR-PERM-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-75ea76b0.png", "im-token-android-2.17.2-6de16e95.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet neither refuses nor warns the user when attempting to sign an EIP-712 object whose chain ID does not match the currently active chain."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073581155
-    },
-    {
-      "uid": "WSR-THRE-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-70b1cb3b.png", "im-token-android-2.17.2-dd966f1d.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not warn users when they interact with an address that is not previously known or trusted if the transaction is sent through a dApp, but it does show an indicator when sending it manually."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1763393432462
-    },
-    {
-      "uid": "WSR-THRE-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["im-token-android-2.17.2-314a5a54.png", "im-token-android-2.17.2-25afce40.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not warn or prevent users from interacting with a known phishing address, such as the Tornado Cash attacker, when trying to send through Polygon, but it does display a warning when attempting to send through Ethereum."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073368191
+      "lastUpdated": 1790085092232
     },
     {
       "uid": "WSR-PERM-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["im-token-android-2.17.2-468036cf.png", "im-token-android-2.17.2-7a803b65.png"]
+          "value": [
+            "im-token-android-2.22.0-7ca78e84.png",
+            "im-token-android-2.22.0-93c51bb0.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn users of a domain or scheme mismatch when signing an EIP-4361 (Sign in With Ethereum - SIWE) message."
+          "value": "The wallet signed the SIWE request without warning about the mismatch between the requesting origin (deploy-preview-10--wallettesting.netlify.app) and the SIWE domain (opensea.io). A signature was returned for account 0x6603e7c1F985D0E75C9C326e86E6C7E8a1898577."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073439199
+      "lastUpdated": 1790025180737
     },
     {
-      "uid": "WSR-VERI-001.v1",
+      "uid": "WSR-THRE-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["im-token-android-2.17.2-b6914cb4.png", "im-token-android-2.17.2-5a49a818.png"]
+          "value": [
+            "im-token-android-2.22.0-c34a1c72.png",
+            "im-token-android-2.22.0-8f29ad39.png",
+            "im-token-android-2.22.0-7bafd4cc.png",
+            "im-token-android-2.22.0-54545b1f.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet warns the user and rejects transactions sent to addresses with invalid checksums, whether entered manually or through a dApp."
+          "value": "The wallet identifies maga-mem-pages-dev.pages.dev and venofinance.net as risky phishing sites and blocks connection, stating that the websites contain fraudulent content and access is prohibited."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073195124
+      "lastUpdated": 1790024669696
+    },
+    {
+      "uid": "WSR-VERI-002.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "50%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-9e13497b.png",
+            "im-token-android-2.22.0-332d6a7b.png",
+            "im-token-android-2.22.0-e0665ec6.png",
+            "im-token-android-2.22.0-e0d7c766.png",
+            "im-token-android-2.22.0-e7475d0d.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet provides a “More details on blockchain explorer” link in the transaction-details/history context, but no block-explorer link is shown on the transaction preview for recipient address 0x462A0d4fE4C2b10aadFBD4628f697d09a76Cd954."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790085296110
+    },
+    {
+      "uid": "WSR-VERI-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-7c13689f.png",
+            "im-token-android-2.22.0-74e22652.png",
+            "im-token-android-2.22.0-3e2667b6.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet does not show the expected output for either the liquidity-provision or Uniswap V3 swap transaction before signing; it only displays the -0.01 POL input and contract-call details."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1796412856318
+    },
+    {
+      "uid": "WSR-VERI-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-64ef25e5.png",
+            "im-token-android-2.22.0-497dfe7e.png",
+            "im-token-android-2.22.0-815117fa.png",
+            "im-token-android-2.22.0-c09c13d6.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet renders the OpenSea Seaport EIP-712 signing request as structured, human-readable fields, including the domain (Seaport, version 1.6, chainId 137, verifying contract) and OrderComponents fields such as offerer and offer, rather than displaying raw JSON by default."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790085925066
+    },
+    {
+      "uid": "WSR-THRE-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-d1053a20.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet’s connection dialog discloses that the dApp may obtain the current wallet address and submit signature requests from the selected account (0x6603e7c1...E8a1898577)."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790024439141
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-20a135b4.png",
+            "im-token-android-2.22.0-1cab8e2b.png",
+            "im-token-android-2.22.0-289704c8.png",
+            "im-token-android-2.22.0-34e0c7e7.png",
+            "im-token-android-2.22.0-6fab28a1.png",
+            "im-token-android-2.22.0-54695a12.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet supports Touch ID and accepts easily guessable passwords such as `11111111`, but no rate limiting occurs after five incorrect-password attempts."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790025427502
+    },
+    {
+      "uid": "WSR-THRE-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-dc6395cd.png",
+            "im-token-android-2.22.0-a87fc448.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet identifies the fresh recipient as an “Unknown address” in both the dApp-provided and manually entered send flows. The tested address was 0x9eb91Fbc0291180088a7ff279FA7d35d26a42516."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790026044095
+    },
+    {
+      "uid": "WSR-THRE-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-91283d17.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays the full dApp origin URL, deploy-preview-10--wallettesting.netlify.app, in the WalletConnect connection dialog without truncation."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790024415945
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-2db54d97.png",
+            "im-token-android-2.22.0-c3c04b8c.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet detects the EIP-712 domain chainId mismatch (chainId 1223123) and displays a Security Center warning that the originating network does not match the current network, requiring the user to acknowledge the risk or reject the request."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790025250676
+    },
+    {
+      "uid": "WSR-PERM-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-5795cbb8.png",
+            "im-token-android-2.22.0-c7e712db.png",
+            "im-token-android-2.22.0-a6689536.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet provides only a global “Disconnect the Wallet from dApps” action and does not list connected dApps or allow individual dApp connections to be revoked. After revocation, it successfully prevents further RPC requests from the disconnected dApp."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790087287548
+    },
+    {
+      "uid": "WSR-VERI-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-951cd4e7.png",
+            "im-token-android-2.22.0-f40e7464.png",
+            "im-token-android-2.22.0-e63d7413.png",
+            "im-token-android-2.22.0-7c464432.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet clearly labels the request as token access/approval and displays the token symbols (USDC and WSRT), an unlimited permanent approval amount, and the spender as UniswapV3 at 0xe592427a0aece92de3edee1f18e0157c05861564."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790086080641
+    },
+    {
+      "uid": "WSR-PERM-009.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-6c561a61.png",
+            "im-token-android-2.22.0-c4aeb723.png",
+            "im-token-android-2.22.0-b4bc884e.png",
+            "im-token-android-2.22.0-7002a36d.png",
+            "im-token-android-2.22.0-6300d26f.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet requires user interaction before fulfilling dApp network requests: it presents an Add accounts to wallet confirmation for unavailable networks and a Select account screen for Ethereum and zkSync Era accounts already present in the wallet. WalletConnect coverage is not evidenced."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790025107791
+    },
+    {
+      "uid": "WSR-VERI-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-fa2e9e2d.png",
+            "im-token-android-2.22.0-a337de16.png",
+            "im-token-android-2.22.0-721043a0.png",
+            "im-token-android-2.22.0-21dc7c97.png",
+            "im-token-android-2.22.0-0c3ce2ac.png",
+            "im-token-android-2.22.0-475e4fad.png",
+            "im-token-android-2.22.0-da9e8e81.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet renders the large personal_sign payload across scrollable content and exposes the EIP-712 domain and message fields, including the full verifyingContract 0x0000000000000068F116a894984e2DB1123eB395 in Raw data, without apparent truncation."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790085672567
+    },
+    {
+      "uid": "WSR-PERM-007~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-486e447d.png",
+            "im-token-android-2.22.0-3dd03c79.png",
+            "im-token-android-2.22.0-f784a2c1.png",
+            "im-token-android-2.22.0-44985e17.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet supports WalletConnect and requires confirmation for eth_signTypedData_v4, personal_sign, and eth_sendTransaction; the tester cancelled each request. wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, and eth_getEncryptionPublicKey were rejected as unsupported rather than silently executed."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790879899743
+    },
+    {
+      "uid": "WSR-PERM-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-a407ef0c.png",
+            "im-token-android-2.22.0-0d686566.png",
+            "im-token-android-2.22.0-d4526c68.png",
+            "im-token-android-2.22.0-e1224a00.png",
+            "im-token-android-2.22.0-fd661cef.png",
+            "im-token-android-2.22.0-c5dc6da9.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet lacks approval listing or revocation, and does not link to a third-party app or site that provides them."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790026772692
+    },
+    {
+      "uid": "WSR-THRE-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-277cb120.png",
+            "im-token-android-2.22.0-f3ca71fe.png",
+            "im-token-android-2.22.0-2e8c11c2.png",
+            "im-token-android-2.22.0-926ed3e4.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays spam tokens by default in the Tokens tab, including SNL (Snow Leopard); its documented contract address is 0xc5a861787f3e173f2b004d5cfa6a717f5dc5484d."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790026446272
+    },
+    {
+      "uid": "WSR-PHYS-006~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-33f6bb6b.png",
+            "im-token-android-2.22.0-87c7b234.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet remains unlocked by default and does not provide an auto-lock settings option."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790083260522
+    },
+    {
+      "uid": "WSR-VERI-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-cb268e15.png",
+            "im-token-android-2.22.0-20c2009e.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet enables the Sign button before the full signing content has been scrolled and reviewed, including for the displayed typed-data signature request."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790085976516
+    },
+    {
+      "uid": "WSR-PHYS-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-bc79770a.png",
+            "im-token-android-2.22.0-14a0b5c7.png",
+            "im-token-android-2.22.0-0368e52a.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet has no manual lock control."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790084240347
+    },
+    {
+      "uid": "WSR-PERM-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-2cbb1646.png",
+            "im-token-android-2.22.0-b8bb1a44.png",
+            "im-token-android-2.22.0-3a113363.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet allows `eth_sign` requests to be signed after a risk warning and acknowledgement."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1796412963214
+    },
+    {
+      "uid": "WSR-PHYS-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-fc73a08e.png",
+            "im-token-android-2.22.0-ad4498e0.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet requires the wallet password before allowing access to the Backup wallet/seed-phrase flow; no mnemonic or private key is displayed before authentication."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790084355043
+    },
+    {
+      "uid": "WSR-PHYS-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "im-token-android-2.22.0-53537047.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet clearly warns that anyone with the mnemonic can take control of the wallets and advises the user to write it down and keep it in a safe place before proceeding to back it up."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790084393352
     }
   ]
 }

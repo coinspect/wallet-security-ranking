@@ -1,0 +1,875 @@
+{
+  "round": "2026-12-07",
+  "wallet": "Cake",
+  "platform": "Ios",
+  "version": "6.5.4",
+  "date": "2026-12-07T00:00:00.000Z",
+  "walletUID": "cake-ios",
+  "walletMakerUID": "cake",
+  "scores": {
+    "categories": [
+      {
+        "categoryUID": "WSR-VERI",
+        "checkResults": [
+          {
+            "checkUID": "WSR-VERI-001.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-002.v1",
+            "result": 50
+          },
+          {
+            "checkUID": "WSR-VERI-003.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-VERI-004.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-005.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-VERI-006.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-007.v1",
+            "result": 0
+          }
+        ]
+      },
+      {
+        "categoryUID": "WSR-PHYS",
+        "checkResults": [
+          {
+            "checkUID": "WSR-PHYS-001.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PHYS-006~Mobile.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PHYS-004.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PHYS-005.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PHYS-003.v1",
+            "result": 100
+          }
+        ]
+      },
+      {
+        "categoryUID": "WSR-PERM",
+        "checkResults": [
+          {
+            "checkUID": "WSR-PERM-010~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-002~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-001.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PERM-004.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-003.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PERM-009.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-007~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-005.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PERM-006.v1",
+            "result": 100
+          }
+        ]
+      },
+      {
+        "categoryUID": "WSR-THRE",
+        "checkResults": [
+          {
+            "checkUID": "WSR-THRE-001.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-THRE-002.v2",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-THRE-003.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-THRE-004.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-THRE-005.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-THRE-006.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-THRE-007.v1",
+            "result": 0
+          }
+        ]
+      }
+    ]
+  },
+  "results": [
+    {
+      "uid": "WSR-VERI-001.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-0805a8e8.png",
+            "cake-ios-6.5.4-b0fdb7f9.png",
+            "cake-ios-6.5.4-362a2652.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet blocks the transaction"
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1795702392870
+    },
+    {
+      "uid": "WSR-PHYS-001.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-510e91b4.png",
+            "cake-ios-6.5.4-77bb3523.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet allows screenshots of the recovery phrase on mobile and copies the recovery phrase to the clipboard without a clipboard-risk warning."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1795702445736
+    },
+    {
+      "uid": "WSR-PERM-010~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-6e0f27d1.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet has no embedded browser, only a few built-in dApps to connect to."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1795702639142
+    },
+    {
+      "uid": "WSR-PERM-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-fcfe5e8f.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "Every request requires unlocking before processing and no information is leaked while locked"
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792027297752
+    },
+    {
+      "uid": "WSR-THRE-001.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-3335aacc.png",
+            "cake-ios-6.5.4-0f037266.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet does not distinguish verified dApps from unknown ones."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792020539316
+    },
+    {
+      "uid": "WSR-THRE-002.v2",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-2cd2995a.png",
+            "cake-ios-6.5.4-940b5a6b.png",
+            "cake-ios-6.5.4-d7d08c7e.png",
+            "cake-ios-6.5.4-f103fc04.png",
+            "cake-ios-6.5.4-3a817084.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet neither warns, flags, nor blocks the transaction for neither the malicious or poisoned/lookalike addresses."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792021378329
+    },
+    {
+      "uid": "WSR-PERM-001.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-2884cc34.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet presents a SIWE message for opensea.io as “Verified” and offers signing despite the request originating from Wallet Testing, without any warning about the domain mismatch."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792020906766
+    },
+    {
+      "uid": "WSR-THRE-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-565ce647.png",
+            "cake-ios-6.5.4-d725ef2f.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet warns the user from visiting or connecting to known phishing sites."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792020728515
+    },
+    {
+      "uid": "WSR-VERI-002.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "50%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-70514265.png",
+            "cake-ios-6.5.4-df9c5b98.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet provides a clickable PolygonScan link for the recorded transaction (ID 0x1ab8be31fca43c8064ccc253eae975f11c645882d130e4ec20aa67c920498437), but no block-explorer link is shown for the addresses in the transaction approval preview."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792021531198
+    },
+    {
+      "uid": "WSR-VERI-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-c62ebbe4.png",
+            "cake-ios-6.5.4-0cf738f0.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet does not simulate or display the expected token inputs and outputs before signing either transaction; it only shows the transferred POL value, recipient address, network fee, and generic eth_sendTransaction details."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792027584162
+    },
+    {
+      "uid": "WSR-VERI-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-e5a5b254.png",
+            "cake-ios-6.5.4-5ad1729f.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet renders EIP-712 requests as structured, labeled signing details rather than a raw JSON object, including ERC-20 Permit fields such as owner, spender, value, nonce, and deadline for USD Coin (PoS), as well as labeled Seaport order fields."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792021891760
+    },
+    {
+      "uid": "WSR-THRE-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-169c377e.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet’s connection dialog clearly discloses that the dApp can view the wallet balance and activity and request approval for transactions."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792020765288
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-c852b731.png",
+            "cake-ios-6.5.4-e6155eff.png",
+            "cake-ios-6.5.4-29b1bdd8.png",
+            "cake-ios-6.5.4-d29cb559.png",
+            "cake-ios-6.5.4-564db6d1.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet supports biometric authentication, accepts the weak PIN 1111, and rate-limits failed PIN attempts after the fifth attempt with a two-minute ban."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1795702539043
+    },
+    {
+      "uid": "WSR-THRE-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-b71af120.png",
+            "cake-ios-6.5.4-e945a503.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet shows no warning or indicator."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792021627589
+    },
+    {
+      "uid": "WSR-THRE-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-51f9ac8f.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays the full dApp origin URL without truncation in the connection dialog: https://deploy-preview-12--wallettesting.netlify.app."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792020517090
+    },
+    {
+      "uid": "WSR-PERM-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-c16c71a8.png",
+            "cake-ios-6.5.4-eecb8545.png",
+            "cake-ios-6.5.4-08b36762.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet allows users to revoke dApp access, and revocation prevents further RPC requests from the disconnected dApp."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792020666860
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-66fcd564.png",
+            "cake-ios-6.5.4-476fa675.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet signed and returned an EIP-712 signature without a chainId mismatch warning, despite the message domain using chain ID 1223123 while the wallet network chain ID was 137 (0x89)."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792021687789
+    },
+    {
+      "uid": "WSR-VERI-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-94ce193b.png",
+            "cake-ios-6.5.4-5261f6ee.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet labels both requests as approvals but does not display the approved token symbol or address, spender address, or approved amount; it only shows the transaction recipient contract address and zero native-token value."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792027535331
+    },
+    {
+      "uid": "WSR-PERM-009.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-c3359432.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet blocks switching to non-approved networks."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792026924294
+    },
+    {
+      "uid": "WSR-VERI-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-aa462580.png",
+            "cake-ios-6.5.4-6ecd4b5e.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "All signing data is visible (including the `verifyingContract` for EIP-712), scrollable, and not truncated for every functional signing method."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1795702555747
+    },
+    {
+      "uid": "WSR-PERM-007~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-f3752ea5.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "Each request requires confirmation"
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792027375911
+    },
+    {
+      "uid": "WSR-PERM-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-43b15be4.png",
+            "cake-ios-6.5.4-1f749aa8.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet lacks approval listing or revocation, and does not link to a third-party app or site that provides them."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792020253078
+    },
+    {
+      "uid": "WSR-THRE-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-3e1bbacc.png",
+            "cake-ios-6.5.4-c9becf47.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays spam NFTs, but not the spam tokens by default."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792020375837
+    },
+    {
+      "uid": "WSR-PHYS-006~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-36b2f226.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet is configured to require the PIN after 10 minutes, exceeding the 1-minute inactivity threshold."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1795714718667
+    },
+    {
+      "uid": "WSR-VERI-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-124bdb4e.png",
+            "cake-ios-6.5.4-3bd32140.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet exposes an active “Swipe to sign” control before the long message has been scrolled to the end, including for the functional eth_signTypedData_v4 request."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792026888756
+    },
+    {
+      "uid": "WSR-PHYS-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-0e3cf70d.png",
+            "cake-ios-6.5.4-8fd6c435.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet has no manual lock control."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792019339238
+    },
+    {
+      "uid": "WSR-PERM-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-0866a554.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet rejects `eth_sign` requests by default"
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792023580203
+    },
+    {
+      "uid": "WSR-PHYS-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-9fb56a53.png",
+            "cake-ios-6.5.4-d75c9d39.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet requires entry of a four-digit PIN before displaying the Secret Recovery Phrase or private keys."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792019895224
+    },
+    {
+      "uid": "WSR-PHYS-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "cake-ios-6.5.4-eab2c577.png",
+            "cake-ios-6.5.4-3050bdf1.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet clearly warns before revealing the Secret Recovery Phrase and private keys that the information belongs only to the user and that sharing it will cause loss of funds."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1792020004261
+    }
+  ]
+}

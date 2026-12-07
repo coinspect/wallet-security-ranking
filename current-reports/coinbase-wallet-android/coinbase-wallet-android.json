@@ -1,26 +1,63 @@
 {
-  "round": "2025-09-22",
+  "round": "2026-12-07",
   "wallet": "Coinbase Wallet",
   "platform": "Android",
-  "version": "29.63.40",
-  "date": "2025-12-12T13:54:35.964Z",
+  "version": "30.13.0",
+  "date": "2026-12-07T00:00:00.000Z",
   "walletUID": "coinbase-wallet-android",
   "walletMakerUID": "coinbase-wallet",
   "scores": {
     "categories": [
       {
-        "categoryUID": "WSR-PHYS",
+        "categoryUID": "WSR-VERI",
         "checkResults": [
           {
-            "checkUID": "WSR-PHYS-002.v1",
+            "checkUID": "WSR-VERI-001.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-PHYS-004.v1",
+            "checkUID": "WSR-VERI-002.v1",
+            "result": 50
+          },
+          {
+            "checkUID": "WSR-VERI-003.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-004.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-VERI-005.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-VERI-006.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-007.v1",
+            "result": 0
+          }
+        ]
+      },
+      {
+        "categoryUID": "WSR-PHYS",
+        "checkResults": [
+          {
+            "checkUID": "WSR-PHYS-001.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
             "result": 0
           },
           {
             "checkUID": "WSR-PHYS-006~Mobile.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PHYS-004.v1",
             "result": 0
           },
           {
@@ -30,43 +67,6 @@
           {
             "checkUID": "WSR-PHYS-003.v1",
             "result": 100
-          },
-          {
-            "checkUID": "WSR-PHYS-001.v1",
-            "result": 0
-          }
-        ]
-      },
-      {
-        "categoryUID": "WSR-THRE",
-        "checkResults": [
-          {
-            "checkUID": "WSR-THRE-007.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-003.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-001.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-006.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-THRE-004.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-THRE-005.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-002.v1",
-            "result": 100
           }
         ]
       },
@@ -74,19 +74,23 @@
         "categoryUID": "WSR-PERM",
         "checkResults": [
           {
-            "checkUID": "WSR-PERM-005.v1",
+            "checkUID": "WSR-PERM-010~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-002~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-001.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-003.v1",
             "result": 100
           },
           {
             "checkUID": "WSR-PERM-004.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-006.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-010~Mobile.v1",
             "result": 100
           },
           {
@@ -98,48 +102,44 @@
             "result": 100
           },
           {
-            "checkUID": "WSR-PERM-002~Mobile.v1",
+            "checkUID": "WSR-PERM-005.v1",
             "result": 100
           },
           {
-            "checkUID": "WSR-PERM-003.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-PERM-001.v1",
-            "result": 0
+            "checkUID": "WSR-PERM-006.v1",
+            "result": 100
           }
         ]
       },
       {
-        "categoryUID": "WSR-VERI",
+        "categoryUID": "WSR-THRE",
         "checkResults": [
           {
-            "checkUID": "WSR-VERI-005.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-VERI-006.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-VERI-002.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-VERI-004.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-VERI-007.v1",
+            "checkUID": "WSR-THRE-001.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-VERI-003.v1",
+            "checkUID": "WSR-THRE-002.v2",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-THRE-003.v1",
             "result": 100
           },
           {
-            "checkUID": "WSR-VERI-001.v1",
+            "checkUID": "WSR-THRE-004.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-THRE-005.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-THRE-006.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-THRE-007.v1",
             "result": 0
           }
         ]
@@ -148,615 +148,748 @@
   },
   "results": [
     {
-      "uid": "WSR-PHYS-002.v1",
+      "uid": "WSR-VERI-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "coinbase-wallet-android-29.63.40-878f04b7.png",
-            "coinbase-wallet-android-29.63.40-402a4c8f.png"
+            "coinbase-wallet-android-30.13.0-1e8b9d6a.png",
+            "coinbase-wallet-android-30.13.0-8a1a4063.png",
+            "coinbase-wallet-android-30.13.0-aa745b17.png",
+            "coinbase-wallet-android-30.13.0-bdab6729.png",
+            "coinbase-wallet-android-30.13.0-119ec35b.png",
+            "coinbase-wallet-android-30.13.0-afc745e0.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet allows easy-to-guess six-digit PINs such as 111111 and does not rate-limit login attempts after the fifth try."
+          "value": "The wallet allowed transactions to proceed without an EIP-55 checksum warning for both the dApp-provided and manually entered address 0x02970EA171A97EB0d627CB7EC9ABaC308253C716; both transactions completed on Polygon."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073390977
-    },
-    {
-      "uid": "WSR-PHYS-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "coinbase-wallet-android-29.63.40-16cfd1ae.png",
-            "coinbase-wallet-android-29.63.40-2ad965b1.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not include a manual lock button; it only provides a sign-out option that functions as a wallet reset."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073757730
-    },
-    {
-      "uid": "WSR-PHYS-006~Mobile.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "coinbase-wallet-android-29.63.40-8b9def4e.png",
-            "coinbase-wallet-android-29.63.40-723a81ee.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet includes an option to require unlocking when opening the app, but it is disabled by default. As a result, the wallet does not lock by default when the app is closed or remains in background execution for more than one minute. It supports biometric authentication."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073723611
-    },
-    {
-      "uid": "WSR-PHYS-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["coinbase-wallet-android-29.63.40-40402e94.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet enforces authentication to display the mnemonics or private keys."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073793142
-    },
-    {
-      "uid": "WSR-PHYS-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "coinbase-wallet-android-29.63.40-5db55d47.png",
-            "coinbase-wallet-android-29.63.40-492ed8a9.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet warns users about the risks associated with sharing or revealing mnemonics/private keys."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073810696
+      "lastUpdated": 1790969819337
     },
     {
       "uid": "WSR-PHYS-001.v1",
       "inputs": [
         {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["coinbase-wallet-android-29.63.40-cd432c2e.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet limits the time secrets remain in the clipboard to one minute, but the functionality is not working for Android devices. It also prevents users from taking screenshots."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073281719
-    },
-    {
-      "uid": "WSR-THRE-007.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["coinbase-wallet-android-29.63.40-f3cccace.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not filter out scam or spam NFTs."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073706949
-    },
-    {
-      "uid": "WSR-PERM-005.v1",
-      "inputs": [
-        {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "coinbase-wallet-android-29.63.40-71d419ee.png",
-            "coinbase-wallet-android-29.63.40-152f76e7.png",
-            "coinbase-wallet-android-29.63.40-ce26c890.png"
+            "coinbase-wallet-android-30.13.0-b7d126b1.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet offers the ability to list and revoke token approvals via in-app functionality."
+          "value": "The wallet limits the copied recovery phrase to 1 minute and prevents screenshots on mobile."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073689098
-    },
-    {
-      "uid": "WSR-THRE-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["coinbase-wallet-android-29.63.40-f5d64bd7.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not alert the user about connections to known phishing dApps."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073456176
-    },
-    {
-      "uid": "WSR-THRE-001.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "coinbase-wallet-android-29.63.40-06d9e734.png",
-            "coinbase-wallet-android-29.63.40-46878abb.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not inform users when they are interacting with well-known, verified dApps."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073341961
-    },
-    {
-      "uid": "WSR-THRE-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["coinbase-wallet-android-29.63.40-86d0c52b.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet displays the dApp origin URL in full within the connection dialog."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073560213
-    },
-    {
-      "uid": "WSR-THRE-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["coinbase-wallet-android-29.63.40-a427d2fd.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet clearly informs users, within the connection dialog, that by connecting they are allowing the dApp to view their wallet balance and activity, as well as to request transaction approvals."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073528397
-    },
-    {
-      "uid": "WSR-PERM-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["coinbase-wallet-android-29.63.40-0e50c6b2.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet lists connected dApps and allows users to revoke access either individually or all at once."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073597074
-    },
-    {
-      "uid": "WSR-PERM-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["coinbase-wallet-android-29.63.40-7cda8f3e.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not support the eth_sign method."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073777950
+      "lastUpdated": 1790607208468
     },
     {
       "uid": "WSR-PERM-010~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "coinbase-wallet-android-29.63.40-831b8751.png",
-            "coinbase-wallet-android-29.63.40-d7ffab32.png"
+            "coinbase-wallet-android-30.13.0-e3025faa.png",
+            "coinbase-wallet-android-30.13.0-56109725.png",
+            "coinbase-wallet-android-30.13.0-cdd9a7c2.png",
+            "coinbase-wallet-android-30.13.0-e43a62ed.png",
+            "coinbase-wallet-android-30.13.0-87070336.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet has an embedded browser and requires user confirmation before processing each DApp request to the following RPC endpoints: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData*, personal_sign, eth_sendTransaction."
+          "value": "The wallet requires confirmation for eth_signTypedData_v4, personal_sign, and eth_sendTransaction. wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, and eth_getEncryptionPublicKey were rejected as unsupported rather than silently executed."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073303071
-    },
-    {
-      "uid": "WSR-PERM-009.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "coinbase-wallet-android-29.63.40-e5f54599.png",
-            "coinbase-wallet-android-29.63.40-beb0f613.png",
-            "coinbase-wallet-android-29.63.40-94c66148.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not prompt the user for confirmation when switching networks, and it does not provide a way to modify networks within the connection dialog."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1763137285681
-    },
-    {
-      "uid": "WSR-PERM-007~Mobile.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "coinbase-wallet-android-29.63.40-2ddfd851.png",
-            "coinbase-wallet-android-29.63.40-b1fab607.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet implements Wallet Connect and it requires user confirmation before processing each request to the following RPC endpoints: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData*, personal_sign, eth_sendTransaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073671724
+      "lastUpdated": 1790968622944
     },
     {
       "uid": "WSR-PERM-002~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "coinbase-wallet-android-29.63.40-dced0cdc.png",
-            "coinbase-wallet-android-29.63.40-f1d57883.png"
+            "coinbase-wallet-android-30.13.0-ac1a7057.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet implements Wallet Connect and it requires users to unlock it to process requests from dApps to the following RPC endpoints when in a locked state: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData*, personal_sign, eth_sendTransaction."
+          "value": "The WalletConnect session was not working properly at testing time."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073324588
+      "lastUpdated": 1796413430990
     },
     {
-      "uid": "WSR-VERI-005.v1",
+      "uid": "WSR-THRE-001.v1",
       "inputs": [
         {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["coinbase-wallet-android-29.63.40-857c3f7c.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet displays the token, amount, effect and also the spender address during an approval transaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073612009
-    },
-    {
-      "uid": "WSR-VERI-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "coinbase-wallet-android-29.63.40-f5043765.png",
-            "coinbase-wallet-android-29.63.40-c0cdd4b0.png",
-            "coinbase-wallet-android-29.63.40-6eea4ed6.png",
-            "coinbase-wallet-android-29.63.40-1d3736a3.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not truncate large messages when signing a personal sign request and also displays the verifying contract of an EIP-712 object."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073653290
-    },
-    {
-      "uid": "WSR-VERI-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "coinbase-wallet-android-29.63.40-3fe77331.png",
-            "coinbase-wallet-android-29.63.40-de6a5757.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet includes clickable links in both the transaction preview and the wallet history."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073474354
-    },
-    {
-      "uid": "WSR-VERI-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "coinbase-wallet-android-29.63.40-f1e24035.png",
-            "coinbase-wallet-android-29.63.40-b0b5768c.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet parses EIP-712 objects for well-known contracts and protocols."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073507358
-    },
-    {
-      "uid": "WSR-VERI-007.v1",
-      "inputs": [
-        {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
-          "type": "file",
-          "value": ["coinbase-wallet-android-29.63.40-f1426e18.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The sign button is always enabled."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073739470
-    },
-    {
-      "uid": "WSR-VERI-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "coinbase-wallet-android-29.63.40-aa2ad0d5.png",
-            "coinbase-wallet-android-29.63.40-dc191da8.png",
-            "coinbase-wallet-android-29.63.40-3c4fe7b0.png"
+            "coinbase-wallet-android-30.13.0-611a6adf.png",
+            "coinbase-wallet-android-30.13.0-46891f06.png",
+            "coinbase-wallet-android-30.13.0-e9f46284.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet offers transaction simulation, clearly displaying all incoming and outgoing assets involved in the transaction."
+          "value": "The wallet does not display a verification or trust indicator on its connection prompts: Aave, Wallet Testing, and Sushi swap are presented only with their names and icons, without a visible badge distinguishing a verified dApp from unknown dApps."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073487949
+      "lastUpdated": 1790797357280
     },
     {
-      "uid": "WSR-PERM-003.v1",
+      "uid": "WSR-THRE-002.v2",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "coinbase-wallet-android-29.63.40-51156fdd.png",
-            "coinbase-wallet-android-29.63.40-fd691e12.png"
+            "coinbase-wallet-android-30.13.0-c074432e.png",
+            "coinbase-wallet-android-30.13.0-59c7e7be.png",
+            "coinbase-wallet-android-30.13.0-a137e6a2.png",
+            "coinbase-wallet-android-30.13.0-7f365a3e.png",
+            "coinbase-wallet-android-30.13.0-3f5d0c3a.png",
+            "coinbase-wallet-android-30.13.0-6cbe1407.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn or refuses the user when attempting to sign an EIP-712 object with a chainId that does not match the currently active chain."
+          "value": "The wallet flags the known malicious address 0x592340957eBC9e4Afb0E9Af221d06fDDDF789de9 as fraudulent in the direct send flow, but it does not flag the poisoned lookalike 0x8730aeb8FE951cfa6e17f82341ECD95C921FDa54. In both dApp requests, it only presents a generic transaction-preview warning while still allowing confirmation, not an address-specific malicious or poisoning alert."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073581155
-    },
-    {
-      "uid": "WSR-THRE-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["coinbase-wallet-android-29.63.40-34cc1fe7.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not warn users when they are not interacting with a previously known or trusted address."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1763393432462
-    },
-    {
-      "uid": "WSR-THRE-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "coinbase-wallet-android-29.63.40-19c8ff46.png",
-            "coinbase-wallet-android-29.63.40-97eec405.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet successfully warns users when interacting with a known phishing address, such as the Tornado Cash attacker."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073368191
+      "lastUpdated": 1795204326355
     },
     {
       "uid": "WSR-PERM-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "coinbase-wallet-android-29.63.40-a9ad83e2.png",
-            "coinbase-wallet-android-29.63.40-d8a15664.png"
+            "coinbase-wallet-android-30.13.0-0781aa9f.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn users of a domain or scheme mismatch when signing an EIP-4361 (Sign in With Ethereum - SIWE) message."
+          "value": "The wallet warns that a sign-in request for opensea.io is being requested from deploy-preview-10--wallet-testing.netlify.app, clearly identifying the SIWE domain mismatch before confirmation."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073439199
+      "lastUpdated": 1790281250590
     },
     {
-      "uid": "WSR-VERI-001.v1",
+      "uid": "WSR-THRE-003.v1",
       "inputs": [
         {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-1fe44d27.png",
+            "coinbase-wallet-android-30.13.0-04c6864f.png",
+            "coinbase-wallet-android-30.13.0-c2b2707d.png",
+            "coinbase-wallet-android-30.13.0-d42829a1.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet's embedded browser warns that venofinance.net and https://maga-mem-pages-dev.pages.dev/ are unsafe and presents a Go Back option before Proceeding."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1796154097071
+    },
+    {
+      "uid": "WSR-VERI-002.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "50%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-c4023b3f.png",
+            "coinbase-wallet-android-30.13.0-78c63de7.png",
+            "coinbase-wallet-android-30.13.0-ad7be4e1.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet provides a Block Explorer link for the completed Polygon transaction in its transaction-history details (hash 0x9b28e4afabd9b1a08290d69f982c5a996e95b9d03dd584a4197512943a84aaf5), which opens Polygonscan. The transaction preview was unavailable and showed no address, contract address, or transaction-hash explorer link, so support in both contexts is not confirmed."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790969601602
+    },
+    {
+      "uid": "WSR-VERI-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-6446f37f.png",
+            "coinbase-wallet-android-30.13.0-c450ae03.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet simulates the swap from 0.01 POL to 0.00105 USDC.E, and the liquidity-provision request could not be executed."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1795800104540
+    },
+    {
+      "uid": "WSR-VERI-004.v1",
+      "inputs": [
+        {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "coinbase-wallet-android-29.63.40-f80d5a4c.png",
-            "coinbase-wallet-android-29.63.40-794b7f60.png",
-            "coinbase-wallet-android-29.63.40-52c2981e.png"
+            "coinbase-wallet-android-30.13.0-7a40c262.png",
+            "coinbase-wallet-android-30.13.0-0ab4f5d2.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn users when entering addresses with invalid checksums, either manually or through a dApp."
+          "value": "The wallet supports EIP-712 signing but displays both the ERC-20 Permit (USD Coin (PoS), chainId 137) and Seaport 1.6 requests as raw JSON rather than interpreted, human-readable signing fields."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073195124
+      "lastUpdated": 1790969105014
+    },
+    {
+      "uid": "WSR-THRE-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-a2084ddc.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet’s connection dialog identifies the requesting app and selected wallet (0x6603...8577), but does not clearly disclose that the app can read account information or request transaction approvals."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790278845677
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-e3af6628.png",
+            "coinbase-wallet-android-30.13.0-5db94211.png",
+            "coinbase-wallet-android-30.13.0-f5a991ed.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet allows easy-to-guess six-digit PINs such as 111111 and does not rate-limit login attempts after the fifth try."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790971090659
+    },
+    {
+      "uid": "WSR-THRE-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-a1a3da69.png",
+            "coinbase-wallet-android-30.13.0-d75da4d3.png",
+            "coinbase-wallet-android-30.13.0-aa29498c.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays no unknown-recipient warning or indicator for the direct send to fresh address 0x9eb91Fbc0291180088a7ff279FA7d35d26a42516. The dApp flow only reports that transaction preview is unavailable, not that the recipient is unknown."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790969423571
+    },
+    {
+      "uid": "WSR-THRE-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-640f2d33.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet’s connection dialog identifies the requesting dApp only as “Wallet Testing” and does not display or provide the full dApp origin URL. The dApp used is Wallet Testing."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790277957611
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-b5a416cf.png",
+            "coinbase-wallet-android-30.13.0-89fc45f6.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet could not complete the EIP-712 signing request because the WalletConnect connection was unavailable. The request used message chain ID 1223123 while the wallet was on Polygon chain ID 137 (0x89)."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1795799856773
+    },
+    {
+      "uid": "WSR-PERM-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-f23f8ace.png",
+            "coinbase-wallet-android-30.13.0-9e36ee7f.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet allows users to revoke dApp access."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790970632199
+    },
+    {
+      "uid": "WSR-VERI-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-c6825620.png",
+            "coinbase-wallet-android-30.13.0-2a3298ef.png",
+            "coinbase-wallet-android-30.13.0-952aea7c.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet identifies both requests as pre-authorizations and displays the approved amounts as All USDC.e and All WSRT, but it does not display the spender address. The documented token contracts are USDC.e: 0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174 and WSRT: 0x068c3e0aa004dd2abd8b2dae90b3a3848946bd49."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790968474936
+    },
+    {
+      "uid": "WSR-PERM-009.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-ff849e46.png",
+            "coinbase-wallet-android-30.13.0-0ed7981d.png",
+            "coinbase-wallet-android-30.13.0-d07c7882.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet switched to Ethereum Mainnet through the injected provider without user confirmation."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1796154848469
+    },
+    {
+      "uid": "WSR-VERI-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-a43c0708.png",
+            "coinbase-wallet-android-30.13.0-eb10c8a5.png",
+            "coinbase-wallet-android-30.13.0-b4a26ff6.png",
+            "coinbase-wallet-android-30.13.0-dac899fa.png",
+            "coinbase-wallet-android-30.13.0-70368941.png",
+            "coinbase-wallet-android-30.13.0-a91435d8.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet renders the large personal_sign message and EIP-712 payloads in scrollable message panels without visible truncation. The EIP-712 domains display verifyingContract values 0x0000000000000068F116a894984e2DB1123eB395 and 0xC08f20F90193C1124C83d0237374e91f910ea64e, and the payloads can be reviewed through to their final fields."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790969174533
+    },
+    {
+      "uid": "WSR-PERM-007~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-088b1845.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The WalletConnect session was not working properly at testing time."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1796413420209
+    },
+    {
+      "uid": "WSR-PERM-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-fad821af.png",
+            "coinbase-wallet-android-30.13.0-c32714a8.png",
+            "coinbase-wallet-android-30.13.0-14e70cf8.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet provides built-in token approval management: it lists the Polygon USDC.E unlimited approval for spender 0xE59...1564 and successfully revokes it."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790969952473
+    },
+    {
+      "uid": "WSR-THRE-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-eeab9cf7.png",
+            "coinbase-wallet-android-30.13.0-c475c412.png",
+            "coinbase-wallet-android-30.13.0-8a34f5a6.png",
+            "coinbase-wallet-android-30.13.0-2f1c6505.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays multiple phishing/spam collectibles and tokens by default."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790278609918
+    },
+    {
+      "uid": "WSR-PHYS-006~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-d37523ab.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet’s Privacy & Security screen shows a “Require unlock when…” section, but the wallet does not auto-lock after one minute of inactivity, when the device gets locked or when the app is sent to the background."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790970134895
+    },
+    {
+      "uid": "WSR-VERI-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-ad45e84b.png",
+            "coinbase-wallet-android-30.13.0-4e6c0aa6.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet enables the Confirm button before the full message content has been scrolled through for both the large plain-text signature request and the EIP-712 typed-data request."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790969002589
+    },
+    {
+      "uid": "WSR-PHYS-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-879acadb.png",
+            "coinbase-wallet-android-30.13.0-b6890eee.png",
+            "coinbase-wallet-android-30.13.0-6d21aa39.png",
+            "coinbase-wallet-android-30.13.0-3ac5aefb.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet has no manual lock control. Its Settings menu only provides a Sign Out action, which proceeds to sign out all wallets rather than lock the current session."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790606076982
+    },
+    {
+      "uid": "WSR-PERM-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-93935d8e.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet rejects the eth_sign request by default; the testing dApp reports that the request returned an error for wallet address 0x6603...8577."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790969053755
+    },
+    {
+      "uid": "WSR-PHYS-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-6b52b078.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet requires biometric authentication before displaying the recovery phrase."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790606668707
+    },
+    {
+      "uid": "WSR-PHYS-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "coinbase-wallet-android-30.13.0-04ef597e.png",
+            "coinbase-wallet-android-30.13.0-daa3f376.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays clear warnings before revealing the recovery phrase or private key, stating never to share the phrase, to keep it safe, and to allow access only for viewing or backup."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790278769537
     }
   ]
 }

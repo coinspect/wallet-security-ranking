@@ -1,26 +1,63 @@
 {
-  "round": "2025-09-22",
+  "round": "2026-12-07",
   "wallet": "Okto",
   "platform": "Android",
-  "version": "3.72.002",
-  "date": "2025-12-12T13:54:35.964Z",
+  "version": "3.79.001",
+  "date": "2026-12-07T00:00:00.000Z",
   "walletUID": "okto-android",
   "walletMakerUID": "okto",
   "scores": {
     "categories": [
       {
-        "categoryUID": "WSR-PHYS",
+        "categoryUID": "WSR-VERI",
         "checkResults": [
           {
-            "checkUID": "WSR-PHYS-002.v1",
+            "checkUID": "WSR-VERI-001.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-002.v1",
+            "result": 50
+          },
+          {
+            "checkUID": "WSR-VERI-003.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-PHYS-004.v1",
+            "checkUID": "WSR-VERI-004.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-VERI-005.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-VERI-006.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-VERI-007.v1",
+            "result": 0
+          }
+        ]
+      },
+      {
+        "categoryUID": "WSR-PHYS",
+        "checkResults": [
+          {
+            "checkUID": "WSR-PHYS-001.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
             "result": 0
           },
           {
             "checkUID": "WSR-PHYS-006~Mobile.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PHYS-004.v1",
             "result": 0
           },
           {
@@ -30,43 +67,6 @@
           {
             "checkUID": "WSR-PHYS-003.v1",
             "result": 100
-          },
-          {
-            "checkUID": "WSR-PHYS-001.v1",
-            "result": 0
-          }
-        ]
-      },
-      {
-        "categoryUID": "WSR-THRE",
-        "checkResults": [
-          {
-            "checkUID": "WSR-THRE-007.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-THRE-003.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-001.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-006.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-004.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-THRE-005.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-002.v1",
-            "result": 0
           }
         ]
       },
@@ -74,19 +74,23 @@
         "categoryUID": "WSR-PERM",
         "checkResults": [
           {
-            "checkUID": "WSR-PERM-005.v1",
+            "checkUID": "WSR-PERM-010~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-002~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-001.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PERM-003.v1",
             "result": 0
           },
           {
             "checkUID": "WSR-PERM-004.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-006.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-010~Mobile.v1",
             "result": 100
           },
           {
@@ -98,48 +102,44 @@
             "result": 100
           },
           {
-            "checkUID": "WSR-PERM-002~Mobile.v1",
+            "checkUID": "WSR-PERM-005.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PERM-006.v1",
             "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-003.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-PERM-001.v1",
-            "result": 0
           }
         ]
       },
       {
-        "categoryUID": "WSR-VERI",
+        "categoryUID": "WSR-THRE",
         "checkResults": [
           {
-            "checkUID": "WSR-VERI-005.v1",
+            "checkUID": "WSR-THRE-001.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-VERI-006.v1",
+            "checkUID": "WSR-THRE-002.v2",
             "result": 0
           },
           {
-            "checkUID": "WSR-VERI-002.v1",
-            "result": 50
-          },
-          {
-            "checkUID": "WSR-VERI-004.v1",
+            "checkUID": "WSR-THRE-003.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-VERI-007.v1",
+            "checkUID": "WSR-THRE-004.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-THRE-005.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-VERI-003.v1",
+            "checkUID": "WSR-THRE-006.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-VERI-001.v1",
+            "checkUID": "WSR-THRE-007.v1",
             "result": 100
           }
         ]
@@ -148,573 +148,747 @@
   },
   "results": [
     {
-      "uid": "WSR-PHYS-002.v1",
+      "uid": "WSR-VERI-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "okto-android-3.72.002-c6caa7b7.png",
-            "okto-android-3.72.002-19c41bbd.png",
-            "okto-android-3.72.002-5c986837.png"
+            "okto-android-3.79.001-cffcce24.png",
+            "okto-android-3.79.001-d12b8091.png",
+            "okto-android-3.79.001-30311098.png",
+            "okto-android-3.79.001-0e25ca9c.png",
+            "okto-android-3.79.001-beafa81e.png",
+            "okto-android-3.79.001-a0cea7dc.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet allows the use of easy-to-guess six-digit PINs, such as “111111,” and does not implement rate limiting for failed attempts. It supports biometric authentication."
+          "value": "The wallet did not display a checksum-specific warning, but it did not complete transactions to the documented invalid-checksum address 0x02970EA171A97EB0d627CB7EC9ABaC308253C716: the dApp request returned an error and the manual Send POL attempt remained unprocessed."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073390977
-    },
-    {
-      "uid": "WSR-PHYS-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["okto-android-3.72.002-d216e4ba.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not feature a manual lock button."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073757730
-    },
-    {
-      "uid": "WSR-PHYS-006~Mobile.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["okto-android-3.72.002-9821c780.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not automatically lock after one minute of inactivity, when moved to background execution, or when the device is locked. It also lacks an option to configure the automatic lock time."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073723611
-    },
-    {
-      "uid": "WSR-PHYS-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["okto-android-3.72.002-2956cf9d.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet enforces authentication before displaying the mnemonics."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073793142
-    },
-    {
-      "uid": "WSR-PHYS-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["okto-android-3.72.002-16281bc3.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet provides a basic warning about the risks associated with sharing or revealing mnemonics."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073810696
+      "lastUpdated": 1789998897942
     },
     {
       "uid": "WSR-PHYS-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
-          "type": "file",
-          "value": ["okto-android-3.72.002-4540da13.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet allows copying mnemonics to the clipboard for an unlimited amount of time without issuing any warning about the risks of doing so. It also allows taking screenshots."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073281719
-    },
-    {
-      "uid": "WSR-THRE-007.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["okto-android-3.72.002-a908a5e0.png", "okto-android-3.72.002-537a986b.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The NFT section incorrectly labels both legitimate and scam/spam NFTs as spam, while tokens are successfully filtered out."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073706949
-    },
-    {
-      "uid": "WSR-PERM-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["okto-android-3.72.002-11fb7129.png", "okto-android-3.72.002-cfd7c612.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not offer the ability to list and revoke token approvals, via in-app functionality or links to external dApps."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073689098
-    },
-    {
-      "uid": "WSR-THRE-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["okto-android-3.72.002-f71ca12b.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not alert users about connections to known phishing dApps. In fact, it incorrectly displays a verified dApp message, misleadingly indicating that the site is secure."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073456176
-    },
-    {
-      "uid": "WSR-THRE-001.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "okto-android-3.72.002-e54cc31f.png",
-            "okto-android-3.72.002-e5650ffe.png",
-            "okto-android-3.72.002-8ef62e1b.png",
-            "okto-android-3.72.002-30f0ffc9.png"
+            "okto-android-3.79.001-503b5a9f.png",
+            "okto-android-3.79.001-8155ab53.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet shows a verified badge for both legit and scam dApps."
+          "value": "The wallet allows seed-phrase screenshots on mobile without prevention or a screenshot-risk warning, and it copies the seed phrase with only a generic “Copied” confirmation and no clipboard-risk warning. Clipboard exposure was also not limited after 1 minute."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073341961
-    },
-    {
-      "uid": "WSR-THRE-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["okto-android-3.72.002-49d90c2c.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not show the dApp origin URL within the connection dialog."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073560213
-    },
-    {
-      "uid": "WSR-THRE-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["okto-android-3.72.002-4bd23340.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet clearly informs users, within the connection dialog, that by connecting they are allowing the dApp to view their wallet balance and activity, as well as to request transaction approvals."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073528397
-    },
-    {
-      "uid": "WSR-PERM-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["okto-android-3.72.002-c0847001.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet lists connected dApps and allows effective access revocation."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073597074
-    },
-    {
-      "uid": "WSR-PERM-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["okto-android-3.72.002-c8db017f.png", "okto-android-3.72.002-9e10e33b.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet allows the use of the eth_sign method but internally converts it to personal_sign with the message encoded as bytes."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073777950
+      "lastUpdated": 1789762517582
     },
     {
       "uid": "WSR-PERM-010~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
-          "type": "file",
-          "value": ["okto-android-3.72.002-f590434d.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet uses its own browser, called Hyperzone, which restricts users to a predefined list of dApps curated by the provider. Users can submit requests to add new dApps to the list."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073303071
-    },
-    {
-      "uid": "WSR-PERM-009.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["okto-android-3.72.002-5b76b05d.png", "okto-android-3.72.002-090ffaa9.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not prompt the user for confirmation when switching networks, and it does not provide a way to modify networks within the connection dialog."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1763137285681
-    },
-    {
-      "uid": "WSR-PERM-007~Mobile.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "okto-android-3.72.002-3340e470.png",
-            "okto-android-3.72.002-a5860191.png",
-            "okto-android-3.72.002-4de233ee.png",
-            "okto-android-3.72.002-819896b6.png"
+            "okto-android-3.79.001-15b1571c.png",
+            "okto-android-3.79.001-af3b3aef.png",
+            "okto-android-3.79.001-92a2d041.png",
+            "okto-android-3.79.001-973e015a.png",
+            "okto-android-3.79.001-d84ef580.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet has Wallet Connect and it requires user confirmation before processing each request to the following RPC endpoints: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData*, personal_sign, eth_sendTransaction."
+          "value": "The wallet required confirmation for eth_signTypedData_v4, personal_sign, and eth_sendTransaction. wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, and eth_getEncryptionPublicKey were rejected as unsupported rather than silently executed."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073671724
+      "lastUpdated": 1790972610911
     },
     {
       "uid": "WSR-PERM-002~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
-          "type": "file",
-          "value": ["okto-android-3.72.002-b8ba47da.png", "okto-android-3.72.002-3a1273b6.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet implements Wallet Connect and it requires users to unlock it to process requests from DApps to the following RPC endpoints when in a locked state: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData*, personal_sign, eth_sendTransaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073324588
-    },
-    {
-      "uid": "WSR-VERI-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["okto-android-3.72.002-73268b5b.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet only displays the spender address within the approval preview; it does not show the token, amount, or effect of the approval."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073612009
-    },
-    {
-      "uid": "WSR-VERI-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "okto-android-3.72.002-8e8f3da1.png",
-            "okto-android-3.72.002-be2d67f4.png",
-            "okto-android-3.72.002-cdf88020.png"
+            "okto-android-3.79.001-6249078d.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet truncates large messages in a personal sign while EIP-712 objects display the verifying contract."
+          "value": "Every request requires unlocking before processing and no information is leaked while locked."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073653290
+      "lastUpdated": 1795453824743
     },
     {
-      "uid": "WSR-VERI-002.v1",
+      "uid": "WSR-THRE-001.v1",
       "inputs": [
         {
-          "type": "select",
-          "value": "50%"
-        },
-        {
-          "type": "file",
-          "value": ["okto-android-3.72.002-1dc56caf.png", "okto-android-3.72.002-d58c4674.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet includes clickable links when viewing transaction history but does not provide any within the transaction details view."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073474354
-    },
-    {
-      "uid": "WSR-VERI-004.v1",
-      "inputs": [
-        {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-android-3.72.002-5c44804c.png"]
+          "value": [
+            "okto-android-3.79.001-13664295.png",
+            "okto-android-3.79.001-39d58275.png",
+            "okto-android-3.79.001-f497d089.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not parse EIP-712 objects and it also does not provide plain data."
+          "value": "The wallet displays the same “This request is from a verified Dapp” trust indicator for an unknown dApp, Uniswap, and Aave, so it does not visibly distinguish the tested unknown dApp from verified dApps."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073507358
+      "lastUpdated": 1789754312951
     },
     {
-      "uid": "WSR-VERI-007.v1",
+      "uid": "WSR-THRE-002.v2",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-android-3.72.002-3d609700.png", "okto-android-3.72.002-8b1c4a9c.png"]
+          "value": [
+            "okto-android-3.79.001-518e816f.png",
+            "okto-android-3.79.001-905cd97e.png",
+            "okto-android-3.79.001-86188750.png",
+            "okto-android-3.79.001-029db76a.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Sign buttons are enabled from the start."
+          "value": "The wallet allowed both tested destinations without any malicious-address or address-poisoning warning in the manual send flow and in dApp transaction requests."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073739470
-    },
-    {
-      "uid": "WSR-VERI-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["okto-android-3.72.002-911fcf73.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not display any incoming or outgoing assets resulting from the execution of the transaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073487949
-    },
-    {
-      "uid": "WSR-PERM-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["okto-android-3.72.002-17932f2d.png", "okto-android-3.72.002-32c300d3.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not warn the user when attempting to sign an EIP-712 object whose chain ID does not match the currently active chain."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073581155
-    },
-    {
-      "uid": "WSR-THRE-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["okto-android-3.72.002-b56d040f.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not warn users when they are not interacting with a previously known or trusted address."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1763393432462
-    },
-    {
-      "uid": "WSR-THRE-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["okto-android-3.72.002-4f3b1aaa.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not warn or prevent users from interacting with a known phishing address, such as the Tornado Cash attacker."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073368191
+      "lastUpdated": 1789761658833
     },
     {
       "uid": "WSR-PERM-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-android-3.72.002-148f368a.png", "okto-android-3.72.002-f8c30a4f.png"]
+          "value": [
+            "okto-android-3.79.001-a83df8a3.png",
+            "okto-android-3.79.001-bea7fe17.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn users of a domain or scheme mismatch when signing an EIP-4361 (Sign in With Ethereum - SIWE) message."
+          "value": "The wallet signed the SIWE request containing the domain opensea.io without warning about the domain mismatch or blocking the request."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073439199
+      "lastUpdated": 1789754551620
     },
     {
-      "uid": "WSR-VERI-001.v1",
+      "uid": "WSR-THRE-003.v1",
       "inputs": [
         {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-b4ea62bf.png",
+            "okto-android-3.79.001-a98f34bd.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet permits connection requests from the tested phishing-list sites https://venofinance.net/ and https://maga-mem-pages-dev.pages.dev/ without any phishing warning or block, and labels each request as originating from a verified dApp."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789754122643
+    },
+    {
+      "uid": "WSR-VERI-002.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "50%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-df1a0d31.png",
+            "okto-android-3.79.001-7b056a7e.png",
+            "okto-android-3.79.001-3838c475.png",
+            "okto-android-3.79.001-41bb3989.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet provides a “View on Chain” block-explorer link in transaction history, but the transaction-preview request displays the From and To addresses without any visible explorer link."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789999177788
+    },
+    {
+      "uid": "WSR-VERI-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-9a639be6.png",
+            "okto-android-3.79.001-c67f0ab1.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet does not display a pre-signing simulation of expected token inputs and outputs for either the liquidity provision or the swap; both confirmation screens show only fee, sender, recipient, chain, and verification details."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789761102245
+    },
+    {
+      "uid": "WSR-VERI-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-7af292b8.png",
+            "okto-android-3.79.001-cd2c3ad6.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays neither parsed EIP-712 data nor raw JSON data."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789756814170
+    },
+    {
+      "uid": "WSR-THRE-004.v1",
+      "inputs": [
+        {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["okto-android-3.72.002-d002359d.png", "okto-android-3.72.002-a660da42.png"]
+          "value": [
+            "okto-android-3.79.001-f87052ca.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet refuses to send a transaction when providing addresses with invalid checksums (EIP-55 address checksum)."
+          "value": "The wallet connection dialog clearly states that the dApp can see wallet contents (activity and assets) and request approvals for transactions."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073195124
+      "lastUpdated": 1789753907011
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-1593f3a6.png",
+            "okto-android-3.79.001-24c27478.png",
+            "okto-android-3.79.001-88a4a830.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet supports fingerprint authentication but accepts the easy-to-guess PIN 111111. No rate limiting after the fifth incorrect PIN."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789752256693
+    },
+    {
+      "uid": "WSR-THRE-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-9cc9b4cf.png",
+            "okto-android-3.79.001-81895a89.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet shows no warning or indicator that the fresh recipient address (0x9eb91Fbc0291180088a7ff279FA7d35d26a42516) is unknown in either the dApp transaction request or the manual send flow."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789755973394
+    },
+    {
+      "uid": "WSR-THRE-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-5521129c.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet connection request identifies the requester only as “Pages” and does not display the dApp origin URL, so the full URL cannot be verified before connection."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789754035688
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-3244e3bb.png",
+            "okto-android-3.79.001-b5267d06.png",
+            "okto-android-3.79.001-4038ffe0.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet signed the eth_signTypedData_v4 request with mismatched EIP-712 chainId 1223123 and returned a signature without displaying a chainId-mismatch warning."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789761827690
+    },
+    {
+      "uid": "WSR-PERM-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-a1232718.png",
+            "okto-android-3.79.001-7d9f5521.png",
+            "okto-android-3.79.001-26403e18.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet lists the two connected dApps (Uniswap and Wallet Testing) and provides a Disconnect control for each. After the testing dApp was disconnected, WalletConnect reported that the original session was deleted and no new connection was opened, preventing further RPC access through that session."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789763298592
+    },
+    {
+      "uid": "WSR-VERI-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-155b0341.png",
+            "okto-android-3.79.001-b54c55d6.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet presents both requests only as generic “Transaction request” dialogs and omits approval identification, token symbol/address, spender address, and approved amount."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789761033044
+    },
+    {
+      "uid": "WSR-PERM-009.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-ed96f12e.png",
+            "okto-android-3.79.001-95ea88c2.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet allows switching to non-approved networks without user confirmation."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1796048810461
+    },
+    {
+      "uid": "WSR-VERI-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-eb3e13bc.png",
+            "okto-android-3.79.001-bcae4279.png",
+            "okto-android-3.79.001-a96464fd.png",
+            "okto-android-3.79.001-331507eb.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet truncates the large personal_sign message and, after selecting “Show More,” does not allow the user to scroll through the remaining content."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789756436573
+    },
+    {
+      "uid": "WSR-PERM-007~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-724d6a56.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet supports WalletConnect, all sent requests required user confirmation. wallet_addEthereumChain timed out, and wallet_watchAsset and the encryption methods returned unsupported/invalid-method errors."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790972386686
+    },
+    {
+      "uid": "WSR-PERM-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-36f6363a.png",
+            "okto-android-3.79.001-7b7e84be.png",
+            "okto-android-3.79.001-22c8724d.png",
+            "okto-android-3.79.001-9ea97182.png",
+            "okto-android-3.79.001-b7144e98.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet does not show token-approval listing or revocation controls in the reviewed wallet, token-detail, app-settings, or dApp-browser sections, and no link to an approval-management service is shown."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789763011496
+    },
+    {
+      "uid": "WSR-THRE-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-b969ba6f.png",
+            "okto-android-3.79.001-84a1340e.png",
+            "okto-android-3.79.001-15a55fdd.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet filters spam tokens but incorrectly classifies all NFTs, including legitimate ones, as spam."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789753713674
+    },
+    {
+      "uid": "WSR-PHYS-006~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-aab96414.png",
+            "okto-android-3.79.001-30a7e031.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet exposes no auto-lock setting; it reportedly remains unlocked when backgrounded or when the device is locked."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789752780430
+    },
+    {
+      "uid": "WSR-VERI-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-f7615acb.png",
+            "okto-android-3.79.001-1f94ea6e.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet enables the Confirm button while the message from the dApp is still truncated and available only via “Show More,” allowing approval before the full signing content is reviewed."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789757208205
+    },
+    {
+      "uid": "WSR-PHYS-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-fbc1aade.png",
+            "okto-android-3.79.001-643140cf.png",
+            "okto-android-3.79.001-6f14adec.png",
+            "okto-android-3.79.001-c6cb6656.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet provides no manual lock control in the wallet or app settings."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789752475828
+    },
+    {
+      "uid": "WSR-PERM-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-08e9b572.png",
+            "okto-android-3.79.001-65b2c16a.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet redirects the eth_sign request to personal_sign (converted to bytes) for account 0x6603e7c1F985D0E75C9C326e86E6C7E8a1898577 rather than signing with eth_sign."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789757144481
+    },
+    {
+      "uid": "WSR-PHYS-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-fc4ffac9.png",
+            "okto-android-3.79.001-d71f4eb8.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet requires confirmation of a six-digit PIN before the seed phrase can be displayed."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789761917990
+    },
+    {
+      "uid": "WSR-PHYS-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "okto-android-3.79.001-37170773.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet clearly warns on the seed phrase reveal screen that the recovery phrase is needed to access the wallet and must not be shared because anyone else can access the user's funds."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789762102423
     }
   ]
 }
