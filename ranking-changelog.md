@@ -1,10 +1,14 @@
 ---
-release-version: "4"
-release-date: "Sep 01, 2026"
+release-version: "4.1"
+release-date: "Dec 07, 2026"
 versions:
-    - date: "Sep 01, 2026"
+    - date: "Dec 07, 2026"
+      round: "4.1"
       note: "No score changes yet for this release."
+    - date: "Sep 01, 2026"
+      round: "4"
     - date: "Jan 13, 2026"
+      round: "3"
       platforms:
           - name: "Extension (Browser)"
             vendors:
@@ -15,6 +19,7 @@ versions:
                         changeTo: 100
                         reason: "The tester mistakenly selected the wrong score."
     - date: "Dec 12, 2025"
+      round: "3"
       platforms:
           - name: "Android"
             vendors:
@@ -44,8 +49,8 @@ versions:
                         changeFrom: 100
                         changeTo: 0
                         reason: "The tester mistakenly selected the wrong score."
-
     - date: "Dec 03, 2025"
+      round: "3"
       platforms:
           - name: "Android"
             vendors:
@@ -117,7 +122,36 @@ versions:
                         reason: "The tester mistakenly selected the wrong score."
 
 eligibility_changes:
-    - date: "Sep 1, 2026"
+    - date: "Dec 07, 2026"
+      round: "4.1"
+      added:
+          - name: "Kraken Wallet"
+            platform: "Mobile"
+          - name: "Cake Wallet"
+            platform: "Mobile"
+          - name: "Coin98"
+            platform: "Mobile"
+      removed:
+          - name: "Tomo"
+            platform: "Mobile"
+            reason: "Wallet has not been updated for the last 6 months (last update 9/12/2025)."
+          - name: "Ctrl Wallet"
+            platform: "Mobile"
+            reason: "The team announced that the wallet would be permanently shut down and discontinued as of August 3, 2026."
+          - name: "Exodus"
+            platform: "Mobile"
+            reason: "WalletConnect and the dApp browser are no longer available in Exodus Mobile."
+          - name: "Ambire"
+            platform: "Android"
+            reason: "The wallet is undergoing an update, with a new version expected soon. It will be re-added in the next testing round."
+          - name: "AlphaWallet"
+            platform: "Android"
+            reason: "The wallet could not be tested due to malfunctions affecting several requests during the testing period."
+          - name: "MEW Wallet"
+            platform: "Android"
+            reason: "The wallet could not be tested due to malfunctions affecting several requests during the testing period."
+    - date: "Sep 01, 2026"
+      round: "4"
       removed:
           - name: "Tomo"
             platform: "Extension (Browser)"
@@ -132,6 +166,7 @@ eligibility_changes:
             platform: "Extension (Browser)"
             reason: "Elytro has shifted its focus from its browser extension to an agent-oriented wallet interface, making it incompatible with this ranking's testing methodology."
     - date: "Nov 21, 2025"
+      round: "3"
       added:
           - name: "NuFi"
             platform: "Extension (Browser)"
@@ -168,6 +203,7 @@ eligibility_changes:
             platform: "iOS"
             reason: "The mobile application is no longer available for download via standard app stores."
     - date: "Apr 18, 2025"
+      round: "2"
       added:
           - name: "Ambire"
             platform: "Extension (Browser)"
@@ -213,5 +249,6 @@ eligibility_changes:
             platform: "Extension (Browser)"
             reason: ""
     - date: "Oct 25, 2024"
+      round: "1"
       note: "Initial release of Wallet Security Ranking"
 ---
