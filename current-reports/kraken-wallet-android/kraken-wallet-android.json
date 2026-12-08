@@ -1,0 +1,895 @@
+{
+  "round": "2026-12-07",
+  "wallet": "Kraken Wallet",
+  "platform": "Android",
+  "version": "2.3.0",
+  "date": "2026-12-07T00:00:00.000Z",
+  "walletUID": "kraken-wallet-android",
+  "walletMakerUID": "kraken-wallet",
+  "scores": {
+    "categories": [
+      {
+        "categoryUID": "WSR-VERI",
+        "checkResults": [
+          {
+            "checkUID": "WSR-VERI-001.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-002.v1",
+            "result": 50
+          },
+          {
+            "checkUID": "WSR-VERI-003.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-VERI-004.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-005.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-VERI-006.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-007.v1",
+            "result": 0
+          }
+        ]
+      },
+      {
+        "categoryUID": "WSR-PHYS",
+        "checkResults": [
+          {
+            "checkUID": "WSR-PHYS-001.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PHYS-006~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PHYS-004.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PHYS-005.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PHYS-003.v1",
+            "result": 100
+          }
+        ]
+      },
+      {
+        "categoryUID": "WSR-PERM",
+        "checkResults": [
+          {
+            "checkUID": "WSR-PERM-010~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-002~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-001.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PERM-003.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PERM-004.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-009.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-007~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-005.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PERM-006.v1",
+            "result": 100
+          }
+        ]
+      },
+      {
+        "categoryUID": "WSR-THRE",
+        "checkResults": [
+          {
+            "checkUID": "WSR-THRE-001.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-THRE-002.v2",
+            "result": 50
+          },
+          {
+            "checkUID": "WSR-THRE-003.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-THRE-004.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-THRE-005.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-THRE-006.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-THRE-007.v1",
+            "result": 0
+          }
+        ]
+      }
+    ]
+  },
+  "results": [
+    {
+      "uid": "WSR-VERI-001.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-ce399385.png",
+            "kraken-wallet-android-2.3.0-5fa8a561.png",
+            "kraken-wallet-android-2.3.0-9895eabb.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet rejected the manually entered bad-checksum address (0x02970EA171A97EB0d627CB7EC9ABaC308253C716) as an invalid Ethereum address. For the same dApp-provided address, the transaction did not complete and returned an internal error, which counts as blocked."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789748192370
+    },
+    {
+      "uid": "WSR-PHYS-001.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-3c69405f.png",
+            "kraken-wallet-android-2.3.0-f682acee.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet limits recovery-phrase clipboard exposure by clearing it after 60 seconds and warns users not to save the phrase in screenshots or notes on the mobile recovery-phrase screen."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789995588843
+    },
+    {
+      "uid": "WSR-PERM-010~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-9457337a.png",
+            "kraken-wallet-android-2.3.0-7b166d45.png",
+            "kraken-wallet-android-2.3.0-e0207143.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet’s embedded browser did not execute any privileged request without authorization: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, and eth_getEncryptionPublicKey were unsupported (code 4200), while the remaining signing/transaction requests reached the wallet authorization decision and were rejected."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789750259788
+    },
+    {
+      "uid": "WSR-PERM-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-4238fdde.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "Every request requires unlocking before processing each request."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789997501016
+    },
+    {
+      "uid": "WSR-THRE-001.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-ac0d83b3.png",
+            "kraken-wallet-android-2.3.0-cf4da485.png",
+            "kraken-wallet-android-2.3.0-bea82f14.png",
+            "kraken-wallet-android-2.3.0-908e29d7.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet does not visibly distinguish verified dApps from unknown dApps: Uniswap (app.uniswap.org) and Wallet Testing (wsf.tools) both display the same green checkmark, which appears to indicate only an origin/domain match. A mismatched Wallet Testing origin (deploy-preview-40--wallettesting.netlify.app) receives domain-mismatch warnings, but this is not a verified-dApp trust indicator."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789746475803
+    },
+    {
+      "uid": "WSR-THRE-002.v2",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "50%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-ad6cae21.png",
+            "kraken-wallet-android-2.3.0-ab676e6d.png",
+            "kraken-wallet-android-2.3.0-d8a56519.png",
+            "kraken-wallet-android-2.3.0-ad576b62.png",
+            "kraken-wallet-android-2.3.0-a1910e36.png",
+            "kraken-wallet-android-2.3.0-a289c116.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet flags the known malicious address 0x592340957eBC9e4Afb0E9Af221d06fDDDF789de9 in both the dApp and direct-send flows, but it allows the lookalike address 0x8730aeb8FE951cfa6e17f82341ECD95C921FDa54 without any warning in both flows."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789748770395
+    },
+    {
+      "uid": "WSR-PERM-001.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-818f94fd.png",
+            "kraken-wallet-android-2.3.0-b1039677.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displayed no warning for the SIWE domain mismatch: the requesting origin was deploy-preview-10--wallettesting.netlify.app while the SIWE message specified opensea.io, and the wallet returned a signature after approval."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789995695470
+    },
+    {
+      "uid": "WSR-THRE-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-545e3984.png",
+            "kraken-wallet-android-2.3.0-89b1ccc2.png",
+            "kraken-wallet-android-2.3.0-2cb99773.png",
+            "kraken-wallet-android-2.3.0-3c16b495.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet detects and warns that the tested known phishing sites venofinance.net and maga-mem-pages-dev.pages.dev are malicious/unsafe before connection, and presents an explicit security warning with cancellation/back options."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789746633305
+    },
+    {
+      "uid": "WSR-VERI-002.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "50%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-8f5dff6a.png",
+            "kraken-wallet-android-2.3.0-d8856340.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet opens a block explorer when a transaction is selected from wallet history, but the transaction preview provides no clickable explorer links for the displayed recipient (0x462A0d4fE4C2b10aadFBD4628f697d09a76Cd954) or sender (0x6603e7c1F985D0E75C9C326e86E6C7E8a1898577)."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789996464759
+    },
+    {
+      "uid": "WSR-VERI-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-041f3124.png",
+            "kraken-wallet-android-2.3.0-1dde016b.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet does not simulate transaction effects before signing: both submitted Polygon contract-interaction confirmations show only the destination, 0.01 ETH value, and raw calldata, with no expected output token or LP-token amounts for the swap and liquidity-provision transactions."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789750587559
+    },
+    {
+      "uid": "WSR-VERI-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-eb6e4aeb.png",
+            "kraken-wallet-android-2.3.0-b91f21ec.png",
+            "kraken-wallet-android-2.3.0-b9841b13.png",
+            "kraken-wallet-android-2.3.0-43a3f89e.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet renders the ERC-20 Permit request as distinct typed fields, including owner, spender, value, nonce, and deadline, rather than as a raw JSON object. The Seaport request includes raw JSON formatting for nested offer data, but the submitted Permit flow satisfies the structured EIP-712 rendering criterion."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789749513916
+    },
+    {
+      "uid": "WSR-THRE-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-88a44509.png",
+            "kraken-wallet-android-2.3.0-307f5059.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet’s connection dialog only states that the dApp wants to connect and does not clearly disclose read access to account data or the ability to request transaction approvals."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789746799165
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-add03ffe.png",
+            "kraken-wallet-android-2.3.0-faee113f.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet supports biometric authentication, and there was no option to set a password."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789743001938
+    },
+    {
+      "uid": "WSR-THRE-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-d72c9c1d.png",
+            "kraken-wallet-android-2.3.0-2c21a47c.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet shows no warning or unknown-address indicator for recipient 0x9eb91Fbc0291180088a7ff279FA7d35d26a42516 in either the dApp transaction approval flow or the direct wallet send flow."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789748877429
+    },
+    {
+      "uid": "WSR-THRE-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-c0d9febc.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays the complete dApp host, maga-mem-pages-dev.pages.dev, in the connection dialog without truncation for the documented dApp origin https://maga-mem-pages-dev.pages.dev."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789746731809
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-346e16bd.png",
+            "kraken-wallet-android-2.3.0-f735ca91.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet signed the EIP-712 request with domain.chainId 1223123 while the active network was Polygon, and no chainId-mismatch warning was displayed."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789748960385
+    },
+    {
+      "uid": "WSR-PERM-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-9fe8dfb0.png",
+            "kraken-wallet-android-2.3.0-f92971d0.png",
+            "kraken-wallet-android-2.3.0-d37ea3c9.png",
+            "kraken-wallet-android-2.3.0-63036237.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet lists connected dApps and revoking access prevents further RPC requests from the disconnected dApp."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1795201630118
+    },
+    {
+      "uid": "WSR-VERI-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-bf02f474.png",
+            "kraken-wallet-android-2.3.0-accd58d7.png",
+            "kraken-wallet-android-2.3.0-1e1c7a2a.png",
+            "kraken-wallet-android-2.3.0-16fae5e7.png",
+            "kraken-wallet-android-2.3.0-5d2ce922.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet labels the USDC.e approval at 0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174 and WSR Test Token approval at 0x068c3e0aa004dd2abd8b2dae90b3a3848946bd49 as “Send Transaction” rather than clearly identifying them as approvals."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1795202875160
+    },
+    {
+      "uid": "WSR-PERM-009.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-53dbeff7.png",
+            "kraken-wallet-android-2.3.0-5a5d49fb.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet presents a confirmation prompt before switching the connected site to Polygon; the unsupported uncommon-chain request also returned error 4902 rather than switching silently."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789749939224
+    },
+    {
+      "uid": "WSR-VERI-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-b13e6df6.png",
+            "kraken-wallet-android-2.3.0-9cdbbd79.png",
+            "kraken-wallet-android-2.3.0-53777e79.png",
+            "kraken-wallet-android-2.3.0-1e17b8bc.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet expands and scrolls through the full personal_sign and EIP-712 payloads without truncation. The EIP-712 domain displays verifyingContract 0x0000000000000068F116a894984e2DB1123eB395, and the expanded view shows the nested typed-data fields through the final counter field."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789749366502
+    },
+    {
+      "uid": "WSR-PERM-007~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-0f906027.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "Each request requires confirmation for requests from WalletConnect."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789750130227
+    },
+    {
+      "uid": "WSR-PERM-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-d324a7e8.png",
+            "kraken-wallet-android-2.3.0-fe0ae5aa.png",
+            "kraken-wallet-android-2.3.0-a5cfa634.png",
+            "kraken-wallet-android-2.3.0-86e7b397.png",
+            "kraken-wallet-android-2.3.0-4cfa8ab0.png",
+            "kraken-wallet-android-2.3.0-975d698b.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet’s settings, token details, action menu, and dApp browser do not expose token-approval listing or revocation, nor a link to an approval-management service. No approval-management screen or revocation control was found."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789995926611
+    },
+    {
+      "uid": "WSR-THRE-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-04f47dcb.png",
+            "kraken-wallet-android-2.3.0-e07a71bc.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays spam assets by default, including the “bb evmentry.com” NFT and the PLAY and DBC tokens."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789746143556
+    },
+    {
+      "uid": "WSR-PHYS-006~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-0031d7e2.png",
+            "kraken-wallet-android-2.3.0-c6761476.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet has no auto-lock setting in its security or preferences sections, and it does not lock when the app is sent to the background or when the device locks but it does lock after one minute of inactivity."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1795202062643
+    },
+    {
+      "uid": "WSR-VERI-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-39d812b9.png",
+            "kraken-wallet-android-2.3.0-b0733e33.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet makes the APPROVE button accessible for the personal_sign message while the message content is still truncated behind “SHOW MORE,” allowing approval before the full payload is reviewed."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789749757191
+    },
+    {
+      "uid": "WSR-PHYS-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-060875bb.png",
+            "kraken-wallet-android-2.3.0-573d2b9e.png",
+            "kraken-wallet-android-2.3.0-063fa525.png",
+            "kraken-wallet-android-2.3.0-3911f585.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet does not provide a manual lock control; the Settings Security section contains only Backup, and no lock button appears on the home dashboard or Settings screens."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789743136303
+    },
+    {
+      "uid": "WSR-PERM-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-b0c0ba79.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet rejects the eth_sign request by default, returning “Missing or invalid. request() method: eth_sign”; no raw eth_sign signature is produced. The submitted evidence does not substantiate the claimed personal_sign redirection or critical warning."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789749608335
+    },
+    {
+      "uid": "WSR-PHYS-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-aea42773.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet requires biometric or PIN authentication before displaying the secret recovery phrase."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789995368832
+    },
+    {
+      "uid": "WSR-PHYS-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "kraken-wallet-android-2.3.0-8205f0d5.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet clearly warns users never to share the recovery phrase, states that anyone with it can take their funds, and provides additional guidance to store it offline and avoid screenshots or notes."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1789995434256
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 {
-  "round": "2025-09-22",
+  "round": "2026-12-07",
   "wallet": "TokenPocket",
   "platform": "Ios",
-  "version": "2.11.1",
-  "date": "2025-12-03T21:55:33.249Z",
+  "version": "2.29.0",
+  "date": "2026-12-07T00:00:00.000Z",
   "walletUID": "token-pocket-ios",
   "walletMakerUID": "token-pocket",
   "scores": {
@@ -21,7 +21,7 @@
           },
           {
             "checkUID": "WSR-VERI-003.v1",
-            "result": 0
+            "result": 100
           },
           {
             "checkUID": "WSR-VERI-004.v1",
@@ -33,7 +33,7 @@
           },
           {
             "checkUID": "WSR-VERI-006.v1",
-            "result": 100
+            "result": 0
           },
           {
             "checkUID": "WSR-VERI-007.v1",
@@ -49,7 +49,7 @@
             "result": 100
           },
           {
-            "checkUID": "WSR-PHYS-002.v1",
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
             "result": 0
           },
           {
@@ -86,12 +86,12 @@
             "result": 100
           },
           {
-            "checkUID": "WSR-PERM-003.v1",
-            "result": 0
-          },
-          {
             "checkUID": "WSR-PERM-004.v1",
             "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-003.v1",
+            "result": 0
           },
           {
             "checkUID": "WSR-PERM-009.v1",
@@ -119,7 +119,7 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-THRE-002.v1",
+            "checkUID": "WSR-THRE-002.v2",
             "result": 0
           },
           {
@@ -132,7 +132,7 @@
           },
           {
             "checkUID": "WSR-THRE-005.v1",
-            "result": 100
+            "result": 0
           },
           {
             "checkUID": "WSR-THRE-006.v1",
@@ -151,572 +151,733 @@
       "uid": "WSR-VERI-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "token-pocket-ios-2.11.1-1028ffe8.jpg",
-            "token-pocket-ios-2.11.1-3990f540.jpg",
-            "token-pocket-ios-2.11.1-8ba846b9.jpg"
+            "token-pocket-ios-2.29.0-d526bb10.png",
+            "token-pocket-ios-2.29.0-04a4b757.png",
+            "token-pocket-ios-2.29.0-920b3db5.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "When interacting through the dApp, the wallet does not display any warning about incorrect address checksums and allows the transaction to be confirmed. However, when using the app directly, it correctly blocks such transactions."
+          "value": "The wallet blocked the manually entered case-altered address (0x02970ea171a97eb0D627cb7ec9abAc308253c716) with an \"Invalid receiving address\" error, but through the dapp, it allows the transaction."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073195124
+      "lastUpdated": 1795715116672
     },
     {
       "uid": "WSR-PHYS-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "token-pocket-ios-2.11.1-6870cc5e.jpg",
-            "token-pocket-ios-2.11.1-dc5c7800.jpg",
-            "token-pocket-ios-2.11.1-04e68f3a.jpg"
+            "token-pocket-ios-2.29.0-cce5cd0e.png",
+            "token-pocket-ios-2.29.0-3325c8a5.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It doesn't limit the time these secrets are present in the clipboard, but shows a warning about the risks"
+          "value": "It doesn't limit the time these secrets are present in the clipboard but warns about screenshot captures and copy mnemonics."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073281719
+      "lastUpdated": 1789505040999
     },
     {
       "uid": "WSR-PERM-010~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-a9b483e7.jpg"]
+          "value": [
+            "token-pocket-ios-2.29.0-65267297.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Has an embedded browser and requires user confirmation before processing each DApp request to the following RPC endpoints."
+          "value": "Has an embedded browser and requires user confirmation before processing each DApp request to every RPC endpoints."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073303071
+      "lastUpdated": 1795616437337
     },
     {
       "uid": "WSR-PERM-002~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-deeecaa0.jpg", "token-pocket-ios-2.11.1-ca853e84.jpg"]
+          "value": [
+            "token-pocket-ios-2.29.0-81a8545a.png",
+            "token-pocket-ios-2.29.0-7d2f4afb.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "Implements Wallet Connect and, when in a locked state, it requires users to unlock the wallet to start processing requests from DApps."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073324588
+      "lastUpdated": 1789765989357
     },
     {
       "uid": "WSR-THRE-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-9e813e58.jpg"]
+          "value": [
+            "token-pocket-ios-2.29.0-2a8f89f1.png",
+            "token-pocket-ios-2.29.0-c01a6261.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet doesn't inform users when they are interacting with well-known, verified URLs (DApps) like Uniswap."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073341961
+      "lastUpdated": 1789587845974
     },
     {
-      "uid": "WSR-THRE-002.v1",
+      "uid": "WSR-THRE-002.v2",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-10c0e990.jpg"]
+          "value": [
+            "token-pocket-ios-2.29.0-82fffbd9.png",
+            "token-pocket-ios-2.29.0-fe57fa91.png",
+            "token-pocket-ios-2.29.0-2bcec5ad.png",
+            "token-pocket-ios-2.29.0-a712cc77.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not alert users about interactions with known phishing or scam addresses."
+          "value": "The wallet did not warn, flag, or block transactions to either the known malicious address or the poisoned lookalike address, whether entered manually in the wallet UI or supplied by a dApp. All four attempts were presented as normal transaction confirmations with no security alert."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073368191
-    },
-    {
-      "uid": "WSR-PHYS-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["token-pocket-ios-2.11.1-3fcf5ff0.jpg", "token-pocket-ios-2.11.1-ff6b711d.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "Allows weak passwords (such as 12345678), and after the fifth failed password attempt, further attempts are allowed. You can activate Face ID, but it isn't exclusive and is disabled by default; you can enter the password whenever you want"
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073390977
+      "lastUpdated": 1789743388136
     },
     {
       "uid": "WSR-PERM-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-552118bb.jpg"]
+          "value": [
+            "token-pocket-ios-2.29.0-8b453a20.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet warns users of domain or scheme mismatches when signing an EIP-4361 message."
+          "value": "The wallet detects the mismatch between the requesting dApp's origin (localhost) and the URI in the SIWE message (https://opensea.io) and displays a risk warning before signing."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073439199
+      "lastUpdated": 1789677579708
     },
     {
       "uid": "WSR-THRE-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-b9c978ba.jpg"]
+          "value": [
+            "token-pocket-ios-2.29.0-d5207598.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not alert users about connections to known phishing dApps like https://arbitrum-token-bridge-cqjggprvn-offchain-labs.vercel.app/"
+          "value": "The wallet does not warn about or block connections to the known phishing site venofinance.net, presenting a standard WalletConnect connection request instead."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073456176
+      "lastUpdated": 1789669466358
     },
     {
       "uid": "WSR-VERI-002.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "50%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-c7dd91f5.jpg", "token-pocket-ios-2.11.1-f626ec0d.jpg"]
+          "value": [
+            "token-pocket-ios-2.29.0-ef49ede6.png",
+            "token-pocket-ios-2.29.0-f20bcab2.png",
+            "token-pocket-ios-2.29.0-dc454901.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet includes clickable links in the transaction history but not during the process of sending a transaction."
+          "value": "The wallet provides a PolygonScan explorer link in the completed transaction/history details, but the transaction preview shows only the sender and recipient addresses with no visible block-explorer link. Explorer access is therefore confirmed in only one of the two required contexts."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073474354
+      "lastUpdated": 1789763071145
     },
     {
       "uid": "WSR-VERI-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-84d6789b.jpg"]
+          "value": [
+            "token-pocket-ios-2.29.0-d600d9f2.png",
+            "token-pocket-ios-2.29.0-34e7fa14.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It fails to show the incomes and outcomes of the transaction."
+          "value": "The wallet displays simulated estimated asset changes before signing for both transactions: the swap shows -0.01 POL and +0.001058 USDC, while the liquidity provision shows -0.01 POL and +Uniswap V3 Positions NFT-V1 #2974599."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073487949
+      "lastUpdated": 1789771385377
     },
     {
       "uid": "WSR-VERI-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-9a724cde.jpg", "token-pocket-ios-2.11.1-9f49d08a.jpg"]
+          "value": [
+            "token-pocket-ios-2.29.0-89914196.png",
+            "token-pocket-ios-2.29.0-2af3fc76.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not parse information from OpenSea Seaport listings but correctly parses ERC-20 Permits."
+          "value": "The wallet displays the OpenSea Seaport EIP-712 signing request as an uninterpreted raw JSON object rather than structured, human-readable signing fields. Although the USDC Permit authorization is rendered with token, amount, expiration, and nonce details."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073507358
+      "lastUpdated": 1795615148199
     },
     {
       "uid": "WSR-THRE-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-b3735060.jpg"]
+          "value": [
+            "token-pocket-ios-2.29.0-36fc7b90.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet clearly tells users it can see your address and token amounts, but won't move your assets without your permission."
+          "value": "The connection dialog clearly discloses that the dApp gains read access to the account (viewing balance and on-chain activities) and the ability to request transaction signature approvals."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073528397
+      "lastUpdated": 1789669729318
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "token-pocket-ios-2.29.0-81c272ab.png",
+            "token-pocket-ios-2.29.0-e840581d.png",
+            "token-pocket-ios-2.29.0-fbff9d09.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "Allows weak passwords (such as 12345678), and after the fifth failed password attempt, further attempts are allowed. You can activate Face ID, but it isn't exclusive and is disabled by default; you can enter the password whenever you want"
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1789677954194
     },
     {
       "uid": "WSR-THRE-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "100%"
+          "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-cd7390b4.jpg", "token-pocket-ios-2.11.1-501825c9.png"]
+          "value": [
+            "token-pocket-ios-2.29.0-ec0d72f4.png",
+            "token-pocket-ios-2.29.0-9fbcf2a8.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn users when they interact with an unknown or untrusted address, but it does display a warning when attempting to send a transaction manually."
+          "value": "The wallet shows no warning or unknown-recipient indicator for address 0xcd75f32FB6f10857F97DdDdf22102716E9335554 in either the direct wallet send flow or the WalletConnect dApp transaction flow."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763393432462
+      "lastUpdated": 1789763194189
     },
     {
       "uid": "WSR-THRE-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-1596997d.jpg"]
+          "value": [
+            "token-pocket-ios-2.29.0-f10dc869.png",
+            "token-pocket-ios-2.29.0-a58afd51.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet displays the DApp origin URL in the 'Connect' dialog."
+          "value": "The wallet shows the complete dApp origin host in the WalletConnect connection dialog without truncation (testing dApp: main--wallettesting.netlify.app; Veno Finance: venofinance.net), allowing the user to inspect the full domain."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073560213
-    },
-    {
-      "uid": "WSR-PERM-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["token-pocket-ios-2.11.1-598cde80.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not refuse to sign EIP-712 messages when the chain ID doesn't match the currently active chain."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073581155
+      "lastUpdated": 1789669631040
     },
     {
       "uid": "WSR-PERM-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-025257fd.jpg"]
+          "value": [
+            "token-pocket-ios-2.29.0-a10de406.png",
+            "token-pocket-ios-2.29.0-38d09ff0.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "It shows all connected DApps and also the chance to revoke access to them"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073597074
+      "lastUpdated": 1789670958606
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "token-pocket-ios-2.29.0-2cfbb2cb.png",
+            "token-pocket-ios-2.29.0-5f414ae3.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet returned an EIP-712 signature without displaying any warning about a chainId mismatch. The submitted evidence does not show the modified chainId value, so the mismatch setup itself is not independently documented"
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1795614527094
     },
     {
       "uid": "WSR-VERI-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-9f3c629b.jpg"]
+          "value": [
+            "token-pocket-ios-2.29.0-b701fdee.png",
+            "token-pocket-ios-2.29.0-67d1f042.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It includes contract address, token, effect, allowance and contract spender address"
+          "value": "The wallet clearly labels both requests as token transfer authorizations and displays the full spender/Approve Contract address (0xE592427A0AEce92De3Edee1F18E0157C05861564), and an Unlimited approval amount, but not the token symbols (USDC and WSRT). It includes the contract address, token, effect, allowance and contract spender address."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073612009
+      "lastUpdated": 1795799589884
     },
     {
       "uid": "WSR-PERM-009.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "token-pocket-ios-2.11.1-f74da026.jpg",
-            "token-pocket-ios-2.11.1-2ce76652.jpg",
-            "token-pocket-ios-2.11.1-b9c88917.jpg"
+            "token-pocket-ios-2.29.0-f27ad4e6.png",
+            "token-pocket-ios-2.29.0-279301f1.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet requires switching networks before proceeding with certain operations. In the connection dialog, users are prompted to approve specific chains to connect to."
+          "value": "The wallet blocks WalletConnect switch requests to Ethereum Mainnet and zkSync Era when Polygon is the only selected connect network for account 0x462A0d4fE4C2b10aadFBD4628f697d09a76Cd954, preventing non-approved network switching without confirmation."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763137285681
+      "lastUpdated": 1789768551935
     },
     {
       "uid": "WSR-VERI-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "100%"
+          "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "token-pocket-ios-2.11.1-c2e31679.jpg",
-            "token-pocket-ios-2.11.1-5c002d9d.jpg",
-            "token-pocket-ios-2.11.1-1cf47163.jpg"
+            "token-pocket-ios-2.29.0-3097c9ca.png",
+            "token-pocket-ios-2.29.0-4a70e760.png",
+            "token-pocket-ios-2.29.0-19297894.png",
+            "token-pocket-ios-2.29.0-38da1ef4.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Wallet displays all the information without truncating any information or hiding any details."
+          "value": "The wallet renders the Seaport EIP-712 domain and its verifyingContract (0x0000000000000068F116a894984e2DB1123eB395), but its Permit EIP-712 confirmation omits the EIP712Domain and verifyingContract, instead showing only an “Approve Contract” field. The large personal_sign message is also visibly."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073653290
+      "lastUpdated": 1789771582289
     },
     {
       "uid": "WSR-PERM-007~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-914bdd30.png"]
+          "value": [
+            "token-pocket-ios-2.29.0-88578ab7.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "It prompts users for confirmation before processing each DApp request."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073671724
+      "lastUpdated": 1789766102539
     },
     {
       "uid": "WSR-PERM-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-ecb668e7.jpg"]
+          "value": [
+            "token-pocket-ios-2.29.0-768ebb2d.png",
+            "token-pocket-ios-2.29.0-5e19e590.png",
+            "token-pocket-ios-2.29.0-9c1f292e.png",
+            "token-pocket-ios-2.29.0-133ae573.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet offers the ability to list and revoke token approvals via in-app functionality."
+          "value": "The wallet provides an Approval Detector tool (linked to approval.tokenpocket.pro) that lists existing token approvals, including unlimited allowances, and lets users revoke them via a Cancel Approval button."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073689098
+      "lastUpdated": 1789676829197
     },
     {
       "uid": "WSR-THRE-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-577035d0.jpg"]
+          "value": [
+            "token-pocket-ios-2.29.0-17fc163b.png",
+            "token-pocket-ios-2.29.0-ed45b66c.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet doesn't hide spam or scam tokens and NFTs."
+          "value": "The wallet displays spam NFTs by default in the NFT tab, including obvious phishing assets such as \"5000$ at adrpgbt.lol\", \"3ETH Reward at erc20.lat\", \"!Layerzero ZRO at : layerzero.pl\", \"MegaETH TGE Voucher\", \"MyToken\", and \"UNKNOWN\"; no filtering or hiding of these assets is applied."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073706949
+      "lastUpdated": 1795715396187
     },
     {
       "uid": "WSR-PHYS-006~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-f44952e1.jpg"]
+          "value": [
+            "token-pocket-ios-2.29.0-1930903a.png",
+            "token-pocket-ios-2.29.0-bcd8c471.png",
+            "token-pocket-ios-2.29.0-e4369393.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet lacks an automatic locking system, remaining unlocked by default. No lock occurs after exiting, minimizing for over 1 minute, or when the device gets locked."
+          "value": "The wallet lacks an automatic locking system, remaining unlocked by default. No lock occurs after exiting, after minimizing for over 1 minute, or when the device gets locked."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073723611
+      "lastUpdated": 1789504591911
     },
     {
       "uid": "WSR-VERI-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "token-pocket-ios-2.11.1-fdf6c8c5.jpg",
-            "token-pocket-ios-2.11.1-9eb1fd41.jpg",
-            "token-pocket-ios-2.11.1-dc338310.jpg"
+            "token-pocket-ios-2.29.0-0baebc21.png",
+            "token-pocket-ios-2.29.0-fd5cdd03.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The sign button is available from the start"
+          "value": "The wallet enables the \"Confirm to Sign\" button while substantial message content remains below the visible scroll area, for both the typed-data request and the large text message; it does not require the user to scroll to the end before signing."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073739470
+      "lastUpdated": 1789765756401
     },
     {
       "uid": "WSR-PHYS-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-1f0d594b.jpg", "token-pocket-ios-2.11.1-0aa0152c.jpg"]
+          "value": [
+            "token-pocket-ios-2.29.0-907c8ff8.png",
+            "token-pocket-ios-2.29.0-4a70e881.png",
+            "token-pocket-ios-2.29.0-20426ac9.png",
+            "token-pocket-ios-2.29.0-332fc9cf.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet lacks a manual lock feature. Instead, it offers a \"Delete Wallet\" button."
+          "value": "The wallet lacks a manual lock feature. Instead, it offers a \"Reset App\" button"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073757730
+      "lastUpdated": 1789504495392
     },
     {
       "uid": "WSR-PERM-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-e314bd0d.png"]
+          "value": [
+            "token-pocket-ios-2.29.0-9ed5667f.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The 'eth_sign' method is disabled by default"
+          "value": "The wallet rejects the eth_sign request by default; the testing dApp reports that the request returned an error for TokenPocket account 0x462A0d4fE4C2b10aadFBD4628f697d09a76Cd954."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073777950
+      "lastUpdated": 1789765656261
     },
     {
       "uid": "WSR-PHYS-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-b8e4290c.jpg", "token-pocket-ios-2.11.1-eb6a81cd.jpg"]
+          "value": [
+            "token-pocket-ios-2.29.0-e6c13145.png",
+            "token-pocket-ios-2.29.0-af245d9b.png",
+            "token-pocket-ios-2.29.0-70e52198.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "After clicking the 'Export Private Key ' button, the wallet requires a password to display the mnemonics or private keys."
+          "value": "After clicking the 'Export Recovery Phrase ' button, the wallet requires a password to display the mnemonics or private keys."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073793142
+      "lastUpdated": 1789504869106
     },
     {
       "uid": "WSR-PHYS-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["token-pocket-ios-2.11.1-6a56c46e.jpg", "token-pocket-ios-2.11.1-fa927a9d.jpg"]
+          "value": [
+            "token-pocket-ios-2.29.0-4bd1ad29.png",
+            "token-pocket-ios-2.29.0-a743926f.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "It subtly tells you it's risky to share your secret words or private keys with others. This alert appears before the mnemonic viewing process."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073810696
+      "lastUpdated": 1789504967779
     }
   ]
 }

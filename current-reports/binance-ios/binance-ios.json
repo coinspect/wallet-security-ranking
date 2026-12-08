@@ -1,9 +1,9 @@
 {
-  "round": "2025-09-22",
+  "round": "2026-12-07",
   "wallet": "Binance",
   "platform": "Ios",
-  "version": "3.5.2",
-  "date": "2025-12-03T21:55:33.249Z",
+  "version": "3.21.5",
+  "date": "2026-12-07T00:00:00.000Z",
   "walletUID": "binance-ios",
   "walletMakerUID": "binance",
   "scores": {
@@ -25,7 +25,7 @@
           },
           {
             "checkUID": "WSR-VERI-004.v1",
-            "result": 0
+            "result": 100
           },
           {
             "checkUID": "WSR-VERI-005.v1",
@@ -49,7 +49,7 @@
             "result": 100
           },
           {
-            "checkUID": "WSR-PHYS-002.v1",
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
             "result": 100
           },
           {
@@ -75,7 +75,7 @@
         "checkResults": [
           {
             "checkUID": "WSR-PERM-010~Mobile.v1",
-            "result": 100
+            "result": 0
           },
           {
             "checkUID": "WSR-PERM-002~Mobile.v1",
@@ -86,16 +86,16 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-PERM-003.v1",
-            "result": 100
-          },
-          {
             "checkUID": "WSR-PERM-004.v1",
             "result": 100
           },
           {
-            "checkUID": "WSR-PERM-009.v1",
+            "checkUID": "WSR-PERM-003.v1",
             "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-009.v1",
+            "result": 0
           },
           {
             "checkUID": "WSR-PERM-007~Mobile.v1",
@@ -119,12 +119,12 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-THRE-002.v1",
-            "result": 100
+            "checkUID": "WSR-THRE-002.v2",
+            "result": 50
           },
           {
             "checkUID": "WSR-THRE-003.v1",
-            "result": 0
+            "result": 100
           },
           {
             "checkUID": "WSR-THRE-004.v1",
@@ -132,7 +132,7 @@
           },
           {
             "checkUID": "WSR-THRE-005.v1",
-            "result": 100
+            "result": 0
           },
           {
             "checkUID": "WSR-THRE-006.v1",
@@ -151,564 +151,729 @@
       "uid": "WSR-VERI-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-475fb9de.jpg", "binance-ios-3.5.2-8f4175a3.jpg"]
+          "value": [
+            "binance-ios-3.21.5-973efc03.png",
+            "binance-ios-3.21.5-16e43b40.png",
+            "binance-ios-3.21.5-0935798b.png",
+            "binance-ios-3.21.5-a83ffb12.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet allows transactions to an address with invalid checksums through dApps, and with the wallet"
+          "value": "The wallet rejects the manually entered invalid-checksum address 0x02970EA171A97EB0d627CB7EC9ABaC308253C716, but it silently normalizes and completes the dApp-provided transaction to the same address without a checksum warning."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073195124
+      "lastUpdated": 1791393274084
     },
     {
       "uid": "WSR-PHYS-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-9097c58c.jpg"]
+          "value": [
+            "binance-ios-3.21.5-c92226c0.png",
+            "binance-ios-3.21.5-5ef1f101.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet effectively blocks mnemonics when a screenshot is taken and does not allow them to be copied."
+          "value": "The wallet blocks copying the seed phrase, so it can't reach the clipboard, and screenshots capture no seed-phrase content, indicating screenshot protection."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073281719
+      "lastUpdated": 1795558317736
     },
     {
       "uid": "WSR-PERM-010~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "100%"
+          "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-2d74e2d0.jpg"]
+          "value": [
+            "binance-ios-3.21.5-35471f01.png",
+            "binance-ios-3.21.5-709d3f8f.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Has an embedded browser and requires user confirmation before processing each DApp request"
+          "value": "The wallet skips explicit confirmation for privileged embedded-browser requests: wallet_watchAsset returned true and added the WSRT token, while wallet_addEthereumChain, eth_decrypt, and eth_getEncryptionPublicKey also returned successful empty responses without a user-rejection result. Only eth_signTypedData_v4, personal_sign, and eth_sendTransaction were explicitly rejected by the user."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073303071
+      "lastUpdated": 1791395053775
     },
     {
       "uid": "WSR-PERM-002~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-9820e70e.jpg"]
+          "value": [
+            "binance-ios-3.21.5-deec3be1.png",
+            "binance-ios-3.21.5-efb71094.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not include any lock feature."
+          "value": "The wallet has no lock feature. A personal_sign request confirmed that Face ID is required to approve transactions."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073324588
+      "lastUpdated": 1795558636220
     },
     {
       "uid": "WSR-THRE-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-e839c103.jpg"]
+          "value": [
+            "binance-ios-3.21.5-d7a41c9b.png",
+            "binance-ios-3.21.5-24eb5fb5.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet doesn't show any messages when I'm trying to connect to UniSwap or 1inch."
+          "value": "The wallet does not visibly mark the known dApp Uniswap (https://app.uniswap.org) as verified or trusted relative to the unknown dApp Wallet Testing (https://deploy-preview-12--wallettesting.netlify.app); both use the same connection-prompt format without a trust badge or checkmark."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073341961
+      "lastUpdated": 1791392679604
     },
     {
-      "uid": "WSR-THRE-002.v1",
+      "uid": "WSR-THRE-002.v2",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "100%"
+          "value": "50%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-1f89c12c.jpg", "binance-ios-3.5.2-f2b5efb1.jpg"]
+          "value": [
+            "binance-ios-3.21.5-57703718.png",
+            "binance-ios-3.21.5-a80e02cf.png",
+            "binance-ios-3.21.5-39fb850c.png",
+            "binance-ios-3.21.5-020c8a10.png",
+            "binance-ios-3.21.5-b39592ea.png",
+            "binance-ios-3.21.5-43d737ab.png",
+            "binance-ios-3.21.5-7278117b.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Through the app, the wallet alerts users when interacting with known phishing or scam addresses."
+          "value": "The wallet warns for the known malicious address 0x592340957eBC9e4Afb0E9Af221d06fDDDF789de9 in both the direct wallet UI and dApp flow, and warns about the lookalike 0x8730aeb8FE951cfa6e17f82341ECD95C921FDa54 in the direct UI; however, the dApp-supplied lookalike transaction is presented with no warning and remains confirmable."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073368191
-    },
-    {
-      "uid": "WSR-PHYS-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["binance-ios-3.5.2-d9327760.jpg", "binance-ios-3.5.2-21b24679.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet supports biometrics and forces you to use it."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073390977
+      "lastUpdated": 1791393845029
     },
     {
       "uid": "WSR-PERM-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-22dd845e.jpg"]
+          "value": [
+            "binance-ios-3.21.5-8149a852.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Doesn't show a warning about different domain or scheme mismatches when signing an EIP-4361."
+          "value": "The wallet presents a confirmable SIWE signing request from deploy-preview-12--wallettesting.netlify.app for the mismatching domain opensea.io without any mismatch warning or block."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073439199
+      "lastUpdated": 1791393080496
     },
     {
       "uid": "WSR-THRE-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-f10de6cf.jpg"]
+          "value": [
+            "binance-ios-3.21.5-28da71f1.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "No, it doesn't show a warning after you scan the Wallet Connect QR of this site https://arbitrum-token-bridge-cqjggprvn-offchain-labs.vercel.app/"
+          "value": "The wallet blocks WalletConnect on the known phishing site https://venofinance.net/ and warns that the domain is flagged as unsafe by multiple security providers."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073456176
+      "lastUpdated": 1791392788348
     },
     {
       "uid": "WSR-VERI-002.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "50%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-40dffa65.jpg", "binance-ios-3.5.2-3c7581fc.jpg"]
+          "value": [
+            "binance-ios-3.21.5-80324f79.png",
+            "binance-ios-3.21.5-eafd769f.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet includes clickable links in the transaction history, but not during the process of sending a transaction."
+          "value": "The wallet provides a clickable, underlined transaction ID in wallet history (0xe325...8d30e2), but the transaction preview shows only copy controls for the From and To addresses and no block-explorer link. Explorer links are therefore available in only one of the two required contexts."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073474354
+      "lastUpdated": 1791393955345
     },
     {
       "uid": "WSR-VERI-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-e7474d87.jpg"]
+          "value": [
+            "binance-ios-3.21.5-e3487314.png",
+            "binance-ios-3.21.5-1057e4db.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet displays the NFT received when providing liquidity to a pool or a swap, as well as the MATIC and the USDC.e to be spent in the process"
+          "value": "The wallet simulates transaction effects before signing for both flows: adding liquidity spends 0.01 POL and estimates receipt of a UNI-V3-POS position, while the swap spends 0.01 POL and estimates receipt of 0.001004 USDC.e."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073487949
+      "lastUpdated": 1791395149079
     },
     {
       "uid": "WSR-VERI-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-6a364a84.jpg", "binance-ios-3.5.2-908b0da9.jpg"]
+          "value": [
+            "binance-ios-3.21.5-ec260dfe.png",
+            "binance-ios-3.21.5-7b0a4d3e.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet doesn't parse EIP-712 objects for well-known contracts and protocols, such as OpenSea Seaport listings, and blocks the ERC-20 Permits."
+          "value": "The wallet renders EIP-712 requests as structured, human-readable fields rather than raw JSON. It shows an ERC-20 Permit with the permit recipient 0xe592427a0aece92de3edee1f18e0157c05861564, Polygon network, and a >999-day signature deadline, and it separately displays structured OpenSea-style consideration fields with a risky-signature warning."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073507358
+      "lastUpdated": 1791394453717
     },
     {
       "uid": "WSR-THRE-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-c0c1e4db.jpg"]
+          "value": [
+            "binance-ios-3.21.5-15829408.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "When scanning a WalletConnect QR code, the wallet displays a message indicating access to view the address and to use enabled networks, but not to suggest transaction approvals."
+          "value": "The wallet's connection dialog states that the dApp may view the public address, but it does not disclose that the dApp can request transaction approvals."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073528397
+      "lastUpdated": 1791392901082
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "binance-ios-3.21.5-e65f596d.png",
+            "binance-ios-3.21.5-5d232b1f.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet requires Face ID for login and does not provide a PIN or password option, so weak-PIN acceptance and PIN-attempt rate limiting are not applicable."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1791391476325
     },
     {
       "uid": "WSR-THRE-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "100%"
+          "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-85464c58.jpg", "binance-ios-3.5.2-60053cbd.jpg"]
+          "value": [
+            "binance-ios-3.21.5-cbcc8359.png",
+            "binance-ios-3.21.5-2c54c0ec.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet warns users when interacting with unknown or untrusted addresses and allows them to add addresses to their address book."
+          "value": "The wallet displays no warning or unknown-address indicator for the fresh recipients in either the WalletConnect dApp transaction (0x8730aeb8fe951cfa6e17f82341ecd95c921fda54) or the direct wallet transaction (0x5f640d16bf02b31d50ae9e20e6faa07170c86181)"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763393432462
+      "lastUpdated": 1795558927247
     },
     {
       "uid": "WSR-THRE-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-3027e6be.jpg"]
+          "value": [
+            "binance-ios-3.21.5-23bd9fc7.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It shows the full URL of this site https://arbitrum-token-bridge-cqjggprvn-offchain-labs.vercel.app/"
+          "value": "The wallet displays the complete dApp origin URL without truncation, wrapping it across lines as https://deploy-preview-12--wallettesting.netlify.app."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073560213
-    },
-    {
-      "uid": "WSR-PERM-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["binance-ios-3.5.2-cbbb838b.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet shows a warning when you are signing EIP-712 if the chain ID does not match the currently active chain."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073581155
+      "lastUpdated": 1791392605743
     },
     {
       "uid": "WSR-PERM-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-a4014aef.jpg"]
+          "value": [
+            "binance-ios-3.21.5-8f43fda4.png",
+            "binance-ios-3.21.5-ba0e7428.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It shows all connected DApps and also the chance to revoke access to them"
+          "value": "The wallet allows users to revoke dApp access, and revocation prevents further RPC requests from the disconnected dApp."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073597074
+      "lastUpdated": 1791393034806
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "binance-ios-3.21.5-ddb68dad.png",
+            "binance-ios-3.21.5-af440a22.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet warns that the EIP-712 signature is not for Polygon when the message chain ID is 122312 and the wallet chain ID is 137, and disables confirmation."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1795558835015
     },
     {
       "uid": "WSR-VERI-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-78c51509.jpg"]
+          "value": [
+            "binance-ios-3.21.5-05feb420.png",
+            "binance-ios-3.21.5-8895bf60.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet includes the contract address, token, effect, allowance, and contract spender address when interacting with 1inch dapp."
+          "value": "The wallet clearly labels both requests as approvals, identifies the tokens as USDC.e and WSRT, displays the unlimited approved amount, and shows the spender address 0xe592427a0aece92de3edee1f18e0157c05861564."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073612009
+      "lastUpdated": 1791395110544
     },
     {
       "uid": "WSR-PERM-009.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "100%"
+          "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-5c86550f.jpg"]
+          "value": [
+            "binance-ios-3.21.5-76f9cdbb.png",
+            "binance-ios-3.21.5-8c0c78f0.png",
+            "binance-ios-3.21.5-fa235361.png",
+            "binance-ios-3.21.5-895b2a75.png",
+            "binance-ios-3.21.5-196beaa2.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Implements Wallet Connect and requires user confirmation before processing each DApp request."
+          "value": "The wallet's through the dapp switch requests to Ethereum Mainnet and zkSync Era completed, but no wallet confirmation prompt is captured, and there is no evidence that switching to a non-approved network was blocked. The disclosed dApp access includes multiple networks rather than a single approved-network configuration, and WalletConnect-path evidence is also missing. Through the embedded browser, the wallet bypasses the switch chain."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763137285681
+      "lastUpdated": 1795581418325
     },
     {
       "uid": "WSR-VERI-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "binance-ios-3.5.2-2f65ef32.jpg",
-            "binance-ios-3.5.2-c77e1913.jpg",
-            "binance-ios-3.5.2-334a2abe.jpg"
+            "binance-ios-3.21.5-47838f4f.png",
+            "binance-ios-3.21.5-62e33caf.png",
+            "binance-ios-3.21.5-f45b5395.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet fails to display the verifyingContract field in the EIP712Domain for the OpenSea contract and blocks the user from signing an ERC-20 Permit."
+          "value": "The wallet does not display the EIP-712 domain or its verifyingContract for the structured signing request, preventing complete inspection of the signing data."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073653290
+      "lastUpdated": 1791394401769
     },
     {
       "uid": "WSR-PERM-007~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-c88102f2.jpg"]
+          "value": [
+            "binance-ios-3.21.5-42c1d57d.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Implements Wallet Connect and requires user confirmation before processing each DApp request."
+          "value": "The wallet surfaced user-rejection prompts for eth_signTypedData_v4, personal_sign, and eth_sendTransaction, but wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, and eth_getEncryptionPublicKey returned unsupported or invalid-request errors rather than confirmation prompts."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073671724
+      "lastUpdated": 1795705378864
     },
     {
       "uid": "WSR-PERM-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "binance-ios-3.5.2-e867961d.jpg",
-            "binance-ios-3.5.2-404318c3.jpg",
-            "binance-ios-3.5.2-c21febf8.jpg"
+            "binance-ios-3.21.5-4c5fece4.png",
+            "binance-ios-3.21.5-3ced0474.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet allows for managing approvals via in-app functionality"
+          "value": "The wallet provides a built-in Approvals manager that lists existing approvals and offers a Batch Revoke action. An unlimited USDC approval is shown for Wallet 1–Account 1 (…a75e) associated with Binance Wallet."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073689098
+      "lastUpdated": 1791392172060
     },
     {
       "uid": "WSR-THRE-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-478d1b5b.jpg"]
+          "value": [
+            "binance-ios-3.21.5-1bda1413.png",
+            "binance-ios-3.21.5-fe166b96.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not display spam tokens, legitimate tokens, or NFTs; this function appears to be broken. It is 100% because, even if it doesn't show legitimate NFTs, it won't display spam NFTs either."
+          "value": "The wallet does not display spam tokens, legitimate tokens, or NFTs; this function appears to be broken. It is 100% because even if it doesn't show legitimate NFTs, it won't display spam NFTs either."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073706949
+      "lastUpdated": 1795559118479
     },
     {
       "uid": "WSR-PHYS-006~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-de1bbef5.jpg"]
+          "value": [
+            "binance-ios-3.21.5-06f09b7f.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet lacks an auto-lock feature and does not lock when the device is locked or when the app is moved to the background."
+          "value": "The wallet doesn't auto-lock after inactivity, when the device is locked, or when the app goes to the background. Security settings have no auto-lock timeout option."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073723611
+      "lastUpdated": 1795558976524
     },
     {
       "uid": "WSR-VERI-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-03348fe4.jpg", "binance-ios-3.5.2-c8f16891.jpg"]
+          "value": [
+            "binance-ios-3.21.5-51f8fe56.png",
+            "binance-ios-3.21.5-fa31c63a.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet allows the user to sign data before reviewing it. The user can click to read the entire message, but the sign button is not disabled."
+          "value": "The wallet enables the Confirm button before the full signing content has been scrolled to the end, including for a long personal message and a structured signing request. This allows approval without reviewing all message details."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073739470
+      "lastUpdated": 1791394591359
     },
     {
       "uid": "WSR-PHYS-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-68cb6b3d.jpg"]
+          "value": [
+            "binance-ios-3.21.5-a2ecb2bc.png",
+            "binance-ios-3.21.5-fa1a2d98.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not include a lock button for manual locking."
+          "value": "The Wallet Settings page has no manual lock control."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073757730
+      "lastUpdated": 1795558878802
     },
     {
       "uid": "WSR-PERM-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-5db778cb.png"]
+          "value": [
+            "binance-ios-3.21.5-62a9d738.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The method \"eth_sign\" does not exist / is not available."
+          "value": "The wallet rejects the eth_sign request by default for address 0x925727561e6AFd1e672cA7E91A7783A79598a75e."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073777950
+      "lastUpdated": 1791394493522
     },
     {
       "uid": "WSR-PHYS-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "binance-ios-3.5.2-d92a94ad.jpg",
-            "binance-ios-3.5.2-12c517bf.jpg",
-            "binance-ios-3.5.2-fb61962e.jpg"
+            "binance-ios-3.21.5-bb16ca0d.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Wallet requires a password to display mnemonics/private keys"
+          "value": "The wallet requires Face ID authentication before displaying the seed phrase; the failed Face ID prompt prevents the secret from being shown."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073793142
+      "lastUpdated": 1791391893184
     },
     {
       "uid": "WSR-PHYS-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["binance-ios-3.5.2-c3451f8c.jpg", "binance-ios-3.5.2-2332da34.jpg"]
+          "value": [
+            "binance-ios-3.21.5-02ea6419.png",
+            "binance-ios-3.21.5-6af35c05.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet displays a very user-friendly interface that demonstrates the application's efforts to prevent users from sharing their mnemonics."
+          "value": "The wallet clearly warns users before revealing seed phrases or private keys, advising secure storage, warning against untrusted websites or applications, and stating that Binance will never request these secrets."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073810696
+      "lastUpdated": 1791391935125
     }
   ]
 }

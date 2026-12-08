@@ -1,0 +1,669 @@
+{
+  "date": "2026-12-07T00:00:00.000Z",
+  "version": "4.1.1",
+  "results": [
+    {
+      "id": "im-token",
+      "platform": "Android",
+      "version": "2.22.0",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 813000,
+          "WSR-VERI": 624500,
+          "WSR-PHYS": 449000,
+          "WSR-THRE": 519000
+        }
+      }
+    },
+    {
+      "id": "token-pocket",
+      "platform": "Android",
+      "version": "2.28.1",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 901000,
+          "WSR-VERI": 653500,
+          "WSR-PHYS": 449000,
+          "WSR-THRE": 124000
+        }
+      }
+    },
+    {
+      "id": "rabby-wallet",
+      "platform": "Android",
+      "version": "0.6.90",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 925000,
+          "WSR-VERI": 803500,
+          "WSR-PHYS": 642000,
+          "WSR-THRE": 239000
+        }
+      }
+    },
+    {
+      "id": "gem",
+      "platform": "Android",
+      "version": "2.114.10",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 925000,
+          "WSR-VERI": 536500,
+          "WSR-PHYS": 254000,
+          "WSR-THRE": 187000
+        }
+      }
+    },
+    {
+      "id": "binance",
+      "platform": "Android",
+      "version": "3.21.1",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 692000,
+          "WSR-VERI": 653500,
+          "WSR-PHYS": 614000,
+          "WSR-THRE": 393000
+        }
+      }
+    },
+    {
+      "id": "1inch",
+      "platform": "Android",
+      "version": "2.22.1",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 850000,
+          "WSR-VERI": 466000,
+          "WSR-PHYS": 553000,
+          "WSR-THRE": 494000
+        }
+      }
+    },
+    {
+      "id": "bitget",
+      "platform": "Android",
+      "version": "9.64.0",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 850000,
+          "WSR-VERI": 678000,
+          "WSR-PHYS": 614000,
+          "WSR-THRE": 506000
+        }
+      }
+    },
+    {
+      "id": "phantom",
+      "platform": "Android",
+      "version": "26.29.0",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 925000,
+          "WSR-VERI": 671000,
+          "WSR-PHYS": 553000,
+          "WSR-THRE": 330000
+        }
+      }
+    },
+    {
+      "id": "okto",
+      "platform": "Android",
+      "version": "3.79.001",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 775000,
+          "WSR-VERI": 112500,
+          "WSR-PHYS": 360000,
+          "WSR-THRE": 112000
+        }
+      }
+    },
+    {
+      "id": "coin-98",
+      "platform": "Android",
+      "version": "16.15.3",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 724000,
+          "WSR-VERI": 137000,
+          "WSR-PHYS": 553000,
+          "WSR-THRE": 531000
+        }
+      }
+    },
+    {
+      "id": "uniswap",
+      "platform": "Android",
+      "version": "1.83",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 906000,
+          "WSR-VERI": 624500,
+          "WSR-PHYS": 360000,
+          "WSR-THRE": 569000
+        }
+      }
+    },
+    {
+      "id": "coin-wallet",
+      "platform": "Android",
+      "version": "6.29.1",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 807000,
+          "WSR-VERI": 258500,
+          "WSR-PHYS": 614000,
+          "WSR-THRE": 318000
+        }
+      }
+    },
+    {
+      "id": "fox",
+      "platform": "Android",
+      "version": "5.5.25",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 901000,
+          "WSR-VERI": 529500,
+          "WSR-PHYS": 449000,
+          "WSR-THRE": 138000
+        }
+      }
+    },
+    {
+      "id": "coinbase-wallet",
+      "platform": "Android",
+      "version": "30.13.0",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 968000,
+          "WSR-VERI": 441500,
+          "WSR-PHYS": 449000,
+          "WSR-THRE": 255000
+        }
+      }
+    },
+    {
+      "id": "trust-wallet",
+      "platform": "Android",
+      "version": "26.38.10",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 949000,
+          "WSR-VERI": 174500,
+          "WSR-PHYS": 807000,
+          "WSR-THRE": 442000
+        }
+      }
+    },
+    {
+      "id": "unstoppable-wallet",
+      "platform": "Android",
+      "version": "0.51.1",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 874000,
+          "WSR-VERI": 119500,
+          "WSR-PHYS": 447000,
+          "WSR-THRE": 393000
+        }
+      }
+    },
+    {
+      "id": "zerion",
+      "platform": "Android",
+      "version": "4.16.1",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 807000,
+          "WSR-VERI": 733000,
+          "WSR-PHYS": 614000,
+          "WSR-THRE": 379000
+        }
+      }
+    },
+    {
+      "id": "rainbow",
+      "platform": "Android",
+      "version": "2.0.45",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 775000,
+          "WSR-VERI": 554000,
+          "WSR-PHYS": 525000,
+          "WSR-THRE": 255000
+        }
+      }
+    },
+    {
+      "id": "one-key",
+      "platform": "Android",
+      "version": "6.5.3",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 824000,
+          "WSR-VERI": 891500,
+          "WSR-PHYS": 642000,
+          "WSR-THRE": 683000
+        }
+      }
+    },
+    {
+      "id": "zengo",
+      "platform": "Android",
+      "version": "10.3.1",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 906000,
+          "WSR-VERI": 262500,
+          "WSR-PHYS": 614000,
+          "WSR-THRE": 0
+        }
+      }
+    },
+    {
+      "id": "bridge-wallet",
+      "platform": "Android",
+      "version": "1.72.208",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 714000,
+          "WSR-VERI": 108500,
+          "WSR-PHYS": 553000,
+          "WSR-THRE": 318000
+        }
+      }
+    },
+    {
+      "id": "metamask",
+      "platform": "Android",
+      "version": "8.11.0",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 1000000,
+          "WSR-VERI": 803500,
+          "WSR-PHYS": 746000,
+          "WSR-THRE": 519000
+        }
+      }
+    },
+    {
+      "id": "kraken-wallet",
+      "platform": "Android",
+      "version": "2.3.0",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 807000,
+          "WSR-VERI": 357500,
+          "WSR-PHYS": 807000,
+          "WSR-THRE": 457000
+        }
+      }
+    },
+    {
+      "id": "okx",
+      "platform": "Android",
+      "version": "6.188.0",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 693000,
+          "WSR-VERI": 708500,
+          "WSR-PHYS": 614000,
+          "WSR-THRE": 569000
+        }
+      }
+    },
+    {
+      "id": "cake",
+      "platform": "Android",
+      "version": "6.5.4",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 650000,
+          "WSR-VERI": 357500,
+          "WSR-PHYS": 525000,
+          "WSR-THRE": 379000
+        }
+      }
+    },
+    {
+      "id": "family",
+      "platform": "iOS",
+      "version": "0.2.9",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 818000,
+          "WSR-VERI": 137000,
+          "WSR-PHYS": 718000,
+          "WSR-THRE": 351000
+        }
+      }
+    },
+    {
+      "id": "im-token",
+      "platform": "iOS",
+      "version": "2.23.0.9738",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 813000,
+          "WSR-VERI": 624500,
+          "WSR-PHYS": 449000,
+          "WSR-THRE": 519000
+        }
+      }
+    },
+    {
+      "id": "gem",
+      "platform": "iOS",
+      "version": "2.114.70",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 925000,
+          "WSR-VERI": 536500,
+          "WSR-PHYS": 343000,
+          "WSR-THRE": 187000
+        }
+      }
+    },
+    {
+      "id": "cake",
+      "platform": "iOS",
+      "version": "6.5.4",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 807000,
+          "WSR-VERI": 357500,
+          "WSR-PHYS": 525000,
+          "WSR-THRE": 379000
+        }
+      }
+    },
+    {
+      "id": "metamask",
+      "platform": "iOS",
+      "version": "8.22.0",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 1000000,
+          "WSR-VERI": 803500,
+          "WSR-PHYS": 746000,
+          "WSR-THRE": 582000
+        }
+      }
+    },
+    {
+      "id": "unstoppable-wallet",
+      "platform": "iOS",
+      "version": "0.53.1",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 906000,
+          "WSR-VERI": 207500,
+          "WSR-PHYS": 193000,
+          "WSR-THRE": 138000
+        }
+      }
+    },
+    {
+      "id": "rabby-wallet",
+      "platform": "iOS",
+      "version": "0.6.92",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 925000,
+          "WSR-VERI": 803500,
+          "WSR-PHYS": 642000,
+          "WSR-THRE": 239000
+        }
+      }
+    },
+    {
+      "id": "coin-98",
+      "platform": "iOS",
+      "version": "16.15.5",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 724000,
+          "WSR-VERI": 404000,
+          "WSR-PHYS": 553000,
+          "WSR-THRE": 213000
+        }
+      }
+    },
+    {
+      "id": "mew-wallet",
+      "platform": "iOS",
+      "version": "4.2.0",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 649000,
+          "WSR-VERI": 24500,
+          "WSR-PHYS": 614000,
+          "WSR-THRE": 138000
+        }
+      }
+    },
+    {
+      "id": "bitget",
+      "platform": "iOS",
+      "version": "9.65.1",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 850000,
+          "WSR-VERI": 766000,
+          "WSR-PHYS": 614000,
+          "WSR-THRE": 506000
+        }
+      }
+    },
+    {
+      "id": "token-pocket",
+      "platform": "iOS",
+      "version": "2.29.0",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 901000,
+          "WSR-VERI": 653500,
+          "WSR-PHYS": 449000,
+          "WSR-THRE": 124000
+        }
+      }
+    },
+    {
+      "id": "coin-wallet",
+      "platform": "iOS",
+      "version": "6.33.0",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 807000,
+          "WSR-VERI": 258500,
+          "WSR-PHYS": 614000,
+          "WSR-THRE": 63000
+        }
+      }
+    },
+    {
+      "id": "rainbow",
+      "platform": "iOS",
+      "version": "2.0.50",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 775000,
+          "WSR-VERI": 554000,
+          "WSR-PHYS": 525000,
+          "WSR-THRE": 255000
+        }
+      }
+    },
+    {
+      "id": "uniswap",
+      "platform": "iOS",
+      "version": "1.87.0",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 906000,
+          "WSR-VERI": 624500,
+          "WSR-PHYS": 360000,
+          "WSR-THRE": 569000
+        }
+      }
+    },
+    {
+      "id": "binance",
+      "platform": "iOS",
+      "version": "3.21.5",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 692000,
+          "WSR-VERI": 653500,
+          "WSR-PHYS": 614000,
+          "WSR-THRE": 520000
+        }
+      }
+    },
+    {
+      "id": "okto",
+      "platform": "iOS",
+      "version": "3.79.001",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 775000,
+          "WSR-VERI": 112500,
+          "WSR-PHYS": 360000,
+          "WSR-THRE": 112000
+        }
+      }
+    },
+    {
+      "id": "kraken-wallet",
+      "platform": "iOS",
+      "version": "2.4.0",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 807000,
+          "WSR-VERI": 269500,
+          "WSR-PHYS": 807000,
+          "WSR-THRE": 520000
+        }
+      }
+    },
+    {
+      "id": "1inch",
+      "platform": "iOS",
+      "version": "4.17.1",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 807000,
+          "WSR-VERI": 733000,
+          "WSR-PHYS": 629000,
+          "WSR-THRE": 569000
+        }
+      }
+    },
+    {
+      "id": "okx",
+      "platform": "iOS",
+      "version": "6.191.0",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 818000,
+          "WSR-VERI": 708500,
+          "WSR-PHYS": 614000,
+          "WSR-THRE": 569000
+        }
+      }
+    },
+    {
+      "id": "zerion",
+      "platform": "iOS",
+      "version": "5.2.0",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 850000,
+          "WSR-VERI": 733000,
+          "WSR-PHYS": 525000,
+          "WSR-THRE": 304000
+        }
+      }
+    },
+    {
+      "id": "coinbase-wallet",
+      "platform": "iOS",
+      "version": "30.14",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 968000,
+          "WSR-VERI": 199000,
+          "WSR-PHYS": 449000,
+          "WSR-THRE": 255000
+        }
+      }
+    },
+    {
+      "id": "bridge-wallet",
+      "platform": "iOS",
+      "version": "1.72",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 807000,
+          "WSR-VERI": 108500,
+          "WSR-PHYS": 553000,
+          "WSR-THRE": 318000
+        }
+      }
+    },
+    {
+      "id": "phantom",
+      "platform": "iOS",
+      "version": "26.43.0",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 925000,
+          "WSR-VERI": 671000,
+          "WSR-PHYS": 553000,
+          "WSR-THRE": 330000
+        }
+      }
+    },
+    {
+      "id": "one-key",
+      "platform": "iOS",
+      "version": "6.7.1",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 824000,
+          "WSR-VERI": 891500,
+          "WSR-PHYS": 642000,
+          "WSR-THRE": 746000
+        }
+      }
+    },
+    {
+      "id": "trust-wallet",
+      "platform": "iOS",
+      "version": "26.38.10",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 850000,
+          "WSR-VERI": 174500,
+          "WSR-PHYS": 807000,
+          "WSR-THRE": 442000
+        }
+      }
+    },
+    {
+      "id": "fox",
+      "platform": "iOS",
+      "version": "5.5.27",
+      "scores": {
+        "categories": {
+          "WSR-PERM": 901000,
+          "WSR-VERI": 529500,
+          "WSR-PHYS": 360000,
+          "WSR-THRE": 138000
+        }
+      }
+    }
+  ]
+}

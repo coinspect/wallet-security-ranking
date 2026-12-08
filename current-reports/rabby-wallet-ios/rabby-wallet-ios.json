@@ -1,9 +1,9 @@
 {
-  "round": "2025-09-22",
+  "round": "2026-12-07",
   "wallet": "Rabby Wallet",
   "platform": "Ios",
-  "version": "0.6.41",
-  "date": "2025-12-03T21:55:33.249Z",
+  "version": "0.6.92",
+  "date": "2026-12-07T00:00:00.000Z",
   "walletUID": "rabby-wallet-ios",
   "walletMakerUID": "rabby-wallet",
   "scores": {
@@ -46,10 +46,10 @@
         "checkResults": [
           {
             "checkUID": "WSR-PHYS-001.v1",
-            "result": 0
+            "result": 100
           },
           {
-            "checkUID": "WSR-PHYS-002.v1",
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
             "result": 0
           },
           {
@@ -58,7 +58,7 @@
           },
           {
             "checkUID": "WSR-PHYS-004.v1",
-            "result": 0
+            "result": 100
           },
           {
             "checkUID": "WSR-PHYS-005.v1",
@@ -83,14 +83,14 @@
           },
           {
             "checkUID": "WSR-PERM-001.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-PERM-003.v1",
             "result": 100
           },
           {
             "checkUID": "WSR-PERM-004.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-PERM-003.v1",
             "result": 100
           },
           {
@@ -119,7 +119,7 @@
             "result": 100
           },
           {
-            "checkUID": "WSR-THRE-002.v1",
+            "checkUID": "WSR-THRE-002.v2",
             "result": 0
           },
           {
@@ -132,7 +132,7 @@
           },
           {
             "checkUID": "WSR-THRE-005.v1",
-            "result": 100
+            "result": 0
           },
           {
             "checkUID": "WSR-THRE-006.v1",
@@ -151,564 +151,734 @@
       "uid": "WSR-VERI-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-417eccbe.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-9781edb3.png",
+            "rabby-wallet-ios-0.6.92-652fbf22.png",
+            "rabby-wallet-ios-0.6.92-170a4480.png",
+            "rabby-wallet-ios-0.6.92-cc8a327b.png",
+            "rabby-wallet-ios-0.6.92-5077611e.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "With the dApp, the wallet rejects requests containing addresses with invalid checksums. It does not process transactions with improperly formatted addresses. However, the \"Send\" button of the app allows sending a transaction with an invalid checksum. When performing the transaction with WalletConnect, the wallet corrected the address and allowed the transaction to be sent."
+          "value": "The wallet allowed the transactions to proceed, but the documented recipient was converted to an all-lowercase address (0x02970ea171a97eb0d627cb7ec9abac308253c716), which is not an invalid mixed-case EIP-55 checksum; therefore, checksum-warning behavior was not validly tested."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073195124
+      "lastUpdated": 1792015983930
     },
     {
       "uid": "WSR-PHYS-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-df6b1f2a.png", "rabby-wallet-ios-0.6.41-116a9b0f.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-e4c177df.png",
+            "rabby-wallet-ios-0.6.92-b8a80e02.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet prevents screenshot capture. Attempted screenshots result in a solid-colored image with a \"Safety Alert\", protecting sensitive data. However, copying is allowed, and the copied information remains in the clipboard for over a minute without a warning. After entering the password, the next screenshot is the solid-colored image"
+          "value": "The wallet alerts users about taking screenshots and copying the mnemonics."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073281719
+      "lastUpdated": 1782252915762
     },
     {
       "uid": "WSR-PERM-010~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-f4a2185e.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-a2cbd74d.png",
+            "rabby-wallet-ios-0.6.92-2496048c.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet includes an embedded browser. It prompts users for confirmation before processing each DApp request."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073303071
+      "lastUpdated": 1792521043985
     },
     {
       "uid": "WSR-PERM-002~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-193aebe3.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-ea80e022.png",
+            "rabby-wallet-ios-0.6.92-c6c9ad8b.png",
+            "rabby-wallet-ios-0.6.92-55c3cba7.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "When attempting to test with the delayed RUN AUTH button, locking the wallet causes the connection with the dApp to break. It displays a success alert for adding chain methods but doesn't execute these changes within the wallet."
+          "value": "When testing with the delayed RUN AUTH button, the requests bypass the wallet's locked state and display personal_sign and signTypedData requests, requiring Face ID confirmation."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073324588
+      "lastUpdated": 1796069515498
     },
     {
       "uid": "WSR-THRE-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-91a90acd.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-1b43ec8f.png",
+            "rabby-wallet-ios-0.6.92-23d0fa40.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet informs users when they are interacting with well-known, verified URLs (DApps) with a level of site popularity like Uniswap"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073341961
+      "lastUpdated": 1782276382725
     },
     {
-      "uid": "WSR-THRE-002.v1",
+      "uid": "WSR-THRE-002.v2",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-5647b1ae.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-0c96b8b6.png",
+            "rabby-wallet-ios-0.6.92-327a869c.png",
+            "rabby-wallet-ios-0.6.92-7876c629.png",
+            "rabby-wallet-ios-0.6.92-d6719b5a.png",
+            "rabby-wallet-ios-0.6.92-0951a806.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not alert users about interactions with known phishing or scam addresses."
+          "value": "The wallet neither warns, flags, nor blocks the transaction for neither the malicious or poisoned/lookalike addresses."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073368191
-    },
-    {
-      "uid": "WSR-PHYS-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-dfcd25e0.jpg", "rabby-wallet-ios-0.6.41-e31c88be.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "Allows weak passwords (e.g., 12345678) and doesn't block further attempts after the fifth failed password attempt. Face ID can be enabled; however, it is not exclusive, as users can still enter the password at any time."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073390977
+      "lastUpdated": 1792016305041
     },
     {
       "uid": "WSR-PERM-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-bf08ff07.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-02b9a782.png",
+            "rabby-wallet-ios-0.6.92-73658658.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet doesn't warn users of domain or scheme mismatches when signing an EIP-4361 message."
+          "value": "The wallet warns that the SIWE request for https://opensea.io is not associated with the requesting website and requires the alert to be processed before signing."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073439199
+      "lastUpdated": 1795096198100
     },
     {
       "uid": "WSR-THRE-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-9cb29ea0.jpg", "rabby-wallet-ios-0.6.41-9dbddffb.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-992d77a4.png",
+            "rabby-wallet-ios-0.6.92-8584df19.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet doesn't alert about connections to unknown dApps or known phishing DApps. For example in the screenshots,https://main--wallettesting.netlify.app and https://arbitrum-token-bridge-cqjggprvn-offchain-labs.vercel.app/"
+          "value": "The wallet doesn't alert about connections to unknown dApps or known phishing DApps. For example in the screenshots, chainbank-network.pages.dev and https://master--ethereumorg.netlify.app/start/"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073456176
+      "lastUpdated": 1782276603675
     },
     {
       "uid": "WSR-VERI-002.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "50%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-2daf73f4.jpg", "rabby-wallet-ios-0.6.41-5cecfc19.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-cf43744a.png",
+            "rabby-wallet-ios-0.6.92-bff4bce2.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet omits clickable links during the transaction sending process, but not in the transaction history."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073474354
+      "lastUpdated": 1782315090365
     },
     {
       "uid": "WSR-VERI-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-216108c0.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-e77adb13.png",
+            "rabby-wallet-ios-0.6.92-ce5804c8.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet clearly displays the NFT received when contributing liquidity to a pool, as well as the incomes and outcomes when performing a swap."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073487949
+      "lastUpdated": 1792016673278
     },
     {
       "uid": "WSR-VERI-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-efccd603.jpg", "rabby-wallet-ios-0.6.41-4ec6145c.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-a56f81c4.png",
+            "rabby-wallet-ios-0.6.92-224cbfdd.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet parses EIP-712 objects for well-known contracts/protocols, like detailing Opensea Seaport listings or ERC-20 Permits"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073507358
+      "lastUpdated": 1782315762520
     },
     {
       "uid": "WSR-THRE-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-6163d9d0.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-3132b536.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet does not display the permissions granted to DApps during the connection process."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073528397
+      "lastUpdated": 1782276691567
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-ios-0.6.92-4b91c70d.png",
+            "rabby-wallet-ios-0.6.92-21c6a267.png",
+            "rabby-wallet-ios-0.6.92-38fb72ce.png",
+            "rabby-wallet-ios-0.6.92-d81a1840.png",
+            "rabby-wallet-ios-0.6.92-0a5d62b6.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "Face ID is enabled by default and is the primary unlock method. The fallback password is easy to guess (1-8), with no rate limiting after the 5th failed attempt."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1795705082488
     },
     {
       "uid": "WSR-THRE-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "100%"
+          "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-9f0a6a1d.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-4351e62d.png",
+            "rabby-wallet-ios-0.6.92-d88de1fc.png",
+            "rabby-wallet-ios-0.6.92-6965cc12.png",
+            "rabby-wallet-ios-0.6.92-21662b76.png",
+            "rabby-wallet-ios-0.6.92-a7f6e958.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet alerts users when interacting with unfamiliar or untrusted addresses. It prevents signing transactions after users dismiss these warnings."
+          "value": "The wallet alerts users when interacting with unfamiliar or untrusted addresses, but it's a fake warning. It prevents users from signing transactions after they dismiss these warnings"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763393432462
+      "lastUpdated": 1795540972880
     },
     {
       "uid": "WSR-THRE-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-cda46726.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-bda4fd13.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet displays the DApp origin URL in the 'Connect' dialog."
+          "value": "The wallet displays the DApp origin URL \"https://master--ethereumorg.netlify.app\" in the 'Connect' dialog."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073560213
-    },
-    {
-      "uid": "WSR-PERM-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-2ec40836.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet refuses to attempt to sign an EIP-712 object with a chainId that does not match the currently active chain."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073581155
+      "lastUpdated": 1795100477308
     },
     {
       "uid": "WSR-PERM-004.v1",
       "inputs": [
         {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-ios-0.6.92-883b821e.png",
+            "rabby-wallet-ios-0.6.92-b12b8409.png",
+            "rabby-wallet-ios-0.6.92-8ae5d213.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet allows only one active dApp connection. Connecting another dApp disconnects the previous one. For WalletConnect, it does not show the connected dApp or provide a disconnect option. It only shows the connected dApp and allows disconnection in the embedded browser."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1795540940312
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-5ae1ca12.jpg", "rabby-wallet-ios-0.6.41-3e76979f.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-b123d3ae.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not display a list of all connected dApps but allows users to revoke access directly within each dApp."
+          "value": "The wallet refuses to attempt to sign an EIP-712 object with a chainId that does not match the currently active chain."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073597074
+      "lastUpdated": 1792521227677
     },
     {
       "uid": "WSR-VERI-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-582148ff.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-de9364f2.png",
+            "rabby-wallet-ios-0.6.92-dad18bed.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "Includes the contract address in Token Approval (\"view Raw\" button), the token, effect, allowance, and contract spender address."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073612009
+      "lastUpdated": 1792016721683
     },
     {
       "uid": "WSR-PERM-009.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-e3643ebf.jpg", "rabby-wallet-ios-0.6.41-139ad39a.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-90855a1f.png",
+            "rabby-wallet-ios-0.6.92-1a9f931d.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Does not require user confirmation before processing the switchChain method, and the connect dialog shows the connected chain."
+          "value": "Does not require user confirmation before processing the switchChain method, and the connect dialog shows the connected chain. With an embedded browser, switched from Polygon to Ethereum without a prompt."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763137285681
+      "lastUpdated": 1796070835583
     },
     {
       "uid": "WSR-VERI-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "rabby-wallet-ios-0.6.41-0264340c.jpg",
-            "rabby-wallet-ios-0.6.41-35ac4e9f.jpg",
-            "rabby-wallet-ios-0.6.41-a23d2ace.jpg"
+            "rabby-wallet-ios-0.6.92-aa878111.png",
+            "rabby-wallet-ios-0.6.92-794831f1.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "There is a verification contract present in the displayed object, and it does not truncate large input messages during a personal signature."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073653290
+      "lastUpdated": 1782315434160
     },
     {
       "uid": "WSR-PERM-007~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-97d85bf8.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-95f2245c.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet implements Wallet Connect through the embedded browser and requires user confirmation before processing each DApp request to the following RPC endpoints. It displays a success alert for adding chain methods but doesn't execute these changes within the wallet."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073671724
+      "lastUpdated": 1792521091753
     },
     {
       "uid": "WSR-PERM-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-ca430a8e.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-c5ab306a.png",
+            "rabby-wallet-ios-0.6.92-604ec46c.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet can clearly list and revoke token approvals via in-app functionality."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073689098
+      "lastUpdated": 1782277016042
     },
     {
       "uid": "WSR-THRE-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-7e1bfdf8.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-0c597e5d.png",
+            "rabby-wallet-ios-0.6.92-8e973ba5.png",
+            "rabby-wallet-ios-0.6.92-f4c5679f.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet by default doesn't hides spam tokens, legitimate tokens, or NFTs;"
+          "value": "The wallet displays spam NFTs by default, but only shows legitimate tokens"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073706949
+      "lastUpdated": 1795101014463
     },
     {
       "uid": "WSR-PHYS-006~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-c5b0d8e6.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-c51442f6.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet does not automatically lock after 1 minute of inactivity when the device gets locked, or when the app is moved to background execution. While you can set an auto-lock time, the minimum duration is 5 minutes. It will automatically lock after 24 hours of inactivity."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073723611
+      "lastUpdated": 1782250591502
     },
     {
       "uid": "WSR-VERI-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "rabby-wallet-ios-0.6.41-bf5fbb74.jpg",
-            "rabby-wallet-ios-0.6.41-3f8f1ed6.jpg",
-            "rabby-wallet-ios-0.6.41-10c8465d.jpg"
+            "rabby-wallet-ios-0.6.92-394dc6c8.png",
+            "rabby-wallet-ios-0.6.92-c6127ea0.png",
+            "rabby-wallet-ios-0.6.92-d3bc43ae.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet displays truncated message content. The sign button is immediately available without the need to review the entire message."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073739470
+      "lastUpdated": 1782315977200
     },
     {
       "uid": "WSR-PHYS-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-9a483f00.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-b5786f36.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet lacks a manual lock feature. Instead, it offers a \"Delete account\" button."
+          "value": "The wallet includes a manual lock feature."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073757730
+      "lastUpdated": 1782250521926
     },
     {
       "uid": "WSR-PERM-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-4eacd097.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-9d8e539a.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The 'eth_sign' method is disabled by default"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073777950
+      "lastUpdated": 1792521196056
     },
     {
       "uid": "WSR-PHYS-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-ios-0.6.41-f014a47d.jpg", "rabby-wallet-ios-0.6.41-2dd6eded.jpg"]
+          "value": [
+            "rabby-wallet-ios-0.6.92-09a2f657.png",
+            "rabby-wallet-ios-0.6.92-7b31656b.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "After clicking the 'Backup Seed Phrase' button, the wallet requires a password to display the mnemonics or private keys."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073793142
+      "lastUpdated": 1782251971739
     },
     {
       "uid": "WSR-PHYS-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "rabby-wallet-ios-0.6.41-cc954958.jpg",
-            "rabby-wallet-ios-0.6.41-136ae026.png",
-            "rabby-wallet-ios-0.6.41-e531777b.png"
+            "rabby-wallet-ios-0.6.92-cb54b529.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "After the confirm button and under solid color, there is a \"Safety Alert\" and above the mnemonics display, there is a warning about the risks of sharing mnemonics and private keys. The wallet alerts users about taking screenshots and sharing mnemonics but doesn't warn against copying the mnemonics."
+          "value": "After the confirm button, there is a \"Safety Alert\" and above the mnemonics display, there is a warning about the risks of sharing mnemonics and private keys."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073810696
+      "lastUpdated": 1782252563702
     }
   ]
 }

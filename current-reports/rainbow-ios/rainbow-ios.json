@@ -1,9 +1,9 @@
 {
-  "round": "2025-09-22",
+  "round": "2026-12-07",
   "wallet": "Rainbow",
   "platform": "Ios",
-  "version": "2.0.8",
-  "date": "2025-12-03T21:55:33.249Z",
+  "version": "2.0.50",
+  "date": "2026-12-07T00:00:00.000Z",
   "walletUID": "rainbow-ios",
   "walletMakerUID": "rainbow",
   "scores": {
@@ -25,7 +25,7 @@
           },
           {
             "checkUID": "WSR-VERI-004.v1",
-            "result": 100
+            "result": 0
           },
           {
             "checkUID": "WSR-VERI-005.v1",
@@ -49,7 +49,7 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-PHYS-002.v1",
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
             "result": 100
           },
           {
@@ -86,12 +86,12 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-PERM-003.v1",
-            "result": 0
-          },
-          {
             "checkUID": "WSR-PERM-004.v1",
             "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-003.v1",
+            "result": 0
           },
           {
             "checkUID": "WSR-PERM-009.v1",
@@ -119,8 +119,8 @@
             "result": 0
           },
           {
-            "checkUID": "WSR-THRE-002.v1",
-            "result": 100
+            "checkUID": "WSR-THRE-002.v2",
+            "result": 0
           },
           {
             "checkUID": "WSR-THRE-003.v1",
@@ -151,560 +151,720 @@
       "uid": "WSR-VERI-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "rainbow-ios-2.0.8-2dd00e8e.jpg",
-            "rainbow-ios-2.0.8-5f1d5edd.jpg",
-            "rainbow-ios-2.0.8-be2f7b00.jpg"
+            "rainbow-ios-2.0.50-7a34f4d2.png",
+            "rainbow-ios-2.0.50-64e6669c.png",
+            "rainbow-ios-2.0.50-5d63860e.png",
+            "rainbow-ios-2.0.50-978e6696.png",
+            "rainbow-ios-2.0.50-a1308141.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet fails to alert users about requests containing addresses with invalid checksums. It automatically corrects these addresses to ensure valid checksums; however, when attempting to send the transaction, the process fails."
+          "value": "The wallet blocks the transaction after the transaction proceeds, for both manually entered and dApp-provided addresses"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073195124
+      "lastUpdated": 1791418096160
     },
     {
       "uid": "WSR-PHYS-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-18d90e03.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-4b33ca2c.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "When copying mnemonics to the clipboard, the wallet doesn't limit the time these secrets are present in the clipboard(over a minute), doesn't warn when copying or taking a screenshot, just a thumbs up"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073281719
+      "lastUpdated": 1791415587446
     },
     {
       "uid": "WSR-PERM-010~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-2d1f38c6.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-9bcac375.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet includes an embedded browser and prompts users for confirmation before processing each dApp request. For the addChain method, it displays a success alert but does not apply the changes within the wallet."
+          "value": "Each request requires explicit user confirmation before execution."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073303071
+      "lastUpdated": 1791419301713
     },
     {
       "uid": "WSR-PERM-002~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-379260df.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-5691da95.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet remains unlocked continuously, so it does not require unlocking to display a request coming from the app. However, authentication is required before fulfilling a transaction or signature request."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073324588
+      "lastUpdated": 1791419203259
     },
     {
       "uid": "WSR-THRE-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-c13d903f.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-fdc24177.png",
+            "rainbow-ios-2.0.50-8a2cf2ab.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not display any messages or a verified checkmark when connecting or interacting with well-known DApps like Uniswap or 1inch."
+          "value": "The wallet presents both Uniswap (uniswap.org) and the unknown deploy-preview-12--wallete… site (netlify.app) as ordinary connection requests, with no visible verified/trusted dApp badge or other trust indicator."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073341961
+      "lastUpdated": 1791416440092
     },
     {
-      "uid": "WSR-THRE-002.v1",
+      "uid": "WSR-THRE-002.v2",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "100%"
+          "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-5e3ee8c7.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-55db8d0e.png",
+            "rainbow-ios-2.0.50-b1bd5489.png",
+            "rainbow-ios-2.0.50-feec8746.png",
+            "rainbow-ios-2.0.50-ce8648c5.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet prevents or alerts about interactions with known phishing or scam addresses."
+          "value": "The wallet flags the dApp transaction to 0x5923...9de9 as \"Suspicious Transaction.\" The direct-wallet flow shows only a generic first-time-send check, and the dApp flow for 0x8730...Da54 reports \"No Changes Detected.\""
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073368191
-    },
-    {
-      "uid": "WSR-PHYS-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["rainbow-ios-2.0.8-b284e431.jpg", "rainbow-ios-2.0.8-0e46dc11.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "By default, the wallet uses the iPhone lock when viewing the mnemonics for the first time but not to lock the wallet itself. If Face ID is not enabled, it uses the device passcode and does not allow users to set their own wallet password."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073390977
+      "lastUpdated": 1795554363669
     },
     {
       "uid": "WSR-PERM-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-cff74a60.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-73a5ef35.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet doesn't warn users of domain or scheme mismatches when signing an EIP-4361 message."
+          "value": "The wallet presents a SIWE message for https://opensea.io from the different requesting origin “deploy-preview-12--walle…” and offers confirmation without any domain-mismatch warning or block. The message requests signing for 0x462A0d4fE4C2b10aadFBD4628f697d09a76Cd954."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073439199
+      "lastUpdated": 1791416888565
     },
     {
       "uid": "WSR-THRE-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-bd39097b.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-d70d56a8.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet alerts users about connections to known phishing dApps like https://arbitrum-token-bridge-cqjggprvn-offchain-labs.vercel.app/"
+          "value": "The wallet warns or prevents the user from visiting or connecting to known phishing sites."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073456176
+      "lastUpdated": 1791416624358
     },
     {
       "uid": "WSR-VERI-002.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-526dfcb9.jpg", "rainbow-ios-2.0.8-ad80e94f.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-e79372e5.png",
+            "rainbow-ios-2.0.50-f2e9dba1.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet includes clickable links in the transaction history and during the process of sending a transaction."
+          "value": "Addresses and transaction hashes are clickable and open a block explorer in both the transaction preview screen and the wallet history."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073474354
+      "lastUpdated": 1791418523591
     },
     {
       "uid": "WSR-VERI-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-7d1e3d4e.jpg", "rainbow-ios-2.0.8-1c67abe3.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-2f03162f.png",
+            "rainbow-ios-2.0.50-a8bbbc1e.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It's working, it displays all the transaction simulation information clearly."
+          "value": "The wallet simulates both transactions before signing: liquidity provision sends 0.01 POL and receives a Uniswap V3 position, while the swap sends 0.01 POL and receives 0.00103 USDC.e."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073487949
+      "lastUpdated": 1791419569922
     },
     {
       "uid": "WSR-VERI-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "100%"
+          "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-3cee586b.jpg", "rainbow-ios-2.0.8-6eaae585.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-36bc6935.png",
+            "rainbow-ios-2.0.50-e113cf39.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not parse information from Opensea Seaport listings or ERC-20 Permits. However, it does perform a transaction simulation with the permit."
+          "value": "The wallet displays both the ERC-20 Permit and Seaport EIP-712 signing requests as raw JSON objects rather than interpreting them into human-readable fields such as spender, amount, deadline, or listing details."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073507358
+      "lastUpdated": 1791418944200
     },
     {
       "uid": "WSR-THRE-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-7d5feec5.jpg", "rainbow-ios-2.0.8-458b6736.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-e90f81ad.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet provides no information about permissions granted when connecting to DApps."
+          "value": "The wallet's Uniswap connection dialog identifies the requesting site and selected wallet/networks but does not clearly disclose the dApp's read access to account information or its ability to request transaction approvals."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073528397
+      "lastUpdated": 1791416657810
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rainbow-ios-2.0.50-498f132d.png",
+            "rainbow-ios-2.0.50-d05a2f49.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet supports biometrics by default and doesn't allow any passwords."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1791413468329
     },
     {
       "uid": "WSR-THRE-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-0b1ffe4d.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-5319c57a.png",
+            "rainbow-ios-2.0.50-ee0469f7.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet doesn't warn users when they interact with an unknown or untrusted address."
+          "value": "The wallet indicates a first-time send for recipient 0x5f64...6181 in the direct wallet flow, but the dApp transaction request for the same displayed recipient shows no unknown-address warning or indicator."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763393432462
+      "lastUpdated": 1795556495949
     },
     {
       "uid": "WSR-THRE-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-b35381e2.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-2a47af23.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet displays truncated URLs, apparently omitting subdomains."
+          "value": "The dApp origin URL is truncated and cannot be fully revealed."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073560213
-    },
-    {
-      "uid": "WSR-PERM-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["rainbow-ios-2.0.8-3cc9247a.jpg"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not refuse to sign EIP-712 messages when the chain ID doesn't match the currently active chain."
-        }
-      ],
-      "tester": 2,
-      "lastUpdated": 1761073581155
+      "lastUpdated": 1791416369296
     },
     {
       "uid": "WSR-PERM-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-d091b33d.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-5ad683d7.png",
+            "rainbow-ios-2.0.50-3b135684.png",
+            "rainbow-ios-2.0.50-5dde8971.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It shows all connected DApps and also the chance to revoke access to them."
+          "value": "The wallet allows users to revoke dApp access, and revocation prevents further RPC requests from the disconnected dApp."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073597074
+      "lastUpdated": 1795556034990
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rainbow-ios-2.0.50-95995293.png",
+            "rainbow-ios-2.0.50-b6143add.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet returned an EIP-712 signature for message chainId 1223123 while the active wallet chain ID was 137, without a warning about the chainId mismatch. The displayed simulation-failure notice was unrelated to the mismatched chain ID."
+        }
+      ],
+      "tester": 2,
+      "lastUpdated": 1791418783532
     },
     {
       "uid": "WSR-VERI-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-085bc70a.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-7072d26c.png",
+            "rainbow-ios-2.0.50-6deb826c.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It includes token, effect, allowance, and contract address but not the contract spender address"
+          "value": "The wallet identifies both requests as approvals and displays unlimited USDC.e and WSRT amounts and the token contract addresses, but it does not display the spender address."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073612009
+      "lastUpdated": 1791419449397
     },
     {
       "uid": "WSR-PERM-009.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-bc921e89.jpg", "rainbow-ios-2.0.8-75471898.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-1e4c615b.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It doesn´t require user confirmation before processing the method"
+          "value": "The wallet allows switching to non-approved networks without user confirmation."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1763137285681
+      "lastUpdated": 1791419067496
     },
     {
       "uid": "WSR-VERI-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "rainbow-ios-2.0.8-414db850.jpg",
-            "rainbow-ios-2.0.8-885bfd80.jpg",
-            "rainbow-ios-2.0.8-e89c3152.jpg"
+            "rainbow-ios-2.0.50-93bb593b.png",
+            "rainbow-ios-2.0.50-15480c85.png",
+            "rainbow-ios-2.0.50-0fe1d31b.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Wallet displays all the information including the Domain with verifying Contract and the personal_sign with a large message."
+          "value": "The wallet truncates the large personal_sign message in a fixed message panel with a scroll control. The EIP-712 dialogs show a scrollbar and display the verifyingContract field."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073653290
+      "lastUpdated": 1795556555619
     },
     {
       "uid": "WSR-PERM-007~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-69319034.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-6ef8eebd.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It prompts users for confirmation before processing each DApp request. For the add chain method, it displays a success alert but doesn't execute these changes within the wallet."
+          "value": "The wallet supports WalletConnect and each request required user confirmation."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073671724
+      "lastUpdated": 1795556598040
     },
     {
       "uid": "WSR-PERM-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-7d885fc5.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-d2be37a4.png",
+            "rainbow-ios-2.0.50-9ca3cbb8.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet displays token approvals but lacks the functionality to revoke them."
+          "value": "The wallet lacks approval listing or revocation, and does not link to a third-party app or site that provides them."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073689098
+      "lastUpdated": 1791416257780
     },
     {
       "uid": "WSR-THRE-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-2a7d2a79.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-5e5e8a50.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "It doesn't hide spam or scam tokens and NFTs sent to the address"
+          "value": "The wallet displays apparent spam collectibles by default, including “$ TWT BOX ar5,” “$ TWT BOX b18,” and “TRX in TrustWallet Mobile [coyote…]”;"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073706949
+      "lastUpdated": 1795556609539
     },
     {
       "uid": "WSR-PHYS-006~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-1d13e39c.jpg", "rainbow-ios-2.0.8-cbdfc2da.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-e7772391.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
           "value": "The wallet doesn't auto-lock on inactivity after a minute, when the device gets locked, or the app is moved to background execution. Requests authentication when processing a transaction or performing a sensitive action and there is no option in the settings menu to set a custom locking time."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073723611
+      "lastUpdated": 1791415007925
     },
     {
       "uid": "WSR-VERI-007.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-a6173f61.jpg", "rainbow-ios-2.0.8-6d6d8bba.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-642728f7.png",
+            "rainbow-ios-2.0.50-16af4cb7.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The sign button is available from the start, and the data is shown truncated (you need to swipe to read it in full)"
+          "value": "The wallet enables the Confirm button before the full message content has been reviewed; this is shown for a long plain-message request and for an EIP-712 typed-data request whose scroll bar remains near the top."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073739470
+      "lastUpdated": 1791418893372
     },
     {
       "uid": "WSR-PHYS-004.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-78c17177.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-1fbee684.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet lacks a manual lock feature. Instead, it offers a \"Reset Keychain\" button."
+          "value": "The wallet lacks a manual lock feature. Instead, it offers a \"Remove Wallet\" button."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073757730
+      "lastUpdated": 1791414897254
     },
     {
       "uid": "WSR-PERM-006.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-d7b2bc18.png"]
+          "value": [
+            "rainbow-ios-2.0.50-e3306916.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The 'eth_sign' method is disabled by default with no option to enable it"
+          "value": "The wallet rejects `eth_sign` requests by default"
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073777950
+      "lastUpdated": 1795556577660
     },
     {
       "uid": "WSR-PHYS-005.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-8402629e.jpg", "rainbow-ios-2.0.8-475b562c.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-1613b2ac.png",
+            "rainbow-ios-2.0.50-11f3510e.png",
+            "rainbow-ios-2.0.50-1f1ce94d.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "After clicking the 'Show Secret Phrase' button, the wallet requires a password to display the mnemonics or private keys."
+          "value": "The wallet requires Face ID authentication before displaying the Secret Phrase; a failed Face ID attempt prevents access to the secret."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073793142
+      "lastUpdated": 1791415097818
     },
     {
       "uid": "WSR-PHYS-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rainbow-ios-2.0.8-14ee0a93.jpg"]
+          "value": [
+            "rainbow-ios-2.0.50-e8f78660.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "Before you see the secret phrase, it warns the user about the risks of sharing your mnemonics or private keys"
+          "value": "The wallet clearly warns users before revealing the Secret Phrase: it states never to share it, explains that anyone with it can access the entire wallet, and advises ensuring nobody can view the screen."
         }
       ],
       "tester": 2,
-      "lastUpdated": 1761073810696
+      "lastUpdated": 1791415178504
     }
   ]
 }

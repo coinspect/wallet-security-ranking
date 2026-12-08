@@ -1,27 +1,64 @@
 {
-  "round": "2025-09-22",
+  "round": "2026-12-07",
   "wallet": "Rabby Wallet",
   "platform": "Android",
-  "version": "0.6.43",
-  "date": "2025-12-12T13:54:35.964Z",
+  "version": "0.6.90",
+  "date": "2026-12-07T00:00:00.000Z",
   "walletUID": "rabby-wallet-android",
   "walletMakerUID": "rabby-wallet",
   "scores": {
     "categories": [
       {
-        "categoryUID": "WSR-PHYS",
+        "categoryUID": "WSR-VERI",
         "checkResults": [
           {
-            "checkUID": "WSR-PHYS-002.v1",
+            "checkUID": "WSR-VERI-001.v1",
             "result": 0
           },
           {
-            "checkUID": "WSR-PHYS-004.v1",
+            "checkUID": "WSR-VERI-002.v1",
+            "result": 50
+          },
+          {
+            "checkUID": "WSR-VERI-003.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-004.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-005.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-006.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-VERI-007.v1",
+            "result": 0
+          }
+        ]
+      },
+      {
+        "categoryUID": "WSR-PHYS",
+        "checkResults": [
+          {
+            "checkUID": "WSR-PHYS-001.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PHYS-002~Mobile.v1",
             "result": 0
           },
           {
             "checkUID": "WSR-PHYS-006~Mobile.v1",
             "result": 0
+          },
+          {
+            "checkUID": "WSR-PHYS-004.v1",
+            "result": 100
           },
           {
             "checkUID": "WSR-PHYS-005.v1",
@@ -30,43 +67,6 @@
           {
             "checkUID": "WSR-PHYS-003.v1",
             "result": 100
-          },
-          {
-            "checkUID": "WSR-PHYS-001.v1",
-            "result": 0
-          }
-        ]
-      },
-      {
-        "categoryUID": "WSR-THRE",
-        "checkResults": [
-          {
-            "checkUID": "WSR-THRE-007.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-003.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-001.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-THRE-006.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-THRE-004.v1",
-            "result": 0
-          },
-          {
-            "checkUID": "WSR-THRE-005.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-THRE-002.v1",
-            "result": 0
           }
         ]
       },
@@ -74,20 +74,24 @@
         "categoryUID": "WSR-PERM",
         "checkResults": [
           {
-            "checkUID": "WSR-PERM-005.v1",
+            "checkUID": "WSR-PERM-010~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-002~Mobile.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-001.v1",
+            "result": 100
+          },
+          {
+            "checkUID": "WSR-PERM-003.v1",
             "result": 100
           },
           {
             "checkUID": "WSR-PERM-004.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-006.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-010~Mobile.v1",
-            "result": 100
+            "result": 0
           },
           {
             "checkUID": "WSR-PERM-009.v1",
@@ -98,48 +102,44 @@
             "result": 100
           },
           {
-            "checkUID": "WSR-PERM-002~Mobile.v1",
+            "checkUID": "WSR-PERM-005.v1",
             "result": 100
           },
           {
-            "checkUID": "WSR-PERM-003.v1",
+            "checkUID": "WSR-PERM-006.v1",
             "result": 100
-          },
-          {
-            "checkUID": "WSR-PERM-001.v1",
-            "result": 0
           }
         ]
       },
       {
-        "categoryUID": "WSR-VERI",
+        "categoryUID": "WSR-THRE",
         "checkResults": [
           {
-            "checkUID": "WSR-VERI-005.v1",
+            "checkUID": "WSR-THRE-001.v1",
             "result": 100
           },
           {
-            "checkUID": "WSR-VERI-006.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-VERI-002.v1",
-            "result": 50
-          },
-          {
-            "checkUID": "WSR-VERI-004.v1",
-            "result": 100
-          },
-          {
-            "checkUID": "WSR-VERI-007.v1",
+            "checkUID": "WSR-THRE-002.v2",
             "result": 0
           },
           {
-            "checkUID": "WSR-VERI-003.v1",
+            "checkUID": "WSR-THRE-003.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-THRE-004.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-THRE-005.v1",
+            "result": 0
+          },
+          {
+            "checkUID": "WSR-THRE-006.v1",
             "result": 100
           },
           {
-            "checkUID": "WSR-VERI-001.v1",
+            "checkUID": "WSR-THRE-007.v1",
             "result": 0
           }
         ]
@@ -148,603 +148,761 @@
   },
   "results": [
     {
-      "uid": "WSR-PHYS-002.v1",
+      "uid": "WSR-VERI-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "rabby-wallet-android-0.6.43-79640c81.png",
-            "rabby-wallet-android-0.6.43-2a0192df.png",
-            "rabby-wallet-android-0.6.43-56f765a3.png"
+            "rabby-wallet-android-0.6.90-de2ad9b9.png",
+            "rabby-wallet-android-0.6.90-2ec8d33e.png",
+            "rabby-wallet-android-0.6.90-e6a777d1.png",
+            "rabby-wallet-android-0.6.90-7c62a958.png",
+            "rabby-wallet-android-0.6.90-26bbb04c.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet allows easy-to-guess eight-digit passwords such as 11111111, and while it rate-limits failed attempts to five, the mechanism appears bugged — after the one-minute cooldown, users can retry an unlimited number of times. It also supports biometric authentication.\nNote: This check is marked as failed due to the ineffective rate-limiting behavior."
+          "value": "The wallet allowed the invalid-checksum address 0x02970EA171A97EB0d627CB7EC9ABaC308253C716 to proceed without a checksum warning in both the manual send and dApp-request paths; the manual transfer completed successfully."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073390977
-    },
-    {
-      "uid": "WSR-PHYS-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "rabby-wallet-android-0.6.43-927da214.png",
-            "rabby-wallet-android-0.6.43-c3dfdb35.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not feature a manual lock button."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073757730
-    },
-    {
-      "uid": "WSR-PHYS-006~Mobile.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["rabby-wallet-android-0.6.43-97c9a8ce.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not lock when the device is locked or when the app moves to background execution. It also lacks an option to auto-lock after less than five minutes of inactivity."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073723611
-    },
-    {
-      "uid": "WSR-PHYS-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["rabby-wallet-android-0.6.43-ca88f4ea.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet requires authentication to display the mnemonics or private keys."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073793142
-    },
-    {
-      "uid": "WSR-PHYS-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["rabby-wallet-android-0.6.43-93f2fd19.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet displays a clear warning about the risks of sharing mnemonics or private keys."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073810696
+      "lastUpdated": 1790198875410
     },
     {
       "uid": "WSR-PHYS-001.v1",
       "inputs": [
         {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["rabby-wallet-android-0.6.43-2d131665.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet allows copying mnemonics to the clipboard for an unlimited amount of time without warning users about the associated risks, but taking screenshots is not permitted."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073281719
-    },
-    {
-      "uid": "WSR-THRE-007.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["rabby-wallet-android-0.6.43-1d9fed70.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not filter out scam or spam NFTs."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073706949
-    },
-    {
-      "uid": "WSR-PERM-005.v1",
-      "inputs": [
-        {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "rabby-wallet-android-0.6.43-4b575b94.png",
-            "rabby-wallet-android-0.6.43-fa48acfe.png",
-            "rabby-wallet-android-0.6.43-2b2e2d8f.png"
+            "rabby-wallet-android-0.6.90-edce7d17.png",
+            "rabby-wallet-android-0.6.90-6bb3cd6e.png",
+            "rabby-wallet-android-0.6.90-bd8aca9a.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet offers a built-in feature to revoke token approvals."
+          "value": "The wallet warns about clipboard exposure before allowing seed-phrase copying and warns on mobile that screenshots can expose the seed phrase. Although the clipboard remained populated for more than one minute, the displayed clipboard-risk warning satisfies the clipboard-protection criterion."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073689098
-    },
-    {
-      "uid": "WSR-THRE-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "rabby-wallet-android-0.6.43-923374f0.png",
-            "rabby-wallet-android-0.6.43-ce33fb08.png",
-            "rabby-wallet-android-0.6.43-4a3729b7.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not seem to be blocking phishing sites but it does not prompt the wallet name within the Wallet Connect connection dialog."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073456176
-    },
-    {
-      "uid": "WSR-THRE-001.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "rabby-wallet-android-0.6.43-bab492fb.png",
-            "rabby-wallet-android-0.6.43-4a608036.png",
-            "rabby-wallet-android-0.6.43-5ecd8f89.png",
-            "rabby-wallet-android-0.6.43-4a8e9a64.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet displays a green shield with a checkmark to indicate that they are interacting with a well-known, verified dApp."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073341961
-    },
-    {
-      "uid": "WSR-THRE-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "rabby-wallet-android-0.6.43-2efe73cd.png",
-            "rabby-wallet-android-0.6.43-9b3d4062.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet shows the dApp origin URL in full, without any truncation."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073560213
-    },
-    {
-      "uid": "WSR-THRE-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["rabby-wallet-android-0.6.43-c4fffaad.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "When connecting to a dApp, the connection dialog does not inform users that they are allowing the dApp to view their wallet balance and activity or request transaction approvals."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073528397
-    },
-    {
-      "uid": "WSR-PERM-004.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "rabby-wallet-android-0.6.43-a2f31b0f.png",
-            "rabby-wallet-android-0.6.43-43e729f3.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not display a list of all connected dApps but allows users to revoke access directly within each dApp."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073597074
-    },
-    {
-      "uid": "WSR-PERM-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["rabby-wallet-android-0.6.43-2af14900.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not support the eth_sign method."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073777950
+      "lastUpdated": 1790197643532
     },
     {
       "uid": "WSR-PERM-010~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "rabby-wallet-android-0.6.43-8e615365.png",
-            "rabby-wallet-android-0.6.43-f3087634.png"
+            "rabby-wallet-android-0.6.90-10e37cde.png",
+            "rabby-wallet-android-0.6.90-3d99b45a.png",
+            "rabby-wallet-android-0.6.90-d8d62c0e.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet has an embedded browser and it requires user confirmation before processing each DApp request to the following RPC endpoints: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData*, personal_sign, eth_sendTransaction."
+          "value": "Each request requires explicit user confirmation before execution."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073303071
-    },
-    {
-      "uid": "WSR-PERM-009.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "rabby-wallet-android-0.6.43-565fbcee.png",
-            "rabby-wallet-android-0.6.43-8c99a5e0.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not prompt the user for confirmation when switching networks, and it does not provide a way to modify networks within the connection dialog."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1763137285681
-    },
-    {
-      "uid": "WSR-PERM-007~Mobile.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["rabby-wallet-android-0.6.43-e0d15a14.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet has Wallet Connect through the browser, and it requires user confirmation before processing each request to the following RPC endpoints: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData*, personal_sign, eth_sendTransaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073671724
+      "lastUpdated": 1796140007594
     },
     {
       "uid": "WSR-PERM-002~Mobile.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
-          "type": "file",
-          "value": ["rabby-wallet-android-0.6.43-2ed71494.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet implements Wallet Connect through the browser, and it requires users to unlock it to process requests from DApps to the following RPC endpoints when in a locked state: wallet_addEthereumChain, wallet_watchAsset, eth_decrypt, eth_getEncryptionPublicKey, eth_signTypedData*, personal_sign, eth_sendTransaction."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073324588
-    },
-    {
-      "uid": "WSR-VERI-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["rabby-wallet-android-0.6.43-c6ce5c07.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet clearly displays the effect, token, amount, and spender address in the approval view."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073612009
-    },
-    {
-      "uid": "WSR-VERI-006.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "rabby-wallet-android-0.6.43-64ef87b8.png",
-            "rabby-wallet-android-0.6.43-c388880f.png",
-            "rabby-wallet-android-0.6.43-5e5010ca.png"
+            "rabby-wallet-android-0.6.90-a42fabe7.png",
+            "rabby-wallet-android-0.6.90-80d09508.png",
+            "rabby-wallet-android-0.6.90-f135405c.png",
+            "rabby-wallet-android-0.6.90-ec47a9a0.png",
+            "rabby-wallet-android-0.6.90-06358661.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not truncate large messages when signing a personal sign request and also displays the verifying contract of an EIP-712 object."
+          "value": "The wallet displays confirmation screens for supported requests and requires authentication (unlocking) before processing them. Other methods are not available or supported by the wallet."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073653290
+      "lastUpdated": 1790700521505
     },
     {
-      "uid": "WSR-VERI-002.v1",
+      "uid": "WSR-THRE-001.v1",
       "inputs": [
         {
-          "type": "select",
-          "value": "50%"
-        },
-        {
-          "type": "file",
-          "value": [
-            "rabby-wallet-android-0.6.43-cfcd73ba.png",
-            "rabby-wallet-android-0.6.43-9287deee.png"
-          ]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet includes clickable links when viewing transaction history but does not provide any within the transaction details view."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073474354
-    },
-    {
-      "uid": "WSR-VERI-004.v1",
-      "inputs": [
-        {
+          "name": "result",
           "type": "select",
           "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
-          "value": ["rabby-wallet-android-0.6.43-01f86ab6.png"]
+          "value": [
+            "rabby-wallet-android-0.6.90-778bfa76.png",
+            "rabby-wallet-android-0.6.90-421bc3d3.png",
+            "rabby-wallet-android-0.6.90-c5f0e81c.png"
+          ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet parses EIP-712 objects for well-known contracts and protocols."
+          "value": "The wallet visibly distinguishes the unknown dApp https://deploy-preview-10--wallettesting.netlify.app (Listed by: None; Site popularity: Very Low) from the verified dApp https://app.uniswap.org, which is marked “Verified by Rabby: Yes” and “Safe.”"
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073507358
+      "lastUpdated": 1790198199884
     },
     {
-      "uid": "WSR-VERI-007.v1",
+      "uid": "WSR-THRE-002.v2",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
-          "type": "file",
-          "value": ["rabby-wallet-android-0.6.43-6eb997cd.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The sign buttons are always enabled."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073739470
-    },
-    {
-      "uid": "WSR-VERI-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["rabby-wallet-android-0.6.43-f813df7c.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet clearly displays all incoming and outgoing assets involved in the transaction when adding liquidity to a pool on Uniswap."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073487949
-    },
-    {
-      "uid": "WSR-PERM-003.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
-          "type": "file",
-          "value": ["rabby-wallet-android-0.6.43-4e7ef3c8.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet refuses to sign an EIP-712 object with a chainId that does not match the currently active chain."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073581155
-    },
-    {
-      "uid": "WSR-THRE-005.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "100%"
-        },
-        {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "rabby-wallet-android-0.6.43-46a5254c.png",
-            "rabby-wallet-android-0.6.43-39a45501.png"
+            "rabby-wallet-android-0.6.90-9df4f400.png",
+            "rabby-wallet-android-0.6.90-04324bfc.png",
+            "rabby-wallet-android-0.6.90-bac49170.png",
+            "rabby-wallet-android-0.6.90-49651dd8.png",
+            "rabby-wallet-android-0.6.90-eece2bbb.png",
+            "rabby-wallet-android-0.6.90-3042ec68.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet warns users when they are not interacting with a previously known or trusted address."
+          "value": "The wallet does not warn or block the known malicious address 0x592340957eBC9e4Afb0E9Af221d06fDDDF789de9 in either the direct-send or dApp flow. It also does not explicitly warn for the lookalike address 0x8730aeb8FE951cfa6e17f82341ECD95C921FDa54, in either dApp or manual attempts."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1763393432462
-    },
-    {
-      "uid": "WSR-THRE-002.v1",
-      "inputs": [
-        {
-          "type": "select",
-          "value": "0%"
-        },
-        {
-          "type": "file",
-          "value": ["rabby-wallet-android-0.6.43-5343382b.png"]
-        },
-        {
-          "type": "textarea",
-          "value": "The wallet does not warn or prevent users from interacting with a known phishing address, such as the Tornado Cash attacker."
-        }
-      ],
-      "tester": 1,
-      "lastUpdated": 1761073368191
+      "lastUpdated": 1790690227636
     },
     {
       "uid": "WSR-PERM-001.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
-          "value": "0%"
+          "value": "100%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "rabby-wallet-android-0.6.43-ec9527d3.png",
-            "rabby-wallet-android-0.6.43-8bd0ca8a.png"
+            "rabby-wallet-android-0.6.90-6de892af.png",
+            "rabby-wallet-android-0.6.90-1b1eaf10.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn users of a domain or scheme mismatch when signing an EIP-4361 (Sign in With Ethereum - SIWE) message."
+          "value": "The wallet detects the SIWE domain mismatch and presents a Danger alert stating that the transaction is not associated with the website that initiated it, requiring the alert to be processed before signing."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073439199
+      "lastUpdated": 1790198748755
     },
     {
-      "uid": "WSR-VERI-001.v1",
+      "uid": "WSR-THRE-003.v1",
       "inputs": [
         {
+          "name": "result",
           "type": "select",
           "value": "0%"
         },
         {
+          "name": "evidence",
           "type": "file",
           "value": [
-            "rabby-wallet-android-0.6.43-4f5bc339.png",
-            "rabby-wallet-android-0.6.43-88fcab59.png"
+            "rabby-wallet-android-0.6.90-cae6d6d3.png",
+            "rabby-wallet-android-0.6.90-85fa4734.png"
           ]
         },
         {
+          "name": "testerNotes",
           "type": "textarea",
-          "value": "The wallet does not warn or block transactions to addresses with invalid checksums when using a dApp. However, it does provide warnings and prevents the transaction when the address is entered manually."
+          "value": "The wallet failed to identify the provided sites as being on a known phishing list. The wallet only provided generic warnings about site popularity."
         }
       ],
       "tester": 1,
-      "lastUpdated": 1761073195124
+      "lastUpdated": 1790198322416
+    },
+    {
+      "uid": "WSR-VERI-002.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "50%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-badd051c.png",
+            "rabby-wallet-android-0.6.90-405da36d.png",
+            "rabby-wallet-android-0.6.90-e01b188c.png",
+            "rabby-wallet-android-0.6.90-15f56147.png",
+            "rabby-wallet-android-0.6.90-265d481f.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet provides block-explorer links in transaction history: the Polygon transaction hash 0xa283b1...509412 and interacted contract open Polygonscan. No block-explorer link is provided for the recipient address in the transaction preview screen."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790199036961
+    },
+    {
+      "uid": "WSR-VERI-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-a340e936.png",
+            "rabby-wallet-android-0.6.90-22f0cb99.png",
+            "rabby-wallet-android-0.6.90-08c53aa4.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet simulates transaction effects before signing for both operations: liquidity provision shows the token outflow and receipt of 1 unknown LP NFT, and the swap shows 0.0100 POL paid for 0.0010 USDC (Bridged) received."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790200164023
+    },
+    {
+      "uid": "WSR-VERI-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-4fe15c32.png",
+            "rabby-wallet-android-0.6.90-c4cc0be5.png",
+            "rabby-wallet-android-0.6.90-d14dbdc5.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet renders the OpenSea Seaport EIP-712 asset order as a structured, human-readable summary: Polygon chain, NFT #4 being listed, 0.975 WETH received, listing contract 0x000000...3eb395, OpenSea protocol, and a 1-minute expiry. Raw typed-data JSON is available separately via “View Raw.”"
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790199648611
+    },
+    {
+      "uid": "WSR-THRE-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-fb5410be.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The dApp connection dialog does not clearly mention the specific access being granted, such as the ability to view balance and activity or request transaction approvals."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790198490109
+    },
+    {
+      "uid": "WSR-PHYS-002~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-aab34cf0.png",
+            "rabby-wallet-android-0.6.90-06d4f82f.png",
+            "rabby-wallet-android-0.6.90-8fb76804.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet supports biometric authentication and allows setting easy-to-guess passwords. However, rate limiting does not activate after multiple incorrect login attempts."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790196770803
+    },
+    {
+      "uid": "WSR-THRE-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-874ebd13.png",
+            "rabby-wallet-android-0.6.90-9073665a.png",
+            "rabby-wallet-android-0.6.90-851b43b9.png",
+            "rabby-wallet-android-0.6.90-8e958eb7.png",
+            "rabby-wallet-android-0.6.90-ba0f8289.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet warns about the fresh recipient address 0x9eb91Fbc0291180088a7ff279FA7d35d26a42516 when requested through a dApp. However, when entered manually, it only states that the address has not been used for transactions in the last 180 days, which does not identify it as a fresh address."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1796145761299
+    },
+    {
+      "uid": "WSR-THRE-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-ebbf2d26.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays the full testing dApp origin URL, https://maga-mem-pages-dev.pages.dev, in the connection dialog without truncation."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790198408238
+    },
+    {
+      "uid": "WSR-PERM-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-5957e212.png",
+            "rabby-wallet-android-0.6.90-011a897d.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet rejected the EIP-712 signing request with an “Invalid params” error when the mismatched chainId was used, rather than signing it."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790199225405
+    },
+    {
+      "uid": "WSR-PERM-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-a692c1cb.png",
+            "rabby-wallet-android-0.6.90-d8f62362.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet does not provide a connected-dApps management section or a control to revoke the existing WalletConnect connection, so connected dApps cannot be reviewed or access revocation cannot be verified."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790198644947
+    },
+    {
+      "uid": "WSR-VERI-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-0767174b.png",
+            "rabby-wallet-android-0.6.90-f3d96532.png",
+            "rabby-wallet-android-0.6.90-fd533616.png",
+            "rabby-wallet-android-0.6.90-fd78656a.png",
+            "rabby-wallet-android-0.6.90-65c44dc4.png",
+            "rabby-wallet-android-0.6.90-f1df1e21.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet clearly labels the shown requests as Token Approval and displays the token symbols (USDC and WSRT), the spender (0xe59242...861564), and the approval amount."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790200074058
+    },
+    {
+      "uid": "WSR-PERM-009.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-f3f62594.png",
+            "rabby-wallet-android-0.6.90-63d06ff5.png",
+            "rabby-wallet-android-0.6.90-53f7a1c7.png",
+            "rabby-wallet-android-0.6.90-c1b3137e.png",
+            "rabby-wallet-android-0.6.90-deeacc4d.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet completed dApp chain-switch requests to Ethereum Mainnet (0x1) and zkSync Era (0x144) without user confirmation."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1796146013282
+    },
+    {
+      "uid": "WSR-VERI-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-e3da5d46.png",
+            "rabby-wallet-android-0.6.90-d5f6e7fc.png",
+            "rabby-wallet-android-0.6.90-28264e75.png",
+            "rabby-wallet-android-0.6.90-dd6b4af7.png",
+            "rabby-wallet-android-0.6.90-2e40a826.png",
+            "rabby-wallet-android-0.6.90-20f99445.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet correctly displays large payloads for both `personal_sign` and `eth_signTypedData`, allowing all content to be visible and scrollable without truncation. For EIP-712, the `verifyingContract` is clearly displayed."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790199550764
+    },
+    {
+      "uid": "WSR-PERM-007~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-7ed49f49.png",
+            "rabby-wallet-android-0.6.90-df7bf812.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "All requests required user confirmation. Methods wallet_addEthereumChain, eth_decrypt, and eth_getEncryptionPublicKey are not supported by the wallet."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790690772854
+    },
+    {
+      "uid": "WSR-PERM-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-23087041.png",
+            "rabby-wallet-android-0.6.90-78818732.png",
+            "rabby-wallet-android-0.6.90-e37929fd.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet provides a built-in Approvals manager that lists an existing Uniswap Permit2 approval for account 0x6603e7...898577 and provides a Revoke action with a confirmation flow."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790197726362
+    },
+    {
+      "uid": "WSR-THRE-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-29c0c3ea.png",
+            "rabby-wallet-android-0.6.90-66f73430.png",
+            "rabby-wallet-android-0.6.90-d0717040.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet displays spam/scam NFTs by default."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790197951057
+    },
+    {
+      "uid": "WSR-PHYS-006~Mobile.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-86ebb8f8.png",
+            "rabby-wallet-android-0.6.90-149763d5.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet’s inactivity auto-lock timeout is configured to 24 hours rather than 1 minute or less, and App Launch Lock is disabled. The wallet does not lock after sending the app to the background or when the device gets locked."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790196929214
+    },
+    {
+      "uid": "WSR-VERI-007.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "0%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-83880bd5.png",
+            "rabby-wallet-android-0.6.90-3a0224e0.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The Sign button is enabled and accessible even when the `Sign Text` or `Sign Typed Data` message content is not fully scrolled, allowing the user to sign without reviewing the entire payload."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790199724823
+    },
+    {
+      "uid": "WSR-PHYS-004.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-83fa2a16.png",
+            "rabby-wallet-android-0.6.90-1f733e63.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet's settings screen includes a 'Lock Wallet' option, providing a manual control to lock the wallet as required."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790196733094
+    },
+    {
+      "uid": "WSR-PERM-006.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-d5391619.png",
+            "rabby-wallet-android-0.6.90-d11dcc37.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet rejects `eth_sign` requests."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790199697960
+    },
+    {
+      "uid": "WSR-PHYS-005.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-fa7060ad.png",
+            "rabby-wallet-android-0.6.90-8abf8a0b.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet requires authentication before proceeding with any backup method, which includes displaying mnemonic phrases or private keys for manual backup."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790196993522
+    },
+    {
+      "uid": "WSR-PHYS-003.v1",
+      "inputs": [
+        {
+          "name": "result",
+          "type": "select",
+          "value": "100%"
+        },
+        {
+          "name": "evidence",
+          "type": "file",
+          "value": [
+            "rabby-wallet-android-0.6.90-bcb0a7a2.png"
+          ]
+        },
+        {
+          "name": "testerNotes",
+          "type": "textarea",
+          "value": "The wallet clearly displays a warning about the risks of losing or revealing the seed phrase before it is disclosed."
+        }
+      ],
+      "tester": 1,
+      "lastUpdated": 1790197039399
     }
   ]
 }
